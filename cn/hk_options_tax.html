@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沪港通与港股期权税务专题 - A股港股网站</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            padding-top: 68px;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #1a5276;
+            font-size: 2.2em;
+            margin: 20px 0 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #1a5276;
+            border-bottom: 2px solid #2e86c1;
+            padding-bottom: 8px;
+            margin-top: 35px;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 22px;
+        }
+        .info-box {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background: white;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+            vertical-align: top;
+        }
+        th {
+            background-color: #1a5276;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #eaf2f8;
+        }
+        .highlight {
+            background-color: #fef9e7;
+            border-left: 4px solid #2e86c1;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .moat-item {
+            background-color: #eafaf1;
+            border-left: 4px solid #27ae60;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 12px 0;
+        }
+        .risk-item {
+            background-color: #fdedec;
+            border-left: 4px solid #e74c3c;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 12px 0;
+        }
+        .tag-green {
+            background-color: #27ae60;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.85em;
+        }
+        .tag-orange {
+            background-color: #e67e22;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.85em;
+        }
+        .tag-red {
+            background-color: #e74c3c;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.85em;
+        }
+        .section-nav {
+            background: white;
+            border-radius: 10px;
+            padding: 15px 25px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .section-nav a {
+            display: inline-block;
+            margin: 5px 10px;
+            padding: 6px 14px;
+            background: #eaf2f8;
+            color: #1a5276;
+            text-decoration: none;
+            border-radius: 15px;
+            font-size: 0.9em;
+        }
+        .section-nav a:hover {
+            background: #2e86c1;
+            color: white;
+        }
+        ul, ol {
+            line-height: 1.8;
+            padding-left: 22px;
+        }
+        p {
+            line-height: 1.8;
+        }
+        code {
+            background: #f4f6f9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+            font-size: 0.95em;
+        }
+        .source-list li {
+            margin: 8px 0;
+        }
+        .small {
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-nav-bar"></div>
+    <script src="nav_bar.js?v=20261102"></script>
+
+    <h1>沪港通与港股期权税务专题</h1>
+    <p class="subtitle">内地投资者能不能交易港股期权？香港与内地两层税负怎么算？资料截至 2026-12-04</p>
+
+    <div class="section-nav">
+        <a href="#chapter1">结论速览</a>
+        <a href="#chapter2">沪港通能不能做期权</a>
+        <a href="#chapter3">实际可达渠道与合规约束</a>
+        <a href="#chapter4">香港层面税负</a>
+        <a href="#chapter5">内地层面税负</a>
+        <a href="#chapter6">为什么免税政策不覆盖期权</a>
+        <a href="#chapter7">常见误区与提示</a>
+        <a href="#chapter8">资料来源</a>
+    </div>
+
+    <h2 id="chapter1">一、结论速览</h2>
+    <div class="info-box">
+        <div class="highlight">
+            <strong>三句话结论：</strong><br>
+            1. <strong>沪港通/深港通不能做港股期权。</strong>互联互通的标的只有对方交易所上市的股票和符合条件的 ETF，港交所的股票期权、指数期货/期权等衍生品不在范围内。<br>
+            2. <strong>“港股期权收益免税”只在香港层面大体成立，在内地层面不成立。</strong>香港一般不征资本利得税，期权买卖差价通常不属于利得税应税利润；但中国税务居民要就全球所得在内地申报，期权收益一般按“财产转让所得”适用 20% 税率。<br>
+            3. <strong>沪港通股票转让差价暂免个税的政策，不适用于期权。</strong>该政策只覆盖“通过沪港通/深港通投资香港联交所上市股票取得的转让差价所得”，文件执行至 2027 年 12 月 31 日。
+        </div>
+
+        <table>
+            <tr>
+                <th style="width:30%;">问题</th>
+                <th style="width:35%;">结论</th>
+                <th style="width:35%;">主要依据</th>
+            </tr>
+            <tr>
+                <td>沪港通能做港股期权吗？</td>
+                <td><span class="tag-red">不能</span> 港股通合资格证券仅主板股票及 ETF，不含股票期权、指数期货/期权、窝轮、牛熊证等衍生品。</td>
+                <td>港交所《沪深港通投资者资料文件》；中国证监会《内地与香港股票市场交易互联互通机制若干规定》第二条。</td>
+            </tr>
+            <tr>
+                <td>港股期权在香港要交资本利得税吗？</td>
+                <td><span class="tag-green">一般不交</span> 香港不对资本性质收益征税；但若被认定为在香港经营证券买卖业务，则按利得税课税。</td>
+                <td>香港税务局《利得税》课税范围；《税务条例释义及执行指引》第 21 号。</td>
+            </tr>
+            <tr>
+                <td>港股期权要交印花税吗？</td>
+                <td><span class="tag-orange">分两段</span> 期权合约买卖本身免印花税；行权/被指定分配导致正股交收时，按股票转让缴 0.1%（买卖双方各 0.1%）。</td>
+                <td>港交所《期权结算运作程序》第 13.4 条；香港税务局《印花税收费表》（2023-11-17 起）。</td>
+            </tr>
+            <tr>
+                <td>内地税务居民取得港股期权收益要交税吗？</td>
+                <td><span class="tag-red">要</span> 全球所得纳税，一般按“财产转让所得”20%；境外已缴所得税可在限额内抵免，香港资本利得税为 0 时通常无税可抵。</td>
+                <td>《个人所得税法》第一、三、六条；财政部 税务总局公告 2020 年第 3 号。</td>
+            </tr>
+            <tr>
+                <td>沪港通股票差价免税政策能套用到期权吗？</td>
+                <td><span class="tag-red">不能</span> 政策只覆盖“通过沪港通/深港通投资香港联交所上市股票取得的转让差价所得”，期权既不在标的范围，也不在所得范围。</td>
+                <td>财政部 税务总局 中国证监会公告 2023 年第 23 号（执行至 2027-12-31）。</td>
+            </tr>
+            <tr>
+                <td>内地居民现在能方便地开香港券商账户做期权吗？</td>
+                <td><span class="tag-orange">很难且须合规</span> 2026 年 5 月 22 日起八部门开展 2 年集中整治，富途、老虎、长桥等对内地存量客户执行“只卖出、只出金”；5 万美元便利化购汇额度不得用于境外证券投资。</td>
+                <td>新华社 2026-05-22；中国经济网 2026-06-13；国家外汇管理局《个人购汇申请书》。</td>
+            </tr>
+        </table>
+
+        <p class="small">说明：本文讨论的是在香港交易所买卖的股票期权（Stock Options），不是内地 A 股市场的股票期权，也不是员工股权激励期权。本文仅供研究参考，不构成税务、法律或投资意见；具体个案请咨询执业税务师或律师。</p>
+    </div>
+
+    <h2 id="chapter2">二、沪港通能不能做港股期权？</h2>
+    <div class="info-box">
+        <h3>2.1 互联互通的法定范围是“股票”</h3>
+        <p>中国证监会《内地与香港股票市场交易互联互通机制若干规定》第二条明确：互联互通机制是上海证券交易所、深圳证券交易所分别和香港联合交易所建立技术连接，使内地和香港投资者“通过当地证券公司或经纪商买卖规定范围内的对方交易所上市的股票”。制度设计的关键词是<strong>股票</strong>，不是衍生品。</p>
+
+        <h3>2.2 港股通合资格证券只有主板股票和 ETF</h3>
+        <p>港交所《沪深港通投资者资料文件》明确：在各类港股中，仅<strong>主板上市股票及 ETF</strong>获纳入沪港通及深港通；创业板股票、Nasdaq 试验计划下的股票、房地产投资信托基金（REITs）、<strong>结构性产品</strong>、债券以及其他证券不包括在内。港交所《沪深港通常问问题》第 1.4 条也说明，其他产品类别不包括在互联互通范围内。</p>
+        <p>港交所的股票期权属于<strong>衍生产品市场</strong>产品，不在沪深港通的合资格证券名单内。因此，通过港股通既不能买入腾讯、阿里等个股的认购/认沽期权，也不能交易恒生指数期货/期权、窝轮、牛熊证等衍生品。</p>
+
+        <table>
+            <tr>
+                <th style="width:38%;">产品</th>
+                <th style="width:18%;">是否可通过港股通交易</th>
+                <th style="width:44%;">说明</th>
+            </tr>
+            <tr>
+                <td>港交所主板上市股票</td>
+                <td><span class="tag-green">可以</span></td>
+                <td>需为港股通合资格证券名单内的股票。</td>
+            </tr>
+            <tr>
+                <td>合资格 ETF</td>
+                <td><span class="tag-green">可以</span></td>
+                <td>2022 年起纳入，需满足上市时间、资产规模、计价货币等条件。</td>
+            </tr>
+            <tr>
+                <td>港交所股票期权</td>
+                <td><span class="tag-red">不可以</span></td>
+                <td>属于衍生产品市场产品，不在互联互通标的范围。</td>
+            </tr>
+            <tr>
+                <td>恒生指数期货/期权</td>
+                <td><span class="tag-red">不可以</span></td>
+                <td>指数衍生品，不在互联互通标的范围。</td>
+            </tr>
+            <tr>
+                <td>窝轮、牛熊证等结构性产品</td>
+                <td><span class="tag-red">不可以</span></td>
+                <td>港交所文件明确“结构性产品”不包括在内。</td>
+            </tr>
+            <tr>
+                <td>REITs、创业板股票、债券</td>
+                <td><span class="tag-red">不可以</span></td>
+                <td>港交所文件明确不包括在内。</td>
+            </tr>
+        </table>
+
+        <h3>2.3 个人参与港股通还有门槛</h3>
+        <p>即使只是买卖港股通股票，内地个人投资者也需满足条件。上交所《沪港通业务实施办法（2024 年修订）》第 106 条规定：个人投资者参与港股通交易，证券账户及资金账户资产合计<strong>不低于人民币 50 万元</strong>，且不存在严重不良诚信记录等禁止情形。这个门槛只解决“能不能买港股通股票”，并不改变“港股通不能买期权”的结论。</p>
+
+        <div class="risk-item">
+            <strong>结论：</strong>沪港通/深港通不是港股期权的交易通道。想交易港股期权，必须另找香港持牌券商的衍生品账户或其他合法境外投资渠道，而不能指望港股通。
+        </div>
+    </div>
+
+    <h2 id="chapter3">三、内地投资者的实际可达渠道与合规约束</h2>
+    <div class="info-box">
+        <h3>3.1 渠道对比</h3>
+        <table>
+            <tr>
+                <th style="width:22%;">渠道</th>
+                <th style="width:18%;">能否直接买港股期权</th>
+                <th style="width:60%;">关键约束</th>
+            </tr>
+            <tr>
+                <td>港股通（沪港通/深港通）</td>
+                <td><span class="tag-red">不能</span></td>
+                <td>标的仅主板股票及 ETF；个人 50 万元资产门槛；不能交易衍生品。</td>
+            </tr>
+            <tr>
+                <td>QDII 基金/理财</td>
+                <td><span class="tag-orange">不能直接买</span></td>
+                <td>个人买的是基金份额，由基金管理人投资境外资产；QDII 可用衍生品做对冲等，但不是个人直接下单期权。</td>
+            </tr>
+            <tr>
+                <td>跨境理财通</td>
+                <td><span class="tag-red">不能</span></td>
+                <td>面向合资格投资产品（基金、债券、存款等），不含个股期权；有额度、投资者资格和销售机构限制。</td>
+            </tr>
+            <tr>
+                <td>香港持牌券商衍生品账户</td>
+                <td><span class="tag-orange">理论上可以</span></td>
+                <td>需本人境外开户、通过券商的客户适格性与衍生品知识评估；但境外机构不得在境内招揽客户，2026 年起监管明显收紧。</td>
+            </tr>
+            <tr>
+                <td>借用他人账户/地下渠道</td>
+                <td><span class="tag-red">违法风险高</span></td>
+                <td>涉及外汇管理、证券经营许可、反洗钱等多重违规，不在本文讨论的合规路径内。</td>
+            </tr>
+        </table>
+
+        <h3>3.2 2026 年跨境券商整治：现实空间被大幅压缩</h3>
+        <p>2026 年 5 月 22 日，中国证监会宣布，经国务院同意，证监会等八部门联合印发《综合整治非法跨境证券期货基金经营活动实施方案》，明确用 2 年集中整治期全面取缔境外证券期货基金经营机构的非法跨境经营活动。方案要求：集中整治期内，禁止境外机构为存量投资者在境内非法提供买入交易、转入资金等服务，<strong>只允许单向卖出交易并转出资金</strong>；整治期满后，境外机构要全面关停境内网站、交易软件及配套服务器。</p>
+        <p>同日，证监会拟决定没收老虎、富途、长桥境内外相关主体全部违法所得并依法严厉处罚。2026 年 6 月 12 日起，三家跨境券商同步对中国内地存量投资者执行“仅卖出、仅出金”的单向退出政策。这意味着，过去内地居民通过互联网券商 App 直接开港美股账户、再交易期权的路径，已经基本被堵死。</p>
+
+        <h3>3.3 外汇合规：5 万美元额度不是“境外炒股额度”</h3>
+        <p>国家外汇管理局《个人购汇申请书》明确列示“六不得”，其中第 5 项是：<strong>不得用于境外买房、证券投资、购买人寿保险和投资性返还分红类保险等尚未开放的资本项目</strong>。个人每年等值 5 万美元是“便利化购汇额度”，属于经常项目用途，不是资本项目下的境外证券投资额度。</p>
+        <p>因此，即使本人在香港开立了证券账户，若资金是通过内地个人年度便利化购汇额度换汇后汇出，再用于买港股或港股期权，仍然存在外汇合规问题。合规的资金来源应是本人合法的境外收入、境外资产变现等，并需符合外汇管理规定。</p>
+
+        <div class="highlight">
+            <strong>合规路径小结：</strong>目前内地居民投资境外市场的合法渠道主要是港股通、QDII、跨境理财通等，但这些渠道都不提供“个人直接交易港股期权”的功能。若没有合法境外资金来源和香港持牌券商的合规账户，内地居民实际上没有便捷、合规的港股期权直接交易通道。
+        </div>
+    </div>
+
+    <h2 id="chapter4">四、香港层面：期权交易要交什么税？</h2>
+    <div class="info-box">
+        <h3>4.1 资本利得税：香港不征</h3>
+        <p>香港实行地域来源征税原则。香港税务局《利得税》页面明确：任何人士在香港经营行业、专业或业务，从该业务获得于香港产生或得自香港的应评税利润，才须缴纳利得税；<strong>售卖资本资产所得的利润除外</strong>。香港没有资本利得税，个人以投资方式持有并卖出资产，一般不需要就资本性质收益缴税。</p>
+
+        <h3>4.2 利得税：被认定为“营业行为”才征</h3>
+        <p>如果个人在香港<strong>经营证券买卖业务</strong>，从该业务获得的利润属于利得税应税利润，而不是资本性质收益。香港税务局会按事实判断，常见考虑因素包括：交易频率、持有期限、交易规模、资金来源与杠杆、是否以交易为业、是否有组织化安排、买入时的意图等。税务局《税务条例释义及执行指引》第 21 号（DIPN 21）阐述了利润来源地的判断原则。</p>
+        <table>
+            <tr>
+                <th style="width:34%;">纳税主体</th>
+                <th style="width:33%;">一般利得税税率</th>
+                <th style="width:33%;">两级制税率（首 200 万港元应评税利润）</th>
+            </tr>
+            <tr>
+                <td>法团</td>
+                <td>16.5%</td>
+                <td>8.25%</td>
+            </tr>
+            <tr>
+                <td>法团以外的人士（含个人、独资）</td>
+                <td>15%</td>
+                <td>7.5%</td>
+            </tr>
+        </table>
+        <p class="small">来源：香港税务局《利得税》——利得税税率（适用于 2018/19 及其后课税年度的两级制税率）。</p>
+        <p>对普通个人投资者而言，如果只是用自己的资金、偶尔买卖期权，通常更接近资本性质；但如果高频交易、短线频繁进出、使用杠杆、以交易收入为主要生活来源，被认定为营业行为的风险会明显上升。一旦被认定为营业，期权收益按利得税税率课税，亏损的处理规则也与资本性质不同。</p>
+
+        <h3>4.3 印花税：期权合约免，行权交收正股要交</h3>
+        <p>港交所《期权结算运作程序》第 13.4 条写得很清楚：<strong>期权交易毋须缴纳印花税</strong>；但买卖双方的联交所期权结算所参与者，仍须就<strong>行使及指定分配产生的每宗股票交易</strong>缴纳印花税，收费率与当时适用的股票交易相同。</p>
+        <p>香港税务局《印花税收费表》显示，自 2023 年 11 月 17 日起，售卖或购买任何香港证券的成交单据，按代价款额或价值的 <strong>0.1%</strong> 计征（不足 1 港元按 1 港元计），买卖双方各付 0.1%。所以：</p>
+        <ul>
+            <li><strong>买入/卖出/平仓期权合约：</strong>不缴印花税。</li>
+            <li><strong>期权行权、被指定分配，导致正股交收：</strong>按正股转让金额或市值（以较高者为准）缴 0.1% 印花税，买方和卖方各 0.1%。</li>
+            <li><strong>行权后卖出正股：</strong>再按股票交易缴 0.1% 印花税（买卖双方各 0.1%）。</li>
+        </ul>
+        <p>除印花税外，股票期权还有交易成本：港交所股票期权按期权类别收取交易所费用，第一类每张每边 3.00 港元、第二类 1.00 港元、第三类 0.50 港元；行权费为每张 2.00 港元。具体佣金和征费以券商收费表为准。这些是交易费用，不是所得税。</p>
+
+        <h3>4.4 香港层面的结论</h3>
+        <div class="moat-item">
+            <strong>一般个人投资者：</strong>如果期权交易被认定为资本性质，香港层面通常不缴资本利得税；期权买卖本身免印花税，只有行权交收正股时才产生 0.1% 的股票印花税。<br>
+            <strong>被认定为营业的个人：</strong>期权收益可能按利得税课税，个人/独资适用 15% 的一般税率（首 200 万港元可适用 7.5% 两级制税率）。
+        </div>
+    </div>
+
+    <h2 id="chapter5">五、内地层面：中国税务居民的申报与税负</h2>
+    <div class="info-box">
+        <h3>5.1 居民个人与全球征税</h3>
+        <p>《中华人民共和国个人所得税法》第一条规定：在中国境内有住所，或者无住所而一个纳税年度内在中国境内居住累计满 183 天的个人，为居民个人；居民个人从中国境内和境外取得的所得，依照本法规定缴纳个人所得税。也就是说，中国税务居民的境外期权收益，不会因为“钱在香港赚的”而自动免税。</p>
+
+        <h3>5.2 期权收益的税目与税率</h3>
+        <p>财政部 税务总局公告 2020 年第 3 号第一条第（七）项将“转让对中国境外企业以及其他组织投资形成的股票、股权以及其他权益性资产，或者在中国境外转让其他财产取得的所得”列为来源于中国境外的所得。港股期权属于“其他财产”，其转让所得一般按<strong>财产转让所得</strong>处理。</p>
+        <table>
+            <tr>
+                <th style="width:36%;">情形</th>
+                <th style="width:28%;">内地税目</th>
+                <th style="width:36%;">税率/计算</th>
+            </tr>
+            <tr>
+                <td>买入期权后卖出/平仓，赚取权利金差价</td>
+                <td>财产转让所得</td>
+                <td>20%；应纳税所得额 = 转让收入 − 财产原值 − 合理费用。</td>
+            </tr>
+            <tr>
+                <td>期权行权取得正股，再卖出正股</td>
+                <td>财产转让所得（股票转让）</td>
+                <td>20%；按股票转让收入减原值及合理费用计算。</td>
+            </tr>
+            <tr>
+                <td>卖出期权收取权利金（未被行权）</td>
+                <td>通常按财产转让所得处理</td>
+                <td>20%；具体以主管税务机关认定为准。</td>
+            </tr>
+            <tr>
+                <td>期权到期作废，权利金损失</td>
+                <td>现行文件无个人境外期权专门规定</td>
+                <td>能否扣除、如何扣除需与主管税务机关确认，不宜自行冲抵境内所得。</td>
+            </tr>
+        </table>
+        <p class="small">依据：《个人所得税法》第三条（财产转让所得适用 20% 比例税率）、第六条（应纳税所得额计算）；财政部 税务总局公告 2020 年第 3 号。</p>
+        <p class="small">补充：如果交易规模、频率、资金组织方式等实质构成“经营所得”，税目可能被认定为经营所得，适用 5%–35% 超额累进税率，而不是 20% 比例税率。普通个人用自己的资金偶尔交易，通常更接近财产转让所得；具体以主管税务机关的实质判断为准。</p>
+
+        <h3>5.3 境外已缴税款的抵免</h3>
+        <p>财政部 税务总局公告 2020 年第 3 号第三至第六条规定：居民个人在一个纳税年度内来源于中国境外的所得，依照来源国（地区）税收法律已缴纳的所得税税额，可以在抵免限额内从其该纳税年度应纳税额中抵免；超过抵免限额的部分，可以在以后五个纳税年度内结转抵免。申报抵免时，除另有规定外，应提供境外征税主体出具的完税证明、税收缴款书或纳税记录等凭证。</p>
+        <p>关键点：香港对资本性质收益不征所得税，资本利得税为 0。因此，如果港股期权收益在香港没有缴纳所得税，内地就没有“境外已缴所得税”可以抵免，20% 的内地税负需要全额承担。如果该交易在香港被认定为营业并缴纳了 15% 利得税，则可在 20% 的抵免限额内抵免，超出部分结转以后年度。</p>
+
+        <h3>5.4 申报义务与时限</h3>
+        <p>2020 年第 3 号公告第七条规定：居民个人从中国境外取得所得的，应当在取得所得的<strong>次年 3 月 1 日至 6 月 30 日内</strong>申报纳税。申报地点为境内任职、受雇单位所在地主管税务机关；没有任职受雇单位的，向户籍所在地或境内经常居住地主管税务机关申报。</p>
+        <p>即使境外已缴税款抵免后无需补税，申报义务仍然存在。未按规定申报缴纳的，按《税收征收管理法》和个人所得税法及其实施条例处理，并按规定纳入个人纳税信用管理。内地与香港已实施金融账户涉税信息自动交换（CRS），境外账户信息存在被税务机关掌握的可能，不宜抱有“境外收入查不到”的侥幸心理。</p>
+
+        <h3>5.5 算例：100 万元期权净收益</h3>
+        <table>
+            <tr>
+                <th style="width:40%;">项目</th>
+                <th style="width:30%;">情形 A：香港未缴所得税</th>
+                <th style="width:30%;">情形 B：香港已缴 15% 利得税</th>
+            </tr>
+            <tr>
+                <td>期权净收益（人民币）</td>
+                <td>1,000,000</td>
+                <td>1,000,000</td>
+            </tr>
+            <tr>
+                <td>香港已缴所得税</td>
+                <td>0</td>
+                <td>150,000</td>
+            </tr>
+            <tr>
+                <td>内地应纳税额（20%）</td>
+                <td>200,000</td>
+                <td>200,000</td>
+            </tr>
+            <tr>
+                <td>可抵免的境外税额</td>
+                <td>0</td>
+                <td>150,000（未超 20% 抵免限额）</td>
+            </tr>
+            <tr>
+                <td>内地实际补税</td>
+                <td><strong>200,000</strong></td>
+                <td><strong>50,000</strong></td>
+            </tr>
+        </table>
+        <p class="small">以上为简化算例，未考虑汇率折算、费用扣除、其他所得合并、税收协定等因素，仅用于说明“香港不征税 ≠ 内地不征税”。</p>
+
+        <div class="risk-item">
+            <strong>核心风险：</strong>把“香港不征资本利得税”误读为“内地也不征税”，是跨境期权投资最常见的税务误区。中国税务居民的境外期权收益，一般需要按财产转让所得 20% 申报纳税；未申报可能面临补税、滞纳金、罚款和纳税信用影响。
+        </div>
+    </div>
+
+    <h2 id="chapter6">六、为什么沪港通免税政策不覆盖期权？</h2>
+    <div class="info-box">
+        <h3>6.1 政策原文</h3>
+        <div class="highlight">
+            《财政部 税务总局 中国证监会关于延续实施沪港、深港股票市场交易互联互通机制和内地与香港基金互认有关个人所得税政策的公告》（财政部 税务总局 中国证监会公告 2023 年第 23 号，2023 年 8 月 21 日）规定：<br><br>
+            “一、对内地个人投资者通过沪港通、深港通投资香港联交所上市股票取得的转让差价所得和通过基金互认买卖香港基金份额取得的转让差价所得，继续暂免征收个人所得税。<br>
+            二、本公告执行至 2027 年 12 月 31 日。”
+        </div>
+
+        <h3>6.2 三个适用条件，期权一个都不满足</h3>
+        <table>
+            <tr>
+                <th style="width:22%;">适用条件</th>
+                <th style="width:44%;">政策要求</th>
+                <th style="width:34%;">港股期权是否满足</th>
+            </tr>
+            <tr>
+                <td>投资通道</td>
+                <td>必须通过沪港通或深港通</td>
+                <td><span class="tag-red">不满足</span> 港股通不能交易期权。</td>
+            </tr>
+            <tr>
+                <td>投资标的</td>
+                <td>香港联交所上市的股票（基金互认另有香港基金份额）</td>
+                <td><span class="tag-red">不满足</span> 期权是衍生品合约，不是股票。</td>
+            </tr>
+            <tr>
+                <td>所得类型</td>
+                <td>转让差价所得</td>
+                <td><span class="tag-orange">即使有所得，也不是政策所指的股票转让差价</span></td>
+            </tr>
+        </table>
+
+        <h3>6.3 政策沿革与目的</h3>
+        <p>这项免税政策是配合互联互通机制推出的，最早可追溯到财税〔2014〕81 号（沪港通）和财税〔2016〕127 号（深港通），此后多次延续，现行文件是 2023 年第 23 号，执行至 2027 年 12 月 31 日。政策目的是降低内地个人通过互联互通投资港股股票的税负，促进两地市场互联互通，而不是普遍豁免所有境外证券或衍生品收益。</p>
+
+        <h3>6.4 港股通股票与港股期权的税负对比</h3>
+        <table>
+            <tr>
+                <th style="width:24%;">维度</th>
+                <th style="width:38%;">港股通股票</th>
+                <th style="width:38%;">港股期权</th>
+            </tr>
+            <tr>
+                <td>能否通过港股通交易</td>
+                <td><span class="tag-green">可以</span></td>
+                <td><span class="tag-red">不可以</span></td>
+            </tr>
+            <tr>
+                <td>香港印花税</td>
+                <td>股票转让 0.1%（买卖双方各 0.1%）</td>
+                <td>期权合约免；行权交收正股时按股票转让 0.1%（买卖双方各 0.1%）</td>
+            </tr>
+            <tr>
+                <td>香港所得税</td>
+                <td>资本性质一般不课税；营业行为按利得税</td>
+                <td>资本性质一般不课税；营业行为按利得税</td>
+            </tr>
+            <tr>
+                <td>内地个人所得税</td>
+                <td>符合条件者暂免转让差价个税（至 2027-12-31）；股息红利另按规则处理</td>
+                <td>无专门免税政策，一般按财产转让所得 20% 申报</td>
+            </tr>
+            <tr>
+                <td>政策依据</td>
+                <td>财政部 税务总局 中国证监会公告 2023 年第 23 号</td>
+                <td>《个人所得税法》；财政部 税务总局公告 2020 年第 3 号</td>
+            </tr>
+        </table>
+
+        <div class="moat-item">
+            <strong>结论：</strong>“港股通股票转让差价暂免个税”是一项有明确通道、标的和所得类型限制的专项优惠，不能类推到港股期权。期权既不能通过港股通交易，也不属于“香港联交所上市股票”的转让差价，因此不能享受该免税政策。
+        </div>
+    </div>
+
+    <h2 id="chapter7">七、常见误区与合规提示</h2>
+    <div class="info-box">
+        <div class="risk-item">
+            <strong>误区 1：香港不征资本利得税，所以内地也不用交。</strong><br>
+            错。香港不征资本利得税，只说明香港层面一般不课税；中国税务居民仍要就全球所得在内地申报，期权收益一般按财产转让所得 20% 纳税。
+        </div>
+        <div class="risk-item">
+            <strong>误区 2：沪港通股票差价免税，所以期权也免税。</strong><br>
+            错。2023 年第 23 号公告的免税范围是“通过沪港通/深港通投资香港联交所上市股票取得的转让差价所得”，期权不在其中。
+        </div>
+        <div class="risk-item">
+            <strong>误区 3：每年 5 万美元额度可以拿去炒港股/期权。</strong><br>
+            错。5 万美元是个人便利化购汇额度，属于经常项目用途；《个人购汇申请书》明确不得用于境外证券投资等尚未开放的资本项目。
+        </div>
+        <div class="risk-item">
+            <strong>误区 4：在香港券商开户就天然合规。</strong><br>
+            错。2026 年 5 月 22 日起，八部门开展 2 年集中整治，境外机构不得在境内非法展业；富途、老虎、长桥等已对内地存量客户执行“只卖出、只出金”。开户主体、资金来源、交易行为都需合规。
+        </div>
+        <div class="risk-item">
+            <strong>误区 5：期权行权不用交印花税。</strong><br>
+            错。期权合约买卖本身免印花税，但行权/被指定分配导致正股交收时，要按股票转让缴 0.1% 印花税，买卖双方各 0.1%。
+        </div>
+
+        <h3>合规提示</h3>
+        <ul>
+            <li>先判断自己是否为中国税务居民；如果是，境外期权收益通常需要申报。</li>
+            <li>保留交易记录、完税凭证、汇率折算依据，按次年 3 月 1 日至 6 月 30 日申报境外所得。</li>
+            <li>不要使用地下钱庄、他人额度、虚假申报用途等方式跨境转移资金。</li>
+            <li>不要自行把境外期权亏损冲抵境内工资、经营所得；亏损扣除需有明确依据并与主管税务机关确认。</li>
+            <li>涉及大额收益或复杂结构时，建议咨询执业税务师、律师或香港持牌税务顾问。</li>
+        </ul>
+        <p class="small">本文基于截至 2026-12-04 可公开检索的法规、监管文件和港交所资料整理。政策可能变化，实际适用请以官方最新文件及主管机关认定为准。</p>
+    </div>
+
+    <h2 id="chapter8">八、资料来源</h2>
+    <div class="info-box">
+        <ul class="source-list">
+            <li>港交所：《滬深港股票市場交易互聯互通機制（「滬港通／深港通」）投資者資料文件》，关于港股通合资格证券仅主板股票及 ETF 的说明。<br><a href="https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Getting-Started/Information-Booklet-and-FAQ/Investor_Book_Cn.pdf" target="_blank" rel="noopener">https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Getting-Started/Information-Booklet-and-FAQ/Investor_Book_Cn.pdf</a></li>
+            <li>港交所：《滬深港股票市場交易互聯互通機制常問問題》第 1.4 条（2023-03-13 更新）。<br><a href="https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Getting-Started/Information-Booklet-and-FAQ/FAQ/FAQ_C.pdf" target="_blank" rel="noopener">https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Getting-Started/Information-Booklet-and-FAQ/FAQ/FAQ_C.pdf</a></li>
+            <li>中国证监会：《内地与香港股票市场交易互联互通机制若干规定》第二条，互联互通买卖“规定范围内的对方交易所上市的股票”。<br><a href="https://www.csrc.gov.cn/csrc/c101932/c1045340/1045340/files/%E9%99%84%E4%BB%B6%EF%BC%9A%E3%80%8A%E5%86%85%E5%9C%B0%E4%B8%8E%E9%A6%99%E6%B8%AF%E8%82%A1%E7%A5%A8%E5%B8%82%E5%9C%BA%E4%BA%A4%E6%98%93%E4%BA%92%E8%81%94%E4%BA%92%E9%80%9A%E6%9C%BA%E5%88%B6%E8%8B%A5%E5%B9%B2%E8%A7%84%E5%AE%9A%E3%80%8B.pdf" target="_blank" rel="noopener">中国证监会官网 PDF</a></li>
+            <li>上海证券交易所：《上海证券交易所沪港通业务实施办法（2024 年修订）》第 106 条，个人投资者 50 万元资产门槛。<br><a href="https://www.sse.com.cn/lawandrules/sselawsrules2025/global/hkexsc/c/c_20251017_10795123.shtml" target="_blank" rel="noopener">https://www.sse.com.cn/lawandrules/sselawsrules2025/global/hkexsc/c/c_20251017_10795123.shtml</a></li>
+            <li>港交所：股票期权产品页（合约细则、行权费 2.00 港元、交易所费用第一/二/三类 3.00/1.00/0.50 港元，页面更新至 2026-11-13）。<br><a href="https://www.hkex.com.hk/products/listed-derivatives/single-stock/stock-options?sc_lang=zh-HK" target="_blank" rel="noopener">https://www.hkex.com.hk/products/listed-derivatives/single-stock/stock-options?sc_lang=zh-HK</a></li>
+            <li>港交所：《期權結算運作程序》第 13.4 条，期权交易毋须缴印花税，行使及指定分配产生的股票交易须缴印花税。<br><a href="https://www.hkex.com.hk/-/media/HKEX-Market/Services/Rules-and-Forms-and-Fees/Rules/SEOCH/Operational-Procedures/CHAP13_C.pdf" target="_blank" rel="noopener">https://www.hkex.com.hk/-/media/HKEX-Market/Services/Rules-and-Forms-and-Fees/Rules/SEOCH/Operational-Procedures/CHAP13_C.pdf</a></li>
+            <li>香港税务局：《印花税收费表》，证券买卖或转让成交单据 0.1%（2023-11-17 起）。<br><a href="https://www.gov.hk/tc/residents/taxes/docs/IRSD123(C).pdf" target="_blank" rel="noopener">https://www.gov.hk/tc/residents/taxes/docs/IRSD123(C).pdf</a></li>
+            <li>香港税务局：《利得税》——课税范围、资本资产利润除外、利得税税率（法团 16.5%、法团以外人士 15%；两级制 8.25%/7.5%）。<br><a href="https://www.ird.gov.hk/chs/tax/bus_pft.htm" target="_blank" rel="noopener">https://www.ird.gov.hk/chs/tax/bus_pft.htm</a></li>
+            <li>香港税务局：《税务条例释义及执行指引》第 21 号（DIPN 21）——利润来源地。<br><a href="https://www.ird.gov.hk/chs/pdf/dipn21.pdf" target="_blank" rel="noopener">https://www.ird.gov.hk/chs/pdf/dipn21.pdf</a></li>
+            <li>财政部 税务总局 中国证监会公告 2023 年第 23 号：《关于延续实施沪港、深港股票市场交易互联互通机制和内地与香港基金互认有关个人所得税政策的公告》（2023-08-21，执行至 2027-12-31）。<br><a href="https://szs.mof.gov.cn/zhengcefabu/202308/t20230822_3903476.htm" target="_blank" rel="noopener">https://szs.mof.gov.cn/zhengcefabu/202308/t20230822_3903476.htm</a></li>
+            <li>财政部 税务总局公告 2020 年第 3 号：《关于境外所得有关个人所得税政策的公告》（2020-01-17），境外所得范围、抵免限额、次年 3 月 1 日至 6 月 30 日申报。<br><a href="https://www.gov.cn/zhengce/zhengceku/2020-01/22/content_5471604.htm" target="_blank" rel="noopener">https://www.gov.cn/zhengce/zhengceku/2020-01/22/content_5471604.htm</a></li>
+            <li>新华社：《老虎、富途、长桥将被罚 2 年集中整治如何影响跨境炒股投资者》（2026-05-22）。<br><a href="http://www.xinhuanet.com/legal/20260522/844f4dc5cbcb49df93e94b08cdad736d/c.html" target="_blank" rel="noopener">http://www.xinhuanet.com/legal/20260522/844f4dc5cbcb49df93e94b08cdad736d/c.html</a></li>
+            <li>中国经济网：《非法跨境展业整治进入执行阶段 3 家跨境券商启动“单向退出”》（2026-06-13）。<br><a href="http://www.ce.cn/xwzx/gnsz/gdxw/202606/t20260613_3029457.shtml" target="_blank" rel="noopener">http://www.ce.cn/xwzx/gnsz/gdxw/202606/t20260613_3029457.shtml</a></li>
+            <li>国家外汇管理局：《个人购汇申请书》“六不得”，不得用于境外买房、证券投资等尚未开放的资本项目。<br><a href="https://www.safe.gov.cn/safe/file/file/20210402/e2fa858a17324b07973e9931e6361a75.pdf" target="_blank" rel="noopener">https://www.safe.gov.cn/safe/file/file/20210402/e2fa858a17324b07973e9931e6361a75.pdf</a></li>
+            <li>证券时报：《富途、老虎、长桥相继公告！整治细则落地，跨境投资面临合规大考》（2026-05-31），提及 QDII、港股通、跨境理财通等合规渠道。<br><a href="https://www.stcn.com/article/detail/3944717.html" target="_blank" rel="noopener">https://www.stcn.com/article/detail/3944717.html</a></li>
+        </ul>
+        <p class="small">资料检索与核对日期：2026-12-04。本文不构成税务、法律或投资意见。</p>
+    </div>
+</body>
+</html>
