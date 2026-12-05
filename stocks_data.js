@@ -146,7 +146,8 @@
         {code:'TSM',name:'Taiwan Semiconductor（台积电）- 全球最大晶圆代工厂/先进制程+CoWoS封装双垄断/AI芯片唯一量产入口',href:'tsm.html'},
         {code:'NVDA',name:'NVIDIA（英伟达）- AI算力霸主/GPU+CUDA+NVLink机柜与网络全栈平台',href:'nvda.html'},
         {code:'LOPE',name:'Grand Canyon Education（大峡谷教育）- 美国大学运营外包服务商/GCU学费分成60%/2041年长约',href:'lope.html'},
-        {code:'CW',name:'Curtiss-Wright（柯蒂斯-莱特）- 航空国防/核海军关键部件隐形冠军/核潜艇主泵+航母拦阻系统+反应堆保护系统',href:'cw.html'}
+        {code:'CW',name:'Curtiss-Wright（柯蒂斯-莱特）- 航空国防/核海军关键部件隐形冠军/核潜艇主泵+航母拦阻系统+反应堆保护系统',href:'cw.html'},
+        {code:'TTAM',name:'Titan America（泰坦美国）- 美国东海岸水泥/骨料/预拌混凝土垂直一体化龙头/希腊TITAN分拆',href:'ttam.html'}
     ];
 
     // 暴露为全局变量
