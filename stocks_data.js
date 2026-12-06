@@ -147,7 +147,8 @@
         {code:'NVDA',name:'NVIDIA（英伟达）- AI算力霸主/GPU+CUDA+NVLink机柜与网络全栈平台',href:'nvda.html'},
         {code:'LOPE',name:'Grand Canyon Education（大峡谷教育）- 美国大学运营外包服务商/GCU学费分成60%/2041年长约',href:'lope.html'},
         {code:'CW',name:'Curtiss-Wright（柯蒂斯-莱特）- 航空国防/核海军关键部件隐形冠军/核潜艇主泵+航母拦阻系统+反应堆保护系统',href:'cw.html'},
-        {code:'TTAM',name:'Titan America（泰坦美国）- 美国东海岸水泥/骨料/预拌混凝土垂直一体化龙头/希腊TITAN分拆',href:'ttam.html'}
+        {code:'TTAM',name:'Titan America（泰坦美国）- 美国东海岸水泥/骨料/预拌混凝土垂直一体化龙头/希腊TITAN分拆',href:'ttam.html'},
+        {code:'WMS',name:'Advanced Drainage Systems（ADS）- 北美HDPE波纹排水管与雨洪管理龙头/塑料回收垂直整合',href:'wms.html'}
     ];
 
     // 暴露为全局变量

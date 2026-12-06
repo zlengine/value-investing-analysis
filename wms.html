@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Drainage Systems (WMS) 价值投资分析</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #1a5276;
+            font-size: 2.2em;
+            margin-bottom: 5px;
+        }
+        h2 {
+            color: #1a5276;
+            border-bottom: 2px solid #2e86c1;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        h3 { color: #2c3e50; margin-top: 20px; }
+        h4 { color: #2c3e50; margin-top: 15px; }
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        .info-box {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            background-color: white;
+        }
+        th, td {
+            padding: 10px 14px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        th { background-color: #1a5276; color: white; font-weight: bold; }
+        tr:nth-child(even) { background-color: #f8f9fa; }
+        tr:hover { background-color: #eaf2f8; }
+        .highlight {
+            background: #fef9e7;
+            border-left: 4px solid #2e86c1;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .chart-container {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .moat-item {
+            background: #eafaf1;
+            border-left: 4px solid #27ae60;
+            padding: 12px 18px;
+            margin: 10px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .risk-item {
+            background: #fdedec;
+            border-left: 4px solid #e74c3c;
+            padding: 12px 18px;
+            margin: 10px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .tag {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: bold;
+            color: white;
+        }
+        .tag-green { background-color: #27ae60; }
+        .tag-orange { background-color: #e67e22; }
+        .tag-red { background-color: #e74c3c; }
+        .rating-stars { color: #f39c12; font-size: 1.2em; }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .summary-card {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .summary-card .value { font-size: 1.5em; font-weight: bold; color: #1a5276; }
+        .summary-card .label { color: #7f8c8d; font-size: 0.9em; margin-top: 5px; }
+        .section-nav {
+            background: white;
+            border-radius: 10px;
+            padding: 15px 25px;
+            margin: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .section-nav a {
+            display: inline-block;
+            margin: 5px 10px;
+            padding: 6px 14px;
+            background: #eaf2f8;
+            color: #1a5276;
+            text-decoration: none;
+            border-radius: 15px;
+            font-size: 0.9em;
+        }
+        .section-nav a:hover { background: #2e86c1; color: white; }
+        .top-nav-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 44px;
+            background: #2c3e50;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 0 20px;
+            z-index: 999;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            gap: 8px;
+        }
+        .top-nav-link {
+            color: white;
+            padding: 6px 16px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-size: 13px;
+            transition: background 0.2s;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-nav-bar"></div>
+    <script src="nav_bar.js?v=20260624"></script>
+    <span id="topbarCode" style="display:none;">WMS</span>
+
+    <h1>Advanced Drainage Systems (NYSE: WMS)</h1>
+    <p class="subtitle">沃伦·巴菲特/查理·芒格风格 · 价值投资基本面分析 | 更新日期：2026年12月6日</p>
+
+    <div class="section-nav">
+        <a href="#chapter1">公司基本信息</a>
+        <a href="#chapter2">业务分析</a>
+        <a href="#chapter3">产品竞争力分析</a>
+        <a href="#chapter4">历史财务指标</a>
+        <a href="#chapter5">债务分析</a>
+        <a href="#chapter6">管理层与公司文化</a>
+        <a href="#chapter7">竞争分析</a>
+        <a href="#chapter8">利润分配分析</a>
+        <a href="#chapter9">投资总结</a>
+    </div>
+
+    <div class="highlight">
+        <strong>阅读提示（财年口径）：</strong>ADS 财年截至每年 <strong>3月31日</strong>。本文"FY2026"指 <strong>2025年4月1日至2026年3月31日</strong>，不等于自然年2026；"FY2027上半年"指2026年4月1日至9月30日。最新完整年报为FY2026 10-K（2026年5月21日提交）；最新季报为FY2027 Q2 10-Q（截至2026年9月30日）。股价与市值截至2026年12月3日收盘。
+    </div>
+
+    <!-- ===================== 第一章 ===================== -->
+    <h2 id="chapter1">一、公司基本信息</h2>
+    <div class="info-box">
+        <table>
+            <tr><td style="width:28%;font-weight:bold;">公司全称</td><td>Advanced Drainage Systems, Inc.（简称 ADS）</td></tr>
+            <tr><td style="font-weight:bold;">股票代码</td><td>WMS（纽约证券交易所 NYSE）</td></tr>
+            <tr><td style="font-weight:bold;">总部</td><td>美国俄亥俄州 Hilliard（4024 Green Stripe Lane）</td></tr>
+            <tr><td style="font-weight:bold;">成立时间</td><td>1966年；2014年在纽交所上市</td></tr>
+            <tr><td style="font-weight:bold;">财年</td><td>每年4月1日—次年3月31日（FY2026已于2026年3月31日结束）</td></tr>
+            <tr><td style="font-weight:bold;">最新股价</td><td>$120.80（2026年12月3日收盘）；52周区间约 $110.76—$179.32</td></tr>
+            <tr><td style="font-weight:bold;">已发行股本</td><td>约 7,383 万股（2026年10月29日，10-Q）</td></tr>
+            <tr><td style="font-weight:bold;">市值</td><td>约 <strong>$89.2亿</strong>（$8.92B，按$120.80计算）</td></tr>
+            <tr><td style="font-weight:bold;">净债务</td><td>约 <strong>$16.20亿</strong>（2026年9月30日）；企业价值 EV 约 <strong>$105亿</strong></td></tr>
+            <tr><td style="font-weight:bold;">员工人数</td><td>超过 6,000 人（FY2026 年报）</td></tr>
+            <tr><td style="font-weight:bold;">业务定位</td><td>北美最大的 HDPE（高密度聚乙烯）波纹排水管与雨洪管理（Stormwater）系统制造商；同时通过 Infiltrator 平台经营现场污水处理（Wastewater/化粪池与高级处理）</td></tr>
+            <tr><td style="font-weight:bold;">收入结构（FY2026）</td><td>Stormwater 78.6% / Wastewater 21.4%；美国 94%、加拿大 4%、其他国际 2%</td></tr>
+            <tr><td style="font-weight:bold;">终端市场（FY2026）</td><td>非住宅建筑 46%、住宅 37%、基础设施 6%、农业 5%、国际 6%</td></tr>
+        </table>
+        <div class="highlight">
+            <strong>一句话理解：</strong>ADS 卖的不是"塑料管"，而是"把雨水从A点安全、合规、低成本地搬到B点，并在此过程中储存、过滤、下渗"的一整套水管理方案。它的核心客户是承包商、分销商、工程设计师和市政/开发商；核心能力是<strong>规模化制造 + 北美最大自有车队 + 塑料回收垂直整合 + 规范/图纸指定</strong>。
+        </div>
+    </div>
+
+    <!-- ===================== 第二章 ===================== -->
+    <h2 id="chapter2">二、业务分析</h2>
+    <div class="info-box">
+        <h3>2.1 公司到底做什么（给120岁的人也能听懂的版本）</h3>
+        <p>下雨时，如果水排不走，道路会被淹、地下室会进水、工地会停工。传统做法是用混凝土管、金属管或砖砌沟渠把水引走。ADS 的做法是：用<strong>塑料（主要是回收的HDPE）</strong>做成轻便、耐腐蚀、可以快速拼接的波纹管、雨水箱、集水井和过滤装置，代替沉重的混凝土/金属产品。塑料管更轻，两个工人就能搬，安装快，接头少，寿命长——这就是公司反复讲的"<strong>材料转换（material conversion）</strong>"故事。</p>
+        <p>水管理被公司拆成四步：<strong>捕获（Capture）→ 输送（Convey）→ 储存（Store）→ 处理（Treat）</strong>。ADS 的产品组合覆盖全部四步：</p>
+        <table>
+            <tr><th>环节</th><th>代表产品/品牌</th><th>作用</th></tr>
+            <tr><td>捕获</td><td>Nyloplast 雨水斗/集水井、NDS 排水格栅</td><td>把地表水收集进系统</td></tr>
+            <tr><td>输送</td><td>ADS 单壁/双壁/三壁 HDPE 波纹管、Highway 排水管</td><td>把水从工地/道路/农田输送到排放点</td></tr>
+            <tr><td>储存</td><td>StormTech 地下蓄水腔、NDS 雨水箱、StormTrap（拟收购）</td><td>暴雨时暂存雨水，削减峰值流量</td></tr>
+            <tr><td>处理</td><td>Infiltrator 化粪池/渗滤系统、Orenco 高级处理、ADS 水质过滤</td><td>现场污水处理、雨水净化与下渗</td></tr>
+        </table>
+
+        <h3>2.2 两个报告分部（FY2026起）</h3>
+        <p>2026年2月完成 NDS 收购后，公司把报告分部从原来的 "Pipe / International / Infiltrator / Allied" 重构为两个：<strong>Stormwater（雨洪）</strong>与<strong>Wastewater（污水）</strong>。这是理解 FY2026 及以后报表的关键。</p>
+        <table>
+            <tr><th>分部</th><th>FY2026 收入</th><th>占比</th><th>同比</th><th>主要内容</th></tr>
+            <tr><td><strong>Stormwater</strong></td><td>$23.974亿</td><td>78.6%</td><td>+3.1%</td><td>原 Pipe + International + Allied Products（含 StormTech、Nyloplast、NDS）</td></tr>
+            <tr><td><strong>Wastewater</strong></td><td>$6.530亿</td><td>21.4%</td><td>+13.0%</td><td>原 Infiltrator 分部（含 Orenco）</td></tr>
+            <tr><td><strong>合计</strong></td><td><strong>$30.504亿</strong></td><td>100%</td><td>+5.0%</td><td>—</td></tr>
+        </table>
+        <p>按产品大类，FY2026 大致为：<strong>Pipe（管材）约52%、Allied（盟友产品/雨水配件）约26%、Onsite Wastewater（现场污水）约22%</strong>（公司2026年投资者日材料）。Infiltrator 与 Allied 合计占收入约48%，且 FY2026 分别增长14%与13%——这是公司利润率提升的核心来源。</p>
+
+        <h3>2.3 收入按终端市场与地区拆分</h3>
+        <table>
+            <tr><th>终端市场</th><th>FY2026 占比</th><th>需求驱动</th><th>周期性</th></tr>
+            <tr><td>非住宅建筑（Non-residential）</td><td>46%</td><td>商业/工业/数据中心/仓储项目，规范要求雨水管理</td><td><span class="tag tag-orange">中高</span> 利率与资本开支周期敏感</td></tr>
+            <tr><td>住宅建筑（Residential）</td><td>37%</td><td>新房开工、住宅区雨水排放、化粪池更换</td><td><span class="tag tag-red">高</span> 对按揭利率最敏感</td></tr>
+            <tr><td>基础设施（Infrastructure）</td><td>6%</td><td>公路、机场、市政排水、IIJA等公共投资</td><td><span class="tag tag-green">较低</span> 长周期、政策驱动</td></tr>
+            <tr><td>农业（Agriculture）</td><td>5%</td><td>农田排水、畜牧废水</td><td><span class="tag tag-orange">中</span> 农产品价格与天气</td></tr>
+            <tr><td>国际（加拿大/墨西哥/出口）</td><td>6%</td><td>加拿大、墨西哥及出口</td><td><span class="tag tag-orange">中</span> 汇率与当地建设周期</td></tr>
+        </table>
+        <div class="highlight">
+            <strong>关于"2022年出售国际业务"的核实说明：</strong>本次查阅 FY2023—FY2026 的 10-K/10-Q 与业绩公告，<strong>未发现公司整体出售国际业务的记录</strong>。相反，FY2026 年报仍披露美国94%、加拿大4%、其他国际2%的收入结构，加拿大子公司仍运营4座工厂、约350名员工；2024与2026财年现金流量表中的"divestiture"仅为2,700万与3,300万美元的小额资产处置。若市场流传"2022年出售国际业务"，更可能是对某笔小型资产/合资权益处置的误读，<strong>不能作为分析前提</strong>。公司真实的2022年动作是5月收购 Cultec（雨水腔体），而非出售国际业务。
+        </div>
+
+        <h3>2.4 商业模式：钱是怎么赚的</h3>
+        <ul>
+            <li><strong>制造规模化：</strong>约70座工厂、40个配送中心（公司口径），就近生产、就近交付，运输半径决定成本，工厂网络本身就是壁垒。</li>
+            <li><strong>自有车队：</strong>北美最大的公司自有运输车队之一，交付时效与服务质量是分销商选择ADS的重要原因。</li>
+            <li><strong>回收—造粒—管材一体化：</strong>公司是北美最大塑料回收企业之一，FY2026购买约3.91亿磅回收塑料，消耗了美国约30%的回收HDPE瓶片。回收料成本低于原生树脂，形成结构性成本优势，也带来ESG溢价。</li>
+            <li><strong>规范与图纸指定：</strong>雨水产品一旦被工程设计图纸指定、通过地方规范审批，后续项目会沿用；这是"To B规格锁定"型护城河。</li>
+            <li><strong>并购扩张：</strong>用现金流持续买入相邻品类（Infiltrator、Orenco、NDS、StormTrap），把"管材商"升级为"水管理平台"。</li>
+        </ul>
+
+        <h3>2.5 关键并购与组合演变</h3>
+        <table>
+            <tr><th>时间</th><th>标的</th><th>对价</th><th>战略意义</th></tr>
+            <tr><td>2019年8月</td><td>Infiltrator Water Technologies</td><td>约$10.8亿</td><td>进入现场污水（化粪池/渗滤/高级处理），第二大并购；Wastewater分部的前身</td></tr>
+            <tr><td>2022年5月</td><td>Cultec</td><td>约$4,900万</td><td>补充雨水储存腔体</td></tr>
+            <tr><td>2024年10月</td><td>Orenco Systems</td><td>购买价$2.56亿（公允价值约$2.373亿）</td><td>增强分散式污水高级处理能力</td></tr>
+            <tr><td>2025年5月</td><td>River Valley Pipe</td><td>约$1,880万</td><td>中西部管材产能补充</td></tr>
+            <tr><td>2026年2月</td><td>NDS（Norma Group 水管理业务）</td><td>约$10亿（税盾后约$8.75亿）</td><td>公司史上第二大并购；补齐零售/分销渠道与雨水配件，Allied占比提升</td></tr>
+            <tr><td>2026年11月（拟）</td><td>StormTrap</td><td>约$5.30亿（税盾后约$4.50亿）</td><td>大型、空间受限、高工程化雨水储存方案；预计2026年四季度交割</td></tr>
+        </table>
+
+        <h3>2.6 树脂成本、周期与季节性的真实影响</h3>
+        <p>HDPE 树脂是最大原材料，价格随油价、供需、关税和回收料供应波动。公司的应对方式是"<strong>价格/成本对冲</strong>"：树脂上涨时提价，下跌时让利，目标是把美元毛利额守住而不是毛利率。FY2026 管理层表示"在财年末段把价格与上涨成本对齐"；FY2027 Q2 则表示"材料通胀低于预期，因此减少了原计划提价"。这说明<strong>公司有转嫁能力，但存在时滞</strong>——季度毛利率会随树脂与价格的时间差波动。</p>
+        <p>季节性：美国 construction season 集中在春夏，公司财年 Q1（4—6月）与 Q2（7—9月）最强，Q4（1—3月）最弱。因此<strong>单季同比</strong>比环比更有意义，且严寒/多雨会直接压低出货。</p>
+        <div class="risk-item">
+            <strong>FY2027 需求展望（管理层原话要点）：</strong>2026年5月指引 FY2027 收入 $33.5—35.5亿、调整后EBITDA $10.0—10.5亿；2026年11月因利率与地缘不确定性下调收入至 <strong>$33.0—34.0亿</strong>，但维持调整后EBITDA <strong>$10.0—10.3亿</strong>，资本开支约$2亿。管理层称"需求环境比5月时更软"，但"价格/成本与生产力足以守住利润"。
+        </div>
+    </div>
+
+    <!-- ===================== 第三章 ===================== -->
+    <h2 id="chapter3">三、产品竞争力分析</h2>
+    <div class="info-box">
+        <p>本章按三个产品群逐一评估<strong>可替代性、客户转换成本、定价权</strong>，并在最后做消费者/客户视角的"为什么选它 / 为什么离开它"双向测试。评级采用五级制，颜色标签：绿=有利，橙=中性，红=不利。</p>
+
+        <h3>3.1 产品群一：HDPE 波纹管（Pipe，约占收入52%）</h3>
+        <table>
+            <tr><th>维度</th><th>评级</th><th>分析</th></tr>
+            <tr>
+                <td>可替代性</td>
+                <td><span class="tag tag-orange">中等</span></td>
+                <td>直接替代品：混凝土管（RCP）、波纹金属管（CMP）、PVC管、砖砌沟渠。HDPE优点是轻、耐腐蚀、柔性抗沉降、接头少、安装快；弱点是环刚度不如混凝土、对回填质量敏感、在大口径/重载场景要与混凝土竞争。替代趋势：<strong>缓慢向塑料转换</strong>（材料转换是ADS的核心增长逻辑），但混凝土在市政大项目仍有稳固地位。</td>
+            </tr>
+            <tr>
+                <td>客户转换成本</td>
+                <td><span class="tag tag-orange">中低</span></td>
+                <td>对承包商：转换主要是学习成本与安装习惯，HDPE安装更简单，转换成本不高；对设计师/业主：一旦规范与图纸指定了某类产品，变更有审批与责任成本，转换成本中等。总体上管材偏"工程品"，不是纯大宗商品，但也不是强锁定。</td>
+            </tr>
+            <tr>
+                <td>定价权</td>
+                <td><span class="tag tag-orange">中等</span></td>
+                <td>历史上能随树脂涨价提价，FY2022—FY2023 提价显著；但管材竞争者（JM Eagle、Prinsco、Lane、地方厂商）众多，价格透明，提价过快会丢份额。巴菲特测试："提价10%客户会走吗？"——<strong>部分会走</strong>，尤其是价格敏感的分销商与大型承包商。定价权来自规模/交付/规格，而非品牌溢价。</td>
+            </tr>
+        </table>
+        <p><strong>综合竞争力：★★★★☆（4/5）</strong>——成本与交付领先，但产品本身偏工程 commodity，护城河是"规模+网络+规范"，不是专利。</p>
+
+        <h3>3.2 产品群二：Allied 雨水配件与储存（StormTech、Nyloplast、NDS、Cultec，约占26%）</h3>
+        <table>
+            <tr><th>维度</th><th>评级</th><th>分析</th></tr>
+            <tr>
+                <td>可替代性</td>
+                <td><span class="tag tag-green">较低</span></td>
+                <td>地下蓄水腔、雨水斗、过滤装置需要与管材系统配套，且要通过地方雨水规范/水质标准。替代品有混凝土蓄水池、金属腔体、其他塑料腔体（StormTrap、Brentwood、Contech），但"系统兼容+工程计算支持+全国供货"的组合稀缺。趋势：随着城市雨水径流法规趋严（MS4、绿色基础设施），需求结构性增加。</td>
+            </tr>
+            <tr>
+                <td>客户转换成本</td>
+                <td><span class="tag tag-green">中高</span></td>
+                <td>设计师一旦用ADS/StormTech的工程手册做了水力计算并写入图纸，换品牌要重做计算与审批；承包商已备货/已培训班组，换品牌有学习与库存成本；分销商已建SKU与货架，转换有运营成本。NDS还覆盖零售渠道（家得宝/劳氏等），货架与品牌认知形成额外粘性。</td>
+            </tr>
+            <tr>
+                <td>定价权</td>
+                <td><span class="tag tag-green">较强</span></td>
+                <td>配件/系统类产品毛利率显著高于裸管，客户买的是"合规+省事+责任转移"，对价格敏感度低于管材。FY2026 Allied 增长13%，价格/结构贡献为正。巴菲特测试：提价10%，大部分项目会接受，因为配件占项目总成本比例小、更换风险大。</td>
+            </tr>
+        </table>
+        <p><strong>综合竞争力：★★★★★（5/5）</strong>——这是ADS利润率与护城河最好的部分，也是并购（NDS、StormTrap）重点加码的方向。</p>
+
+        <h3>3.3 产品群三：Wastewater/Infiltrator 现场污水（约占22%）</h3>
+        <table>
+            <tr><th>维度</th><th>评级</th><th>分析</th></tr>
+            <tr>
+                <td>可替代性</td>
+                <td><span class="tag tag-green">低</span></td>
+                <td>替代品：混凝土化粪池、钢制/玻璃钢罐、其他塑料腔体（Norwesco、Snyder、Roth）、集中式污水管网。在无市政管网的郊区/乡村，现场系统是刚需；Infiltrator的塑料腔体比混凝土轻、安装快、抗渗漏，且通过各州卫生部门认证。高级处理（Orenco）替代品更少。趋势：环保法规趋严、老系统更换，需求稳定。</td>
+            </tr>
+            <tr>
+                <td>客户转换成本</td>
+                <td><span class="tag tag-green">中高</span></td>
+                <td> homeowner 更换化粪池是低频、高金额、强监管决策，倾向选有认证、有安装商网络、有售后的品牌；安装商已熟悉Infiltrator的尺寸与施工方法，换品牌要重新培训；各州/县卫生部门的产品认证是硬门槛。转换成本主要来自"合规认证+安装商习惯+ homeowner风险厌恶"。</td>
+            </tr>
+            <tr>
+                <td>定价权</td>
+                <td><span class="tag tag-green">强</span></td>
+                <td>Infiltrator 是北美塑料现场污水系统第一品牌，FY2026 增长13%（含Orenco），价格/结构为正。 homeowner 对几千美元的化粪池更换缺乏价格参照，更看重可靠与合规；安装商看重供货与售后。巴菲特测试：提价10%，多数 homeowner 仍会选择认证品牌，流失有限。</td>
+            </tr>
+        </table>
+        <p><strong>综合竞争力：★★★★★（5/5）</strong>——品牌、认证、安装商网络三重锁定，是公司最像"消费品"的业务。</p>
+
+        <h3>3.4 消费者/客户视角的双向测试</h3>
+        <h4>正面测试：我为什么选它？</h4>
+        <div class="moat-item">
+            <strong>承包商视角：</strong>"同样一段排水沟，混凝土管要吊车、要养护、接头多、雨天不能施工；ADS的HDPE管两个人就能抬，一天能装完，工期短、人工省、返工少。而且ADS有自有卡车，今天下单明天到工地，不会因为缺货停工。"
+        </div>
+        <div class="moat-item">
+            <strong>设计工程师视角：</strong>"我用StormTech/ADS的工程手册做水力计算，尺寸、流量、承载都有现成表格，审图容易过；换成小品牌，我要重新算、重新报审，责任还说不清。ADS的现场技术支持能帮我出计算书。"
+        </div>
+        <div class="moat-item">
+            <strong>开发商/业主视角：</strong>"项目要拿到雨水排放许可，用ADS的系统化方案（管+腔+过滤）一次过审，减少工期风险；塑料系统寿命长、维护少，长期持有成本低。"
+        </div>
+        <div class="moat-item">
+            <strong> homeowner 视角：</strong>"换化粪池是一辈子可能只做一次的事，我不想贪便宜找没认证的罐子，万一渗漏污染地下水，罚款和返工更贵。Infiltrator是安装商推荐的大牌，有认证、有保修。"
+        </div>
+        <div class="moat-item">
+            <strong>分销商视角：</strong>"ADS SKU全、供货稳、周转快，一个品牌能覆盖管材+配件+雨水系统，减少供应商数量；ADS的销售代表还能帮我做项目报价和技术支持。"
+        </div>
+
+        <h4>反面测试：我为什么离它而去？</h4>
+        <div class="risk-item">
+            <strong>价格敏感的项目：</strong>"这个项目预算很紧，混凝土管/本地小厂的塑料管报价低15%—20%，设计又没指定品牌，我为什么要多花钱？管材埋在地下，业主看不见品牌。"
+        </div>
+        <div class="risk-item">
+            <strong>本地供应更快的竞争者：</strong>"Prinsco/Lane在本地有厂，交期更短、运费更低；ADS的全国网络对我这个区域项目未必是优势。"
+        </div>
+        <div class="risk-item">
+            <strong>树脂价格下跌时的比价：</strong>"树脂跌了，小厂降价抢单，ADS的价格/成本模型反应慢半拍，我就换供应商。"
+        </div>
+        <div class="risk-item">
+            <strong>规范允许替代：</strong>"地方规范只要求'等效产品'，没有指定品牌；StormTrap/Contech的工程方案也能过审，我选报价更低的。"
+        </div>
+        <div class="risk-item">
+            <strong>安装商已投资其他品牌：</strong>"我的班组已经熟悉Norwesco/Snyder的罐体尺寸和安装方法，换Infiltrator要重新培训、重新备件，除非你给我更好的账期。"
+        </div>
+        <div class="highlight">
+            <strong>双向测试结论：</strong>ADS在<strong>系统化配件与污水品牌</strong>上转换成本高、客户"离不开"；在<strong>裸管</strong>上客户"随时可以走"，护城河靠规模和交付而非品牌。整体护城河是"<strong>宽但不均</strong>"：越靠近"合规+设计+系统"，越强；越靠近"标准管材"，越弱。
+        </div>
+    </div>
+
+    <!-- ===================== 第四章 ===================== -->
+    <h2 id="chapter4">四、历史财务指标</h2>
+    <div class="info-box">
+        <h3>4.1 十年收入与净利润</h3>
+        <div class="chart-container">
+            <canvas id="wmsChart" height="110"></canvas>
+        </div>
+        <table>
+            <tr><th>财年（截至3/31）</th><th>收入（$百万）</th><th>毛利率</th><th>净利润（归母，$百万）</th><th>摊薄EPS（$）</th><th>ROE（平均权益）</th></tr>
+            <tr><td>FY2017</td><td>1,257</td><td>23.5%</td><td>33</td><td>0.50</td><td>16.1%</td></tr>
+            <tr><td>FY2018</td><td>1,330</td><td>22.7%</td><td>62</td><td>0.99</td><td>23.4%</td></tr>
+            <tr><td>FY2019</td><td>1,385</td><td>23.6%</td><td>78</td><td>1.22</td><td>22.5%</td></tr>
+            <tr><td>FY2020</td><td>1,674</td><td>18.9%</td><td><span style="color:#e74c3c;">-193</span></td><td>-3.21</td><td><span style="color:#e74c3c;">-42.4%</span></td></tr>
+            <tr><td>FY2021</td><td>1,983</td><td>34.8%</td><td>224</td><td>2.59</td><td>33.3%</td></tr>
+            <tr><td>FY2022</td><td>2,769</td><td>28.9%</td><td>271</td><td>3.15</td><td>31.6%</td></tr>
+            <tr><td>FY2023</td><td>3,071</td><td>36.4%</td><td>507</td><td>6.08</td><td>59.0%</td></tr>
+            <tr><td>FY2024</td><td>2,874</td><td>39.9%</td><td>510</td><td>6.45</td><td>51.6%</td></tr>
+            <tr><td>FY2025</td><td>2,904</td><td>37.7%</td><td>450</td><td>5.76</td><td>33.6%</td></tr>
+            <tr><td><strong>FY2026</strong></td><td><strong>3,050</strong></td><td><strong>38.3%</strong></td><td><strong>426</strong></td><td><strong>5.44</strong></td><td><strong>25.2%</strong></td></tr>
+        </table>
+        <p style="color:#7f8c8d;font-size:0.9em;">注：净利润为归母口径（已扣非控制性权益）；ROE=归母净利润/期初期末平均归母权益。FY2020亏损主要来自并购Infiltrator后的非现金减值/费用与整合成本（当年为一次性扰动），不代表常态盈利能力。数据来源：公司10-K/业绩公告，经MarketBeat、StockAnalysis交叉核对。</p>
+
+        <h3>4.2 杠杆与估值指标</h3>
+        <table>
+            <tr><th>财年</th><th>总债务/总资产</th><th>权益乘数（资产/权益）</th><th>P/E（财年末）</th><th>ROIC</th></tr>
+            <tr><td>FY2022</td><td>37.7%</td><td>2.40x</td><td>37.2x</td><td>16.6%</td></tr>
+            <tr><td>FY2023</td><td>47.4%</td><td>3.45x</td><td>13.5x</td><td>27.4%</td></tr>
+            <tr><td>FY2024</td><td>43.0%</td><td>2.79x</td><td>26.2x</td><td>27.0%</td></tr>
+            <tr><td>FY2025</td><td>40.5%</td><td>2.39x</td><td>18.7x</td><td>21.9%</td></tr>
+            <tr><td><strong>FY2026</strong></td><td><strong>41.0%</strong></td><td><strong>2.39x</strong></td><td><strong>25.1x</strong></td><td><strong>17.3%</strong></td></tr>
+        </table>
+        <div class="highlight">
+            <strong>巴菲特/芒格视角：</strong>ADS 的 ROE 在 FY2023—FY2024 高达50%以上，部分来自提价周期与杠杆，属于"真实经营+周期高点"的混合；FY2026 回落到25%，仍属优秀。ROIC 长期在17%—27%，<strong>高于资本成本</strong>，说明增长在创造价值而非毁灭价值。需要警惕的是：ROE 对建筑周期和树脂价格高度敏感，不能把 FY2023 的59%当作常态。
+        </div>
+        <p><strong>最新TTM（截至2026年9月30日）：</strong>收入约$32.6亿、净利润约$4.40亿、调整后EBITDA约$10.4亿、自由现金流约$5.30亿。TTM P/E约20x，EV/EBITDA约10x，FCF收益率约5.9%。</p>
+    </div>
+
+    <!-- ===================== 第五章 ===================== -->
+    <h2 id="chapter5">五、债务分析</h2>
+    <div class="info-box">
+        <h3>5.1 有息负债占比与结构</h3>
+        <table>
+            <tr><th>项目（2026/3/31，$百万）</th><th>金额</th><th>说明</th></tr>
+            <tr><td>总债务（含融资租赁）</td><td>1,846</td><td>含Term Loan B、优先票据与融资租赁</td></tr>
+            <tr><td>现金及等价物</td><td>223</td><td>—</td></tr>
+            <tr><td>净债务（公司披露口径）</td><td><strong>1,549</strong></td><td>总债务及融资租赁减现金</td></tr>
+            <tr><td>总资产</td><td>4,506</td><td>—</td></tr>
+            <tr><td>总负债</td><td>2,623</td><td>—</td></tr>
+            <tr><td>有息负债/总资产</td><td>41.0%</td><td>其中融资租赁约$1.62亿</td></tr>
+            <tr><td>有息负债/总负债</td><td>70.4%</td><td>无息经营性负债主要是应付账款与应计费用</td></tr>
+            <tr><td>净债务/调整后EBITDA</td><td><strong>1.6x</strong></td><td>公司信用协议口径；第三方含租赁口径约1.8x</td></tr>
+        </table>
+        <p><strong>债务构成（2026年2月再融资后）：</strong>Term Loan B 约<strong>$6.00亿</strong>（由$4.08亿增至$6.00亿并延长期限）；<strong>5.375%优先票据$5.00亿</strong>（2034年3月到期）；<strong>5.000%优先票据$5.00亿</strong>（2027年到期，公司已明确用新票据+Term Loan B再融资/赎回）；融资租赁约<strong>$1.62亿</strong>；循环信贷额度由$6.00亿提高至<strong>$7.50亿</strong>，截至2026年9月30日基本未动用。总流动性$8.92亿（现金$1.53亿+可用额度$7.39亿）。</p>
+        <div class="highlight">
+            <strong>关键判断：</strong>ADS 的"资产负债率"看起来不低（总负债/总资产约58%），但其中<strong>约30%是无息经营性负债</strong>（应付账款、应计费用、递延税），真实有息杠杆只有约1.6x EBITDA。这是典型的"表观负债高、真实杠杆低"。2027年到期的$5亿票据是最近的一个偿付墙，但公司已提前发新债、且流动性充足，<strong>不构成再融资风险</strong>。
+        </div>
+
+        <h3>5.2 现金流对债务的保障</h3>
+        <table>
+            <tr><th>指标（FY2026）</th><th>数值</th><th>安全度</th></tr>
+            <tr><td>经营现金流</td><td>$8.19亿</td><td><span class="tag tag-green">强</span></td></tr>
+            <tr><td>资本开支</td><td>$2.50亿</td><td>—</td></tr>
+            <tr><td>自由现金流</td><td><strong>$5.69亿</strong></td><td><span class="tag tag-green">强</span></td></tr>
+            <tr><td>利息支出（约）</td><td>$0.94亿</td><td>—</td></tr>
+            <tr><td>EBITDA/利息</td><td>约10.2x</td><td><span class="tag tag-green">覆盖充分</span></td></tr>
+            <tr><td>EBIT/利息</td><td>约6.6x</td><td><span class="tag tag-green">安全</span></td></tr>
+            <tr><td>自由现金流/净债务</td><td>36.8%</td><td><span class="tag tag-green">约2.7年还清净债务</span></td></tr>
+            <tr><td>自由现金流/年度到期债务</td><td>2027年$5亿：1.14x</td><td><span class="tag tag-green">可覆盖</span></td></tr>
+        </table>
+        <p><strong>压力测试：</strong>若调整后EBITDA下滑30%（从$9.63亿降至$6.74亿），净债务/EBITDA升至约2.3x，利息覆盖仍约7x；若下滑50%（至$4.81亿），净债务/EBITDA约3.2x，利息覆盖约5x——仍在可控范围，但将逼近公司舒适区上限。考虑到FY2026现金流中约$2.5亿是资本开支、且资本开支可压缩，<strong>ADS 的偿债安全边际较厚</strong>。</p>
+        <p><strong>近五年杠杆趋势：</strong>FY2022 净债务/EBITDA 1.72x → FY2023 1.36x → FY2024 1.06x → FY2025 1.23x → FY2026 1.83x（第三方口径）/1.6x（公司口径）。趋势是"<strong>先去杠杆、再为并购加杠杆</strong>"，但始终控制在2x以内，属于纪律性加杠杆。</p>
+
+        <h3>5.3 管理层对杠杆的态度（有出处）</h3>
+        <ul>
+            <li>2026年2月NDS交易公告与业绩电话会：管理层称交易后杠杆约<strong>1.5x</strong>，并强调会"<strong>快速去杠杆</strong>"，优先用自由现金流还债，同时保留并购与回购灵活性。</li>
+            <li>2026年11月Q2 FY2027电话会（CFO Scott Cottrill）："我们建设强劲的资产负债表，正是为了拥有这种灵活性"（指以$5.30亿收购StormTrap）；同日宣布季度股息上调11%。</li>
+            <li>2026年5月FY2026业绩公告："截至2026年3月31日，公司杠杆率为<strong>1.6倍</strong>"；总流动性$9.63亿。</li>
+        </ul>
+        <p><strong>言行对照：</strong>公司宣称"纪律性资本配置、保持投资级气质"，实际行动是——在NDS/StormTrap并购期 <strong>适度加杠杆但仍&lt;2x</strong>，同时继续分红与回购。<strong>一致</strong>。需要扣分的是回购价格：FY2026与FY2027上半年回购均价约$140，高于当前$120.8，说明回购时机并非最优（见第八章）。</p>
+        <div class="highlight">
+            <strong>财务安全度评级：</strong><span class="tag tag-green">绿色</span>——净债务/EBITDA 1.6x（&lt;2x），利息覆盖约10x，FCF可覆盖到期债务，流动性$8.9亿。对一家周期性建材公司而言，这是稳健而非激进的资产负债表。评级机构未在10-K中披露具体级别；5.375%票息与BB区间高收益定价相符，投资者应自行向S&amp;P/Moody's核实最新评级。
+        </div>
+    </div>
+
+    <!-- ===================== 第六章 ===================== -->
+    <h2 id="chapter6">六、管理层与公司文化</h2>
+    <div class="info-box">
+        <h3>6.1 核心人物档案</h3>
+        <table>
+            <tr><th>人物</th><th>职务与任期</th><th>履历与权责</th><th>持股/激励（来源与口径）</th></tr>
+            <tr>
+                <td><strong>D. Scott Barbour</strong></td>
+                <td>总裁、CEO、董事；2017年8月14日起</td>
+                <td>1989—2016年在艾默生电气（Emerson Electric）任职，曾任其$45亿营收的 Network Power 业务总裁兼CEO；职业生涯始于 Colt Industries 产品工程师。2017年接替长期掌门人 Joseph Chlapaty。是公司实际最高决策者，但不兼任董事长。</td>
+                <td>据第三方汇总（BusinessQuant）约7.7万股，按$120计约$930万，占已发行股本约0.1%，属<strong>职业经理人型低持股</strong>；2025年总薪酬约$978万（Salary.com汇总，含股票/期权）。具体归属条件以2026年委托书为准。</td>
+            </tr>
+            <tr>
+                <td><strong>Scott A. Cottrill</strong></td>
+                <td>执行副总裁、CFO兼公司秘书</td>
+                <td>2026年10-K/10-Q签署人；负责财务、投资者关系与资本配置执行。与CEO共同主持业绩电话会。</td>
+                <td>未在本次检索中取得精确持股数；以2026年委托书"Security Ownership"表为准。</td>
+            </tr>
+            <tr>
+                <td><strong>Robert M. Eversole</strong></td>
+                <td>董事会独立主席</td>
+                <td>Stonehenge Partners 管理合伙人；长期担任ADS董事，主持董事会。</td>
+                <td>董事薪酬与持股见委托书；不参与日常经营。</td>
+            </tr>
+            <tr>
+                <td><strong>Joseph A. Chlapaty</strong></td>
+                <td>荣休主席（Chair Emeritus）</td>
+                <td>公司前董事长、总裁兼CEO，ADS成长为行业龙头的关键人物；2017年交棒给Barbour。</td>
+                <td>—</td>
+            </tr>
+        </table>
+        <p style="color:#7f8c8d;font-size:0.9em;">注：公司由 Ron Martin 于1966年创立；2014年IPO前长期由员工持股计划（ESOP）与管理层主导。2022年3月偿还ESOP贷款并完成优先股分配后，股权结构转为以机构投资者为主的公众公司。</p>
+
+        <h3>6.2 关键经历与事迹（可核查）</h3>
+        <ul>
+            <li><strong>Barbour 任内（2017—2026）：</strong>收入从FY2017的$12.57亿增至FY2026的$30.50亿，约2.4倍；调整后EBITDA从约$3亿级增至$9.63亿；完成Infiltrator（$10.8亿）、Orenco（$2.56亿）、NDS（约$10亿）、StormTrap（拟$5.30亿）等并购，把公司从管材商转型为水管理平台。</li>
+            <li><strong>2022—2023 提价周期：</strong>在树脂通胀中实现收入与利润率双升，FY2023收入$30.71亿、净利润$5.07亿，ROE 59%，验证了价格/成本转嫁能力。</li>
+            <li><strong>2024 周期下行：</strong>FY2024收入下降6.4%至$28.74亿，但毛利率升至39.9%，说明产品组合（Infiltrator/Allied）改善了盈利质量。</li>
+            <li><strong>失败/教训：</strong>FY2020因Infiltrator整合与减值出现$1.92亿净亏损；2026年NDS收购导致Q4 FY2026 GAAP EPS因交易费用与重组大幅低于预期（$0.43 vs 调整后$1.07）。并购整合与一次性费用是管理层需要持续证明的环节。</li>
+        </ul>
+
+        <h3>6.3 诚信与合规记录（逐条标注）</h3>
+        <table>
+            <tr><th>事项</th><th>结论</th><th>事实与影响</th></tr>
+            <tr>
+                <td>SEC 会计与披露违规（2018年7月10日）</td>
+                <td><span class="tag tag-red">已证实</span></td>
+                <td>SEC第3-18582号行政程序认定：ADS在FY2013、FY2014、FY2015及对应季报中重大错报税前利润——分别高估$780万（20%）、$180万（5%）、$2,200万（90%）；原因包括前CFO Mark Sturgeon 指示/批准的无支持会计分录及内控不足。和解（不承认不否认）：<strong>ADS罚款$100万</strong>；Sturgeon罚款$10万、退还股票出售收益$173,970、被禁止执业会计师；双方接受停止令。该事件发生在现任CEO Barbour 2017年上任之前。</td>
+            </tr>
+            <tr>
+                <td>财务重述/内控重大缺陷</td>
+                <td><span class="tag tag-orange">已证实（历史）</span></td>
+                <td>上述2013—2015年报表被错报，公司后续进行了整改并重建财务团队；FY2026 10-K显示内部控制有效（无新重大缺陷披露）。</td>
+            </tr>
+            <tr>
+                <td>重大未决诉讼/环境处罚</td>
+                <td><span class="tag tag-green">本次未发现</span></td>
+                <td>本次检索未发现2024—2026年新的重大证券、环境或产品责任处罚；公司10-Q"Legal Proceedings"披露日常业务法律程序。该结论非穷尽性，投资者应以最新10-Q/10-K原文为准。</td>
+            </tr>
+            <tr>
+                <td>做空报告/媒体指控</td>
+                <td><span class="tag tag-green">本次未发现</span></td>
+                <td>未检索到针对ADS的著名做空报告或系统性会计质疑；若有新报告，应独立核实，不应直接采信。</td>
+            </tr>
+        </table>
+        <div class="risk-item">
+            <strong>治理红旗：</strong>2018年SEC处罚是公司历史上最严重的诚信污点，说明在IPO前后存在"重业绩、轻内控"的文化。好消息是：违规主体是前CFO，现任CEO与CFO均为事后上任，且此后未再出现类似处罚。投资者应持续关注内控与关联交易披露，而不是因为"换了管理层"就完全遗忘。
+        </div>
+
+        <h3>6.4 性格特征与管理风格（言行一致性检验）</h3>
+        <table>
+            <tr><th>公开表述</th><th>实际行为</th><th>判断</th></tr>
+            <tr><td>"通过材料转换、产品创新、并购实现高于市场的增长"</td><td>FY2026收入+5%，跑赢下降低至中个位数的终端市场；Allied/Infiltrator增长13%/14%</td><td><span class="tag tag-green">一致</span></td></tr>
+            <tr><td>"纪律性资本配置，保持强劲资产负债表"</td><td>净债务/EBITDA 1.6x；并购期杠杆仍&lt;2x；流动性$8.9亿</td><td><span class="tag tag-green">一致</span></td></tr>
+            <tr><td>"股东回报承诺"</td><td>FY2026回报$1.554亿（+29.8%）；股息连续增长，2026年11月再上调11%</td><td><span class="tag tag-green">一致</span></td></tr>
+            <tr><td>"在低估时回购"（隐含）</td><td>FY2026回购$9,920万、均价约$142；FY2027上半年回购$3.751亿、均价约$139；当前股价$120.8</td><td><span class="tag tag-orange">部分不一致</span>——回购价格偏高</td></tr>
+            <tr><td>"安全第一"</td><td>CEO称FY2026员工安全指标改善40%</td><td><span class="tag tag-green">一致（公司口径）</span></td></tr>
+            <tr><td>"可持续发展是核心"</td><td>FY2026购买3.91亿磅回收塑料，占美国回收HDPE瓶片约30%，避免4.94亿磅GHG</td><td><span class="tag tag-green">一致</span></td></tr>
+            <tr><td>"长期主义"</td><td>研发/产能投入持续（FY2026资本开支$2.5亿），并购均为相邻业务</td><td><span class="tag tag-green">一致</span></td></tr>
+        </table>
+
+        <h3>6.5 能力圈与资本配置纪律</h3>
+        <ul>
+            <li><strong>ROIC：</strong>FY2026约17.3%—18.6%（公司投资者日口径18.6%），长期高于资本成本；但随建筑周期波动（FY2023曾达27%）。</li>
+            <li><strong>并购记录：</strong>Infiltrator 是明显成功（Wastewater从0到$6.53亿收入、高毛利）；Orenco/NDS/StormTrap 尚在整合期，需观察协同（NDS目标年协同&gt;$2,500万）。</li>
+            <li><strong>回购时机：</strong>FY2023回购$5.75亿（股价约$83—120，较好）；FY2026/FY2027上半年在$140附近回购（偏差）。这是资本配置上最明显的扣分项。</li>
+            <li><strong>融资节奏：</strong>2026年2月低利率窗口发5.375%票据、扩大Term Loan B，属于"提前锁定长期资金"的稳健操作。</li>
+            <li><strong>能力圈：</strong>始终围绕"水管理"（管材、雨水、污水、回收），没有跨界并购，纪律良好。</li>
+        </ul>
+
+        <h3>6.6 公司文化</h3>
+        <ul>
+            <li><strong>员工持股基因：</strong>IPO前为ESOP主导，2022年3月完成优先股分配；员工与股东利益高度绑定，是ADS"接地气、重执行"文化的制度基础。</li>
+            <li><strong>制造与回收文化：</strong>公司把"回收塑料—造粒—管材"视为核心能力而非公关；FY2026消耗美国约30%的回收HDPE瓶片，形成"环保+成本"双赢。</li>
+            <li><strong>安全与交付：</strong>CEO年度信把"安全改善40%"与"交付表现提升"并列，说明考核不只看财务。</li>
+            <li><strong>合规文化：</strong>2018年SEC事件后，公司重建财务与内控；目前未发现系统性灰色操作。但历史污点提醒我们：制造型企业的渠道压货、返利、收入确认仍是需要持续监督的环节。</li>
+            <li><strong>人员流失：</strong>本次未发现近3—5年CEO/CFO级别的非正常离职；核心高管团队（Barbour、Cottrill、Craig Taylor等）相对稳定。</li>
+        </ul>
+
+        <h3>6.7 治理结构与继任</h3>
+        <ul>
+            <li><strong>股权结构：</strong>单一类别普通股，一票一股，无AB股；机构投资者为主（BlackRock、Vanguard等指数基金），无控股股东。</li>
+            <li><strong>董事会：</strong>9名董事，仅CEO Barbour为管理层董事，其余为独立董事；设独立主席Robert Eversole，董事长与CEO分离，治理结构良好。</li>
+            <li><strong>关联交易：</strong>未发现重大关联交易；Berkshire Partners（Anil Seetharam）为历史股东代表，需关注其退出后的董事会构成。</li>
+            <li><strong>继任计划：</strong>公司未公开命名CEO继任者；Barbour自2017年任职已9年，CFO Cottrill长期搭档。考虑到公司运营体系成熟（工厂、车队、销售网络），继任风险中等，但<strong>缺乏公开继任安排</strong>是一个治理观察点。</li>
+        </ul>
+
+        <h3>6.8 压力测试（四档情境）</h3>
+        <table>
+            <tr><th>情境</th><th>冲击判断</th><th>理由与缓冲</th></tr>
+            <tr>
+                <td>CEO Barbour 单独离开</td>
+                <td><span class="tag tag-orange">中等</span></td>
+                <td>Barbour 是战略与并购的主要设计者，离开会短期影响投资者信心；但公司有成熟的分部总裁（Craig Taylor等）与CFO，工厂/车队/销售体系不依赖个人，缓冲较强。</td>
+            </tr>
+            <tr>
+                <td>CEO + CFO 同时离开</td>
+                <td><span class="tag tag-orange">中等偏大</span></td>
+                <td>战略连续性与资本市场沟通会受冲击，尤其NDS/StormTrap整合期；缓冲是董事会（独立主席）与分部管理团队，但继任需要时间。</td>
+            </tr>
+            <tr>
+                <td>创始人/大股东公开反对</td>
+                <td><span class="tag tag-green">小</span></td>
+                <td>公司无控股股东、无AB股，创始人已不参与经营；股权分散，单一股东难以左右战略。风险主要来自激进投资者，而非创始人。</td>
+            </tr>
+            <tr>
+                <td>战略方向摇摆（如过度并购）</td>
+                <td><span class="tag tag-orange">中等</span></td>
+                <td>连续大额并购（NDS $10亿、StormTrap $5.3亿）若整合不顺，可能推高杠杆、稀释ROIC；缓冲是并购均在水管理能力圈内、且管理层有Infiltrator成功经验。</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ===================== 第七章 ===================== -->
+    <h2 id="chapter7">七、竞争分析</h2>
+    <div class="info-box">
+        <h3>7.1 主要竞争对手与市场份额</h3>
+        <table>
+            <tr><th>业务</th><th>ADS 地位</th><th>主要竞争对手</th><th>份额/格局</th></tr>
+            <tr>
+                <td>HDPE 波纹管（北美）</td>
+                <td>第1名</td>
+                <td>JM Eagle（第2）、Prinsco、Lane Enterprises、Pacific Corrugated、地方性厂商；替代品为混凝土管（RCP）与金属管（CMP）</td>
+                <td>第三方研究估计ADS占北美波纹HDPE管<strong>约34%—36%</strong>；JM Eagle 第2；其余高度分散。混凝土管在市政大口径仍占主导。</td>
+            </tr>
+            <tr>
+                <td>雨水储存/配件（Allied）</td>
+                <td>领先</td>
+                <td>StormTrap（拟收购）、Contech、Brentwood、Cultec（已收购）、地方塑料腔体厂</td>
+                <td>系统化方案+规范指定是核心；ADS通过StormTech/Nyloplast/NDS形成组合优势。</td>
+            </tr>
+            <tr>
+                <td>现场污水（Wastewater）</td>
+                <td>第1名（塑料腔体）</td>
+                <td>Norwesco、Snyder Industries、Roth、混凝土化粪池厂商；Orenco补齐高级处理</td>
+                <td>Infiltrator 是北美塑料现场污水第一品牌； homeowner 低频高金额决策，品牌+认证+安装商网络构成壁垒。</td>
+            </tr>
+        </table>
+
+        <h3>7.2 护城河逐项评估</h3>
+        <table>
+            <tr><th>护城河来源</th><th>强度</th><th>说明</th></tr>
+            <tr><td>规模与制造网络</td><td><span class="tag tag-green">强</span></td><td>约70座工厂、40个配送中心，运输半径短、交付快；新进入者难以复制全国网络。</td></tr>
+            <tr><td>成本优势（回收一体化）</td><td><span class="tag tag-green">强</span></td><td>北美最大塑料回收商之一，回收HDPE成本低于原生树脂；同时满足ESG采购要求。</td></tr>
+            <tr><td>规范/图纸指定</td><td><span class="tag tag-green">强</span></td><td>雨水与污水产品需通过地方规范/卫生部门认证；一旦写入图纸，转换需重算重审。</td></tr>
+            <tr><td>品牌</td><td><span class="tag tag-orange">中</span></td><td>Infiltrator在 homeowner/安装商中品牌强；裸管品牌弱，承包商更看价格与供货。</td></tr>
+            <tr><td>渠道与分销</td><td><span class="tag tag-green">强</span></td><td>覆盖专业分销、零售（NDS进入家得宝/劳氏等）、直销与工程指定，多渠道协同。</td></tr>
+            <tr><td>转换成本</td><td><span class="tag tag-orange">中</span></td><td>系统/污水高，裸管低；整体"宽但不均"。</td></tr>
+            <tr><td>专利/技术</td><td><span class="tag tag-orange">中</span></td><td>有产品专利与工程软件，但管材本身技术壁垒不高；真正的壁垒是工艺、认证与规模。</td></tr>
+        </table>
+        <div class="highlight">
+            <strong>护城河结论：</strong>ADS 属于"<strong>成本+规模+规范</strong>"型护城河，而非"品牌+专利"型。它在雨水系统与现场污水的护城河较宽，在标准管材上较窄。整体可持续，但会被建筑周期、树脂价格与地方竞争者持续侵蚀。评级：<strong>★★★★☆（4/5）</strong>。
+        </div>
+
+        <h3>7.3 主要风险</h3>
+        <div class="risk-item"><strong>建筑周期：</strong>非住宅46%+住宅37%，合计83%的收入暴露于利率敏感的建设项目；高利率持续会压制开工。</div>
+        <div class="risk-item"><strong>树脂与关税：</strong>HDPE价格随油价、供需与贸易政策波动；若无法及时提价，毛利率会被压缩。</div>
+        <div class="risk-item"><strong>竞争与商品化：</strong>管材竞争者众多，价格战会侵蚀份额与利润率；混凝土/金属替代品在大项目仍有优势。</div>
+        <div class="risk-item"><strong>并购整合：</strong>NDS（$10亿）与StormTrap（$5.3亿）带来商誉与无形资产（FY2026商誉$10.43亿、无形资产$8.49亿），若整合不及预期，存在减值风险。</div>
+        <div class="risk-item"><strong>客户集中：</strong>大型分销商与零售商议价能力强；失去关键客户会影响短期收入。</div>
+        <div class="risk-item"><strong>历史合规：</strong>2018年SEC处罚虽已过去，但提醒投资者关注渠道压货、返利与收入确认。</div>
+    </div>
+
+    <!-- ===================== 第八章 ===================== -->
+    <h2 id="chapter8">八、利润分配分析</h2>
+    <div class="info-box">
+        <h3>8.1 十年利润分配（单位：$百万）</h3>
+        <p>遵循"回购也算留存"的原则：<strong>留存额 = 净利润 − 现金股息</strong>；回购不减少留存额，而是留存额的一种使用方式。</p>
+        <table>
+            <tr><th>财年</th><th>净利润（归母）</th><th>股息</th><th>回购</th><th>资本开支</th><th>债务净偿还*</th><th>留存额</th><th>留存率</th></tr>
+            <tr><td>FY2017</td><td>33</td><td>17</td><td>0</td><td>51</td><td>69</td><td>16</td><td>48%</td></tr>
+            <tr><td>FY2018</td><td>62</td><td>18</td><td>8</td><td>42</td><td>53</td><td>44</td><td>71%</td></tr>
+            <tr><td>FY2019</td><td>78</td><td>26</td><td>9</td><td>43</td><td>64</td><td>52</td><td>67%</td></tr>
+            <tr><td>FY2020</td><td>-193</td><td>92</td><td>0</td><td>68</td><td>-881</td><td>-285</td><td>n/a（亏损）</td></tr>
+            <tr><td>FY2021</td><td>224</td><td>32</td><td>0</td><td>79</td><td>308</td><td>192</td><td>86%</td></tr>
+            <tr><td>FY2022</td><td>271</td><td>38</td><td>292</td><td>149</td><td>-138</td><td>233</td><td>86%</td></tr>
+            <tr><td>FY2023</td><td>507</td><td>45</td><td>575</td><td>167</td><td>269</td><td>462</td><td>91%</td></tr>
+            <tr><td>FY2024</td><td>510</td><td>48</td><td>207</td><td>184</td><td>8</td><td>462</td><td>91%</td></tr>
+            <tr><td>FY2025</td><td>450</td><td>50</td><td>70</td><td>213</td><td>5</td><td>400</td><td>89%</td></tr>
+            <tr><td><strong>FY2026</strong></td><td><strong>426</strong></td><td><strong>58</strong></td><td><strong>92</strong></td><td><strong>250</strong></td><td><strong>446</strong></td><td><strong>368</strong></td><td><strong>86%</strong></td></tr>
+            <tr style="background:#eaf2f8;font-weight:bold;"><td>十年累计</td><td>2,368</td><td>424</td><td>1,253</td><td>1,246</td><td>—</td><td>1,944</td><td>82%</td></tr>
+        </table>
+        <p style="color:#7f8c8d;font-size:0.9em;">*"债务净偿还"=偿还额−新增借款，正数为净还债，负数为净加杠杆；FY2020/FY2022为并购融资年份。FY2026的$4.46亿为再融资相关的总偿还，并非净去杠杆。数据来源：公司现金流量表，经MarketBeat汇总；股息为现金股息支出，非每股股息。</p>
+
+        <h3>8.2 资本配置质量评估</h3>
+        <ul>
+            <li><strong>再投资：</strong>十年资本开支累计$12.46亿，占净利润的53%，用于产能、回收、自动化与新产品；ROIC 17%—27%，再投资回报合格。</li>
+            <li><strong>并购：</strong>十年并购支出约$13亿（Infiltrator $10.9亿、Orenco $2.37亿、NDS $9.9亿等），是增长的主要来源；Infiltrator成功，NDS/StormTrap待验证。</li>
+            <li><strong>股息：</strong>十年累计$4.24亿，股息率仅0.5%—0.7%，但连续增长（FY2026每股$0.72，2026年11月年化上调至$0.80，+11%）。属于"象征性+成长性"股息，不是收益型标的。</li>
+            <li><strong>回购：</strong>十年累计$12.53亿，是股东回报的主要形式；但时机参差——FY2023在$83—120区间回购$5.75亿（好），FY2026/FY2027上半年在$140附近回购$4.7亿（偏差）。</li>
+            <li><strong>留存率：</strong>十年82%，FY2026 86%；公司把大部分利润留在内部用于并购与产能，符合成长型工业公司的逻辑。</li>
+        </ul>
+        <div class="highlight">
+            <strong>可持续增长率：</strong>ROE 25.2% × 留存率86% ≈ <strong>21.7%</strong>（机械计算）。但实际增长受终端市场约束，FY2027收入指引仅+8%—11%（含NDS），<strong>不应把21.7%当作可实现增速</strong>。更合理的长期增长预期是"GDP+材料转换+并购"的中高个位数。
+        </div>
+    </div>
+
+    <!-- ===================== 第九章 ===================== -->
+    <h2 id="chapter9">九、投资总结</h2>
+    <div class="info-box">
+        <h3>9.1 六维评分</h3>
+        <table>
+            <tr><th>维度</th><th>评分</th><th>理由</th></tr>
+            <tr><td>业务可理解性</td><td><span class="rating-stars">★★★★★</span> 5/5</td><td>卖管材、雨水系统与化粪池，逻辑简单；但分部与并购较多，需跟踪。</td></tr>
+            <tr><td>护城河</td><td><span class="rating-stars">★★★★☆</span> 4/5</td><td>规模、回收成本、规范指定、渠道强；裸管商品化属性拖累。</td></tr>
+            <tr><td>资本配置</td><td><span class="rating-stars">★★★★☆</span> 3.5/5</td><td>并购纪律好、ROIC高；回购价格偏高，扣分。</td></tr>
+            <tr><td>财务安全</td><td><span class="rating-stars">★★★★★</span> 4.5/5</td><td>净债务/EBITDA 1.6x，利息覆盖10x，流动性$8.9亿。</td></tr>
+            <tr><td>成长前景</td><td><span class="rating-stars">★★★★☆</span> 3.5/5</td><td>材料转换+雨水法规+并购，长期中高个位数；短期受建筑周期压制。</td></tr>
+            <tr><td>估值吸引力</td><td><span class="rating-stars">★★★★☆</span> 3.5/5</td><td>约20x TTM P/E、10x EV/EBITDA，合理但不深度低估。</td></tr>
+        </table>
+
+        <h3>9.2 估值</h3>
+        <table>
+            <tr><th>指标</th><th>数值</th></tr>
+            <tr><td>股价（2026/12/3）</td><td>$120.80</td></tr>
+            <tr><td>市值</td><td>约$89.2亿</td></tr>
+            <tr><td>净债务（2026/9/30）</td><td>约$16.20亿</td></tr>
+            <tr><td>企业价值 EV</td><td>约$105.4亿</td></tr>
+            <tr><td>TTM 收入</td><td>约$32.6亿</td></tr>
+            <tr><td>TTM 净利润</td><td>约$4.40亿</td></tr>
+            <tr><td>TTM 调整后EBITDA</td><td>约$10.4亿</td></tr>
+            <tr><td>TTM 自由现金流</td><td>约$5.30亿</td></tr>
+            <tr><td>P/E（TTM）</td><td>约20.3x</td></tr>
+            <tr><td>EV/EBITDA（TTM）</td><td>约10.1x</td></tr>
+            <tr><td>FCF 收益率</td><td>约5.9%</td></tr>
+            <tr><td>股息率（年化$0.80）</td><td>约0.66%</td></tr>
+            <tr><td>FY2027 指引 EV/EBITDA</td><td>约10.2—10.5x（按EBITDA $10.0—10.3亿）</td></tr>
+        </table>
+        <p>横向比较：工业水务/建材类公司常见EV/EBITDA 10—14x；WMS约10x，处于区间下沿，反映其周期性折价。考虑到ROIC 17%+、护城河4/5、财务安全4.5/5，<strong>当前估值合理偏低，但未到"闭眼买"的深度低估</strong>。</p>
+
+        <h3>9.3 关键风险与催化剂</h3>
+        <table>
+            <tr><th>关键风险</th><th>关键催化剂</th></tr>
+            <tr><td>高利率压制住宅与非住宅开工</td><td>利率下行、建筑活动复苏</td></tr>
+            <tr><td>树脂/关税成本上升，提价滞后</td><td>树脂价格回落、回收料比例提升</td></tr>
+            <tr><td>NDS/StormTrap整合不及预期、商誉减值</td><td>NDS协同&gt;$2,500万兑现、StormTrap顺利交割</td></tr>
+            <tr><td>管材价格竞争、份额流失</td><td>材料转换加速、市政雨水法规趋严</td></tr>
+            <tr><td>大型分销商议价/客户集中</td><td>数据中心、先进污水处理等新需求</td></tr>
+            <tr><td>历史合规污点被重新审视</td><td>持续回购与股息增长提升股东回报</td></tr>
+        </table>
+
+        <h3>9.4 最终结论</h3>
+        <div class="highlight">
+            <strong>综合评级：★★★★☆（4/5）——优质的水务隐形冠军，合理价格，等待更好安全边际。</strong>
+        </div>
+        <p>ADS 是一家"<strong>把简单生意做到极致</strong>"的公司：用回收塑料造管，用全国工厂与车队交付，用规范与系统方案锁定客户，再用并购把能力延伸到雨水与污水全链条。它的护城河不是炫目的专利，而是<strong>成本、规模、认证与渠道</strong>——这正是巴菲特喜欢的"难以复制但容易理解"的生意。财务上，1.6x净杠杆、10x利息覆盖、5.9% FCF收益率，安全边际充足。</p>
+        <p>但三点必须诚实面对：<strong>（1）周期性</strong>——83%收入暴露于建筑周期，FY2027指引已因需求走软下调收入；<strong>（2）商品化</strong>——裸管护城河窄，价格战随时可能侵蚀利润；<strong>（3）回购时机</strong>——管理层在$140附近回购$4.7亿，而股价已跌至$120.8，资本配置并非无懈可击。</p>
+        <p><strong>巴菲特式操作建议（非投资建议）：</strong>若以$100—110（约13—15x P/E、8.5—9x EV/EBITDA）买入，安全边际更充分；当前$120.8属于"可以持有、不宜重仓追高"的区域。长期投资者应跟踪三个指标：<strong>①非住宅/住宅开工与公司有机增速；②树脂价格与毛利率的时间差；③NDS/StormTrap协同与杠杆变化</strong>。</p>
+
+        <div class="risk-item">
+            <strong>免责声明：</strong>本文基于公司10-K、10-Q、8-K、委托书、业绩公告及公开数据整理，仅供研究参考，不构成投资建议。市场有风险，决策需独立判断。数据截至2026年12月6日；股价与市值会随时变化。
+        </div>
+
+        <h3>9.5 主要数据来源</h3>
+        <ul style="font-size:0.9em;color:#555;">
+            <li>Advanced Drainage Systems FY2026 Form 10-K（fiscal year ended March 31, 2026，2026-05-21）</li>
+            <li>FY2027 Q2 Form 10-Q（quarter ended September 30, 2026，2026-11-05）及8-K业绩公告</li>
+            <li>FY2026 Q4/FY 业绩公告（2026-05-21）、FY2027 Q2业绩公告（2026-11-05）、FY2027 Q1业绩公告（2026-08-06）</li>
+            <li>2026年股东年会委托书 Schedule 14A（2026-06-03）及8-K投票结果（2026-07-16）</li>
+            <li>公司2026年投资者日材料（2026-06-18）</li>
+            <li>SEC行政程序第3-18582号（2018-07-10）</li>
+            <li>市场数据：NYSE/公司IR、Morningstar、StockAnalysis、MarketBeat（交叉核对）</li>
+        </ul>
+    </div>
+
+    <script>
+    (function() {
+        var ctx = document.getElementById('wmsChart');
+        if (!ctx || typeof Chart === 'undefined') return;
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['FY2017','FY2018','FY2019','FY2020','FY2021','FY2022','FY2023','FY2024','FY2025','FY2026'],
+                datasets: [
+                    {
+                        label: '营业收入（$百万）',
+                        data: [1257,1330,1385,1674,1983,2769,3071,2874,2904,3050],
+                        backgroundColor: 'rgba(46,134,193,0.65)',
+                        borderColor: '#2e86c1',
+                        borderWidth: 1,
+                        yAxisID: 'y'
+                    },
+                    {
+                        label: '归母净利润（$百万）',
+                        data: [33,62,78,-193,224,271,507,510,450,426],
+                        type: 'line',
+                        borderColor: '#27ae60',
+                        backgroundColor: '#27ae60',
+                        tension: 0.25,
+                        pointRadius: 3,
+                        yAxisID: 'y1'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { position: 'top' },
+                    title: { display: true, text: 'ADS 十年收入与归母净利润（FY2017—FY2026）', color: '#1a5276' }
+                },
+                scales: {
+                    y: { position: 'left', title: { display: true, text: '收入（$百万）' }, beginAtZero: true },
+                    y1: { position: 'right', title: { display: true, text: '净利润（$百万）' }, grid: { drawOnChartArea: false } }
+                }
+            }
+        });
+    })();
+    </script>
+
+    <script src="scores_client.js"></script>
+    <script src="stock_topbar.js"></script>
+</body>
+</html>
