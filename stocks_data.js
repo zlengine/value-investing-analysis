@@ -149,7 +149,8 @@
         {code:'CW',name:'Curtiss-Wright（柯蒂斯-莱特）- 航空国防/核海军关键部件隐形冠军/核潜艇主泵+航母拦阻系统+反应堆保护系统',href:'cw.html'},
         {code:'TTAM',name:'Titan America（泰坦美国）- 美国东海岸水泥/骨料/预拌混凝土垂直一体化龙头/希腊TITAN分拆',href:'ttam.html'},
         {code:'WMS',name:'Advanced Drainage Systems（ADS）- 北美HDPE波纹排水管与雨洪管理龙头/塑料回收垂直整合',href:'wms.html'},
-        {code:'HAFN',name:'Hafnia（哈夫尼亚）- 全球最大成品油轮船东之一/LR1+MR+IMO II化学品船/高分红周期资产',href:'hafn.html'}
+        {code:'HAFN',name:'Hafnia（哈夫尼亚）- 全球最大成品油轮船东之一/LR1+MR+IMO II化学品船/高分红周期资产',href:'hafn.html'},
+        {code:'HNST',name:'The Honest Company（诚实公司）- Jessica Alba联合创立的"洁净标签"母婴个护品牌/天然婴儿湿巾第一+婴儿个护份额>10%/纸尿裤失血中/净现金零负债',href:'hnst.html'}
     ];
 
     // 暴露为全局变量
