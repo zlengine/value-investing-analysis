@@ -21,7 +21,8 @@
         {code:'600066',name:'宇通客车（Yutong）- 全球大中型客车销量第一/出口占比51%+电动化出海/38%ROE/100%分红率A股分红标杆',href:'yutong.html'},
         {code:'603444',name:'吉比特（G-bits）- 问道IP二十年+放置修仙爆款生产线/94%毛利率零负债/上市9年分红81亿=募资9倍/A股游戏股最低PE',href:'jibite.html'},
         {code:'920599',name:'同力股份（Tonly）- 矿用宽体自卸车品类开创者/全球每3台宽体车1台同力/无人驾驶2500台/25%ROE但应收账款吞现金',href:'tongli.html'},
-        {code:'603871',name:'嘉友国际（Jiayou International）- 陆锁国家跨境物流龙头/甘其毛都口岸+非洲陆港特许经营/焦煤十年长协/20%ROE净现金48%分红率',href:'jiayou.html'}
+        {code:'603871',name:'嘉友国际（Jiayou International）- 陆锁国家跨境物流龙头/甘其毛都口岸+非洲陆港特许经营/焦煤十年长协/20%ROE净现金48%分红率',href:'jiayou.html'},
+        {code:'600885',name:'宏发股份（Hongfa）- 全球继电器龙头/市占率26%年出货超33亿只/高压直流继电器全球份额40%+/17%ROE净现金但分红率仅30%',href:'hongfa.html'}
     ];
 
     // 暴露为全局变量
