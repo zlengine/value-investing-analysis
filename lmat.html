@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeMaitre Vascular (LMAT) 巴菲特芒格式价值投资分析</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #f0f2f5;
+        color: #333;
+    }
+    h1 {
+        text-align: center;
+        color: #1a5276;
+        font-size: 2.2em;
+        margin-bottom: 5px;
+    }
+    h2 {
+        color: #1a5276;
+        border-bottom: 2px solid #2e86c1;
+        padding-bottom: 8px;
+        margin-top: 30px;
+    }
+    h3 {
+        color: #2c3e50;
+        margin-top: 20px;
+    }
+    h4 {
+        color: #2c3e50;
+        margin-top: 15px;
+    }
+    .subtitle {
+        text-align: center;
+        color: #7f8c8d;
+        font-size: 1.1em;
+        margin-bottom: 30px;
+    }
+    .info-box {
+        background: white;
+        border-radius: 10px;
+        padding: 25px;
+        margin: 20px 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+        background-color: white;
+    }
+    th, td {
+        padding: 10px 14px;
+        text-align: left;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    th {
+        background-color: #1a5276;
+        color: white;
+        font-weight: bold;
+    }
+    tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+    tr:hover {
+        background-color: #eaf2f8;
+    }
+    .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+    }
+    .highlight {
+        background: #fef9e7;
+        border-left: 4px solid #2e86c1;
+        padding: 15px 20px;
+        margin: 15px 0;
+        border-radius: 0 8px 8px 0;
+    }
+    .moat-item {
+        background: #eafaf1;
+        border-left: 4px solid #27ae60;
+        padding: 12px 18px;
+        margin: 10px 0;
+        border-radius: 0 6px 6px 0;
+    }
+    .risk-item {
+        background: #fdedec;
+        border-left: 4px solid #e74c3c;
+        padding: 12px 18px;
+        margin: 10px 0;
+        border-radius: 0 6px 6px 0;
+    }
+    .tag {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 12px;
+        font-size: 0.85em;
+        font-weight: bold;
+        color: white;
+    }
+    .tag-green { background-color: #27ae60; }
+    .tag-orange { background-color: #e67e22; }
+    .tag-red { background-color: #e74c3c; }
+    .section-nav {
+        background: white;
+        border-radius: 10px;
+        padding: 15px 25px;
+        margin: 20px 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        text-align: center;
+    }
+    .section-nav a {
+        display: inline-block;
+        margin: 5px 10px;
+        padding: 6px 14px;
+        background: #eaf2f8;
+        color: #1a5276;
+        text-decoration: none;
+        border-radius: 15px;
+        font-size: 0.9em;
+    }
+    .section-nav a:hover {
+        background: #2e86c1;
+        color: white;
+    }
+    ul { line-height: 1.8; }
+    li { margin: 4px 0; }
+    p { line-height: 1.8; }
+    .top-nav-bar { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #2c3e50; display: flex; align-items: center; justify-content: flex-end; padding: 0 20px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.15); gap: 8px; }
+    .top-nav-link { color: white; padding: 6px 16px; border-radius: 16px; text-decoration: none; font-size: 13px; transition: background 0.2s; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="top-nav-bar"></div>
+<script src="nav_bar.js?v=20260624"></script>
+<span id="topbarCode" style="display:none;">LMAT</span>
+
+<h1>LeMaitre Vascular, Inc. (NASDAQ: LMAT)</h1>
+<p class="subtitle">巴菲特/芒格式价值投资基本面分析 | 更新日期：2026年12月26日 | 数据截至 2026 年三季报（10-Q，2026-11-05 提交）</p>
+
+<div class="section-nav">
+    <a href="#chapter1">公司基本信息</a>
+    <a href="#chapter2">业务分析</a>
+    <a href="#chapter3">产品竞争力分析</a>
+    <a href="#chapter4">历史财务指标</a>
+    <a href="#chapter5">债务分析</a>
+    <a href="#chapter6">管理层与公司文化</a>
+    <a href="#chapter7">竞争分析</a>
+    <a href="#chapter8">利润分配分析</a>
+    <a href="#chapter9">投资总结</a>
+</div>
+
+<h2 id="chapter1">一、公司基本信息</h2>
+<div class="info-box">
+<table>
+    <tr><td style="width:30%;font-weight:bold;">公司全称</td><td>LeMaitre Vascular, Inc.（勒梅特血管/雷迈特血管，2021 年起品牌名简化为 LeMaitre）</td></tr>
+    <tr><td style="font-weight:bold;">股票代码</td><td>LMAT（NASDAQ 纳斯达克全球市场）</td></tr>
+    <tr><td style="font-weight:bold;">总部</td><td>美国马萨诸塞州伯灵顿（63 Second Avenue, Burlington, MA 01803）；欧洲总部德国 Sulzbach，亚太总部新加坡</td></tr>
+    <tr><td style="font-weight:bold;">成立时间</td><td>1983 年，由血管外科医生 George D. LeMaitre 医学博士创立，首款产品为其设计的 LeMaitre Valvulotome（静脉瓣膜切割器）</td></tr>
+    <tr><td style="font-weight:bold;">上市时间</td><td>2006 年 10 月 19 日 IPO，登陆纳斯达克（10-K Item 1）</td></tr>
+    <tr><td style="font-weight:bold;">最新收盘价</td><td>$76.41（2026 年 12 月 24 日收盘）</td></tr>
+    <tr><td style="font-weight:bold;">52周区间</td><td>$70.36 – $118.01（高点回撤约 35%）</td></tr>
+    <tr><td style="font-weight:bold;">总股本</td><td>约 2,288 万股（2026 年 9 月 30 日）</td></tr>
+    <tr><td style="font-weight:bold;">市值</td><td>约 $17.5 亿美元（约 ¥124 亿人民币）</td></tr>
+    <tr><td style="font-weight:bold;">现金与投资</td><td>现金及等价物 $2,749 万 + 短期有价证券 $3.62 亿 = <strong>$3.897 亿</strong>（2026-09-30）</td></tr>
+    <tr><td style="font-weight:bold;">有息负债</td><td>可转换优先票据本金 <strong>$1.725 亿</strong>（2024 年 12 月发行，票息 2.50%，2030 年 2 月 1 日到期，转股价约 $119.5）</td></tr>
+    <tr><td style="font-weight:bold;">净现金</td><td>约 $2.17 亿（扣除票据本金；10 月支付 B. Braun 资产收购款 $1,920 万后约 $1.98 亿），约占市值 12% <span class="tag tag-green">净现金</span></td></tr>
+    <tr><td style="font-weight:bold;">企业价值（EV）</td><td>约 $15.3 亿（市值 − 净现金，未扣 10 月并购款）</td></tr>
+    <tr><td style="font-weight:bold;">PE（TTM）</td><td>约 27.8x（TTM 摊薄 EPS $2.75）</td></tr>
+    <tr><td style="font-weight:bold;">PE（2026E）</td><td>约 27.3x（公司指引 EPS $2.77–2.82，中值 $2.80）</td></tr>
+    <tr><td style="font-weight:bold;">EV/EBITDA（TTM）</td><td>约 18x（EBITDA 约 $8,550 万，按营业利润 + 折旧摊销计算）</td></tr>
+    <tr><td style="font-weight:bold;">P/FCF（TTM）</td><td>约 26x（TTM 自由现金流约 $6,700 万）</td></tr>
+    <tr><td style="font-weight:bold;">股息</td><td>季度股息 $0.25/股，年化 $1.00，股息率约 1.3%；2016 年 $0.18 → 2026 年 $1.00，十年年化增速约 18.7%</td></tr>
+    <tr><td style="font-weight:bold;">回购</td><td>2025 年 2 月授权 $7,500 万、2026 年 2 月授权 $1 亿，<strong>截至目前一股未回购</strong>（授权只是备用）</td></tr>
+    <tr><td style="font-weight:bold;">员工人数</td><td>678 人（2026-09-30，同比 +7%）；销售代表及出口经理 171 人（同比 +13%），覆盖 31 个国家</td></tr>
+</table>
+<div class="highlight">
+    <p><strong>一句话看懂这门生意：</strong>外周血管外科是一个大公司看不上、小公司做不全的市场。LeMaitre 用近 30 年时间，把二十多个"每个只有几千万美元规模、没有对手愿意认真竞争"的小品类（瓣膜切割器、颈动脉转流管、取栓导管、牛心包补片、牛颈动脉移植血管等）一个一个买下来、搬回伯灵顿自己生产，再通过一支只跑血管外科医生的直销队伍卖到全世界。<strong>它不是靠某一项技术领先，而是靠"占住一堆小池塘 + 一张别人懒得铺的销售网"赚钱。</strong>2025 年收入 $2.50 亿（+14%），毛利率 71.5%，营业利润率 27.2%。</p>
+</div>
+</div>
+
+<h2 id="chapter2">二、业务分析</h2>
+<div class="info-box">
+<h3>2.1 公司做什么</h3>
+<p>外周血管疾病是指除心脏以外，通往腿部、手臂或器官的动脉与静脉发生狭窄、堵塞或变弱的疾病，全球患者超过 2 亿人。治疗这类病的主要是<strong>血管外科医生</strong>，全球约 2.2 万名。与其他介入医生不同，血管外科医生既做开放的直视手术（切开身体、剪断血管、缝合），也做微创的腔内手术（导管从血管内部治疗）。LeMaitre 的器械<strong>95% 以上用于开放手术</strong>，2025 年约 80% 的销售额来自血管外科医生使用的产品。</p>
+<p>公司估计全球外周血管器械市场超过 $90 亿，其中属于自己产品所在细分市场的部分约 $10 亿——也就是说，公司 2025 年 $2.50 亿的收入，大约对应其可及市场四分之一的份额（按公司口径估算）。</p>
+
+<h3>2.2 产品结构：六大类、24 种产品类型</h3>
+<p>公司自 1998 年以来完成 25 次互补性收购，加上内部研发，形成六大产品类别。公司明确披露：<strong>没有任何单一产品类型占收入超过 20%</strong>（2023–2025 年均如此）。2025 年生物类产品（补片 + 移植血管 + 同种异体组织）占销售额 53%（2024 年 52%，2023 年 51%）。</p>
+<table>
+    <tr><th>产品类别</th><th>代表产品</th><th>用途（通俗解释）</th><th>2025 年销售变化</th></tr>
+    <tr><td>移植血管（Grafts）</td><td>Artegraft（牛颈动脉）、Omniflow II（绵羊胶原合成）、LifeSpan（ePTFE）、AlboGraft / Cardial（涤纶）</td><td>用人工或生物血管"搭桥"绕过堵塞的血管，或为透析病人建立血管通路</td><td class="num">+$1,600 万（最大增量）</td></tr>
+    <tr><td>生物补片（Patches）</td><td>XenoSure、CardioCel、VascuCel（均为牛心包）</td><td>血管切开缝合后用补片"打补丁"，保持管腔不变窄</td><td class="num">+$180 万</td></tr>
+    <tr><td>瓣膜切割器（Valvulotomes）</td><td>LeMaitre Valvulotome、AndraValvulotome</td><td>把病人自己的腿静脉"改造"成动脉来用，只需几个小切口，属于公司起家产品</td><td class="num">+$470 万</td></tr>
+    <tr><td>颈动脉转流管（Shunts）</td><td>Pruitt F3、Flexcel</td><td>切除颈动脉斑块时临时为大脑供血</td><td class="num">+$350 万</td></tr>
+    <tr><td>导管类（Catheters）</td><td>TufTex / Syntel 取栓导管、Pruitt 阻断与灌注导管</td><td>取出血管内血栓；手术中临时阻断或灌注血流</td><td class="num">+$280 万</td></tr>
+    <tr><td>其他</td><td>AnastoClip 吻合夹、VascuTape 显影胶带、RestoreFlow 同种异体组织服务</td><td>用钛夹代替缝线连接血管；体表定位标记；冷冻保存的人体血管与心脏组织</td><td class="num">—</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">来源：10-K FY2025 Item 1 与 Item 7。2025 年公司陆续关停或退出了 CardioCel 3D、DuraSure（合计收入约 $50 万）、AnastoClip AC 北美业务（约 $70 万）以及 Elutia 猪心包补片分销协议（约 $180 万）。</p>
+
+<h3>2.3 地区结构与国际扩张</h3>
+<table>
+    <tr><th>地区</th><th class="num">2024 收入</th><th class="num">2025 收入</th><th class="num">2025 增速</th><th class="num">2026 前三季度占比</th></tr>
+    <tr><td>美洲</td><td class="num">$1.446 亿</td><td class="num">$1.597 亿</td><td class="num">+10%</td><td class="num">62%</td></tr>
+    <tr><td>欧洲、中东及非洲（EMEA）</td><td class="num">$0.600 亿</td><td class="num">$0.731 亿</td><td class="num"><span style="color:#27ae60;">+22%</span></td><td class="num">31%</td></tr>
+    <tr><td>亚太（APAC）</td><td class="num">$0.153 亿</td><td class="num">$0.168 亿</td><td class="num">+10%</td><td class="num">7%</td></tr>
+    <tr><td><strong>合计</strong></td><td class="num"><strong>$2.199 亿</strong></td><td class="num"><strong>$2.496 亿</strong></td><td class="num"><strong>+14%</strong></td><td class="num">100%</td></tr>
+</table>
+<p>2025 年海外销售占 43%（主要以欧元等外币计价），汇率变动当年增加收入约 $270 万。国际扩张主要靠三件事：</p>
+<ul>
+    <li><strong>把经销商换成自己的销售队伍：</strong>2023 年泰国、2025 年葡萄牙与捷克先后由分销转为直销（为此支付的终止费分别约 $70 万、$20 万、$10 万）。直销占销售额比重约 95%。</li>
+    <li><strong>逐国拿证：</strong>截至 2026 年 1 月，已取得 22 项欧盟 MDR CE 认证与 18 项英国 UKCA 认证，基本覆盖全部产品；Artegraft 于 2025 年 4 月获欧盟 CE、6 月获澳大利亚、12 月获加拿大准入；同种异体组织服务于 2025 年 10 月获德国当局批准，并已在爱尔兰设立分销点。</li>
+    <li><strong>中国：</strong>XenoSure 补片心脏适应症于 2024 年 12 月获中国批准，血管适应症申请于 2025 年 12 月提交，公司预计审评约两年。</li>
+</ul>
+<div class="risk-item">
+    <p><strong>国际扩张的代价是毛利率：</strong>公司在 10-K 中明确写道，欧洲市场"有时提供低于北美的平均售价"，继续向北美以外寻求增长"可能对毛利率造成下行压力"。2026 年三季度 EMEA 增速（18%）明显快于美洲（9%），这一结构变化值得持续跟踪。</p>
+</div>
+
+<h3>2.4 商业模式：怎么赚钱</h3>
+<ol>
+    <li><strong>买：</strong>收购细分品类的小型产品线或资产（多为大公司看不上的"边角料"）。最新两例：2025 年 12 月以 $180 万加最高 $80 万或有对价收购 AndraValvulotome；2026 年 10 月以 $1,920 万收购 B. Braun 的涤纶与银涂层移植血管、瓣膜切割器及静脉剥离器资产（该部分 2025 年销售额 $940 万，全部在北美以外，约相当于 2 倍市销率）。</li>
+    <li><strong>搬：</strong>把被收购产品的生产迁回伯灵顿总部，25 次收购中已有 22 次完成搬迁或关停原产线，以此统一质量、降低成本。目前只剩 Artegraft（新泽西 North Brunswick）和同种异体组织（伊利诺伊 Fox River Grove，正迁往伯灵顿）例外。</li>
+    <li><strong>卖：</strong>由只服务血管外科医生的直销队伍卖进医院。公司认为直销带来更紧密的客户关系和更高的售价与毛利率，且不存在经销商流失风险。单一医院客户不超过销售额的 2%。</li>
+    <li><strong>提价：</strong>公司把"提高平均售价"直接列为业务机会之一，与"扩张销售队伍""收购"并列（10-K Item 7）。</li>
+</ol>
+<div class="highlight">
+    <p><strong>关于"几十个小品类第一"的核实：</strong>公司文件中并没有逐品类披露市场份额，也没有使用"第一"的表述。可核实的表述是：公司选择在"年销售额低于 $4 亿美元的低竞争细分市场"建立并维持领先地位（10-K Item 1），并以瓣膜切割器为例说明其差异化产品能够提价而不明显损失份额。因此更准确的说法是<strong>"在一批小而分散的品类中处于领先或主要供应商地位"</strong>，而非每个品类都已证实的第一。</p>
+</div>
+</div>
+<h2 id="chapter3">三、产品竞争力分析</h2>
+<div class="info-box">
+<p>由于没有单一产品占收入超过 20%，下文按业务性质分三组评估：<strong>①独家型利基产品</strong>（瓣膜切割器、Pruitt 系列转流管与导管、AnastoClip、VascuTape）、<strong>②生物材料产品</strong>（XenoSure 补片、Artegraft 牛颈动脉血管、同种异体组织）、<strong>③通用合成血管</strong>（涤纶与 ePTFE 移植血管）。</p>
+
+<h3>3.1 独家型利基产品（瓣膜切割器、Pruitt 转流管与导管等）</h3>
+<p><strong>1. 可替代性：<span class="tag tag-orange">中</span></strong>每一个产品都有替代品，瓣膜切割器虽以 LeMaitre 为主要品牌但并非没有其他选择，颈动脉转流管也有多种品牌，临床上并非"非它不可"。但这些品类规模太小，大公司没有动力投入销售力量去抢。更根本的替代来自手术方式本身：<strong>开放手术正在被微创腔内手术取代</strong>，而公司 95% 以上的收入来自开放手术，这是长期存在的替代压力，趋势并未减速。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-orange">中</span></strong>财务上几乎为零——一支导管或一片补片换品牌不需要重新投资、不需要培训周期、没有违约金。真正起作用的是<strong>使用习惯与"随手可得"</strong>：外科医生多年习惯某个品牌的手感（例如 Pruitt F3 用内置球囊固定而不需额外夹闭），销售代表常年跟台、保证备货。这种黏性是真实的，但需要持续的销售投入来维持：公司销售与营销费用占收入 22%，这部分支出本身就是"护城河的维护费"。</p>
+<p><strong>3. 定价权：<span class="tag tag-green">较强</span></strong>公司自己的表述是：在瓣膜切割器市场，差异化产品使其"历史上能够在不发生明显销量份额损失的情况下提高平均售价"；而在涤纶移植血管等竞争性市场则"成功经验较少"（10-K Item 7）。2026 年三季度公司有机增长 12%，其中<strong>价格贡献 7%、销量贡献 5%</strong>（2026-11-04 新闻稿），这是近年来最明显的一次提价贡献。需要提醒的是，7% 的价格贡献未必能够年年重复。</p>
+<p><strong>巴菲特测试（提价 10% 会不会丢客户）：</strong>在瓣膜切割器、Pruitt 这类医生认品牌的品类，提价 10% 大部分客户会留下，因为单件产品在一次手术总成本中占比很小，而换用不熟悉的器械有学习成本。在通用合成血管上则会被更便宜的竞品替代。</p>
+<p><strong>综合竞争力：4 星</strong></p>
+
+<h3>3.2 生物材料产品（XenoSure 补片、Artegraft、同种异体组织）</h3>
+<p><strong>1. 可替代性：<span class="tag tag-orange">中</span></strong>牛心包补片有 Artivion、Baxter 等多家供应，临床效果相近；Artegraft 的替代品包括 ePTFE 血管和其他生物血管。但 Artegraft 作为 FDA 上市前批准（PMA）的 III 类产品，在透析通路和感染区域重建中有特定地位；同种异体组织在主动脉感染等场景下难以替代。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-orange">中</span></strong>外科医生对补片的手感、缝合性能有偏好，属于习惯型黏性；采购方则主要是医院，受集团采购合同影响。</p>
+<p><strong>3. 定价权：<span class="tag tag-green">较强</span></strong>生物类产品占比从 2023 年 51% 升至 2025 年 53%，同期毛利率从 65.7% 升至 71.5%，公司称提升来自制造效率与销售提价。2026 年三季度 Artegraft 销售 +18%，公司表示生物类产品继续驱动增长。</p>
+<p><strong>巴菲特测试：</strong>可以通过。补片与生物血管在手术成本中占比低，而医生对植入材料的品牌忠诚度高，提价 10% 流失的客户有限。</p>
+<p><strong>综合竞争力：4 星</strong></p>
+
+<h3>3.3 通用合成血管（涤纶、ePTFE）</h3>
+<p><strong>1. 可替代性：<span class="tag tag-red">高</span></strong>涤纶与 ePTFE 血管是成熟商品化产品，Máquet（Getinge）、Terumo、Gore、BD 等均有供应，部分对手成本更低。公司自己承认"在涤纶移植血管市场面临资源更充足、单位成本更低的大公司竞争"。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-red">低</span></strong>各家产品规格相近，医生转换几乎无摩擦，主要靠销售关系与供货便利维系。</p>
+<p><strong>3. 定价权：<span class="tag tag-red">弱</span></strong>价格随行就市，难以跑赢通胀。</p>
+<p><strong>巴菲特测试：</strong>无法通过。提价 10% 客户会转向竞品。</p>
+<p><strong>综合竞争力：2 星</strong></p>
+
+<h3>3.4 消费者视角的双向测试（血管外科医生 / 医院采购）</h3>
+<div class="moat-item">
+    <p><strong>正面测试——我为什么选它（以一名每周做 3–5 台开放血管手术的外科医生口吻）：</strong></p>
+    <ul>
+        <li><strong>"我用惯了，手感我知道。"</strong>Pruitt F3 转流管靠内置球囊固定，不用额外的血管夹；LeMaitre 瓣膜切割器是我做原位旁路时培训用的工具。换品牌意味着在病人身上重新适应，没必要。</li>
+        <li><strong>"手术台上要什么，半小时内就送到。"</strong>LeMaitre 的代表就守在附近医院，仓库里有全套规格。小品类产品最怕的是做到一半发现没有合适的型号，这一点小供应商和进口经销商做不到。</li>
+        <li><strong>"感染病例我优先想到它。"</strong>碰到人工血管感染或主动脉感染，我需要同种异体血管或牛颈动脉血管这类生物材料，LeMaitre 是少数几家能稳定供货的厂商之一。</li>
+        <li><strong>"它愿意为小需求生产。"</strong>很多规格只有几十台手术的需求，大公司早已停产，LeMaitre 还在做。对医院采购而言，这意味着不必为了几个小 SKU 对接三四家经销商。</li>
+        <li><strong>"价格不是这台手术的大头。"</strong>一片补片几百美元，相比手术室每分钟的费用和并发症代价，医生不会为了省几十美元换掉熟悉的产品。</li>
+    </ul>
+</div>
+<div class="risk-item">
+    <p><strong>反面测试——我为什么离它而去：</strong></p>
+    <ul>
+        <li><strong>"我做的开放手术越来越少了。"</strong>年轻一代血管外科医生培训以腔内技术为主，支架、药物球囊和腔内取栓系统取代了大量旁路手术。如果我的术式变了，LeMaitre 的多数产品自然淡出我的手术清单——这是最根本的离开理由，而且正在发生。</li>
+        <li><strong>"医院加入了采购集团，指定了别的品牌。"</strong>采购集团或医联体的捆绑合同里，牛心包补片有更便宜的可选品牌，医院采购部门有权把我常用的产品从货架上换掉，医生通常不会为此抗争。</li>
+        <li><strong>"补片而已，哪家都差不多。"</strong>牛心包补片的技术门槛不高，Artivion、Baxter 等品牌在缝合手感和塑形上差别细微，换过去并没有明显不适。</li>
+        <li><strong>"它涨价涨得太多，或者供货出了问题。"</strong>2026 年三季度提价贡献 7%。如果提价持续高于同业，采购部门就有了换品牌的动机；如果 FDA 警告信影响 North Brunswick 工厂供货，我必须马上找到替代来源。</li>
+        <li><strong>"大公司给了我一个打包方案。"</strong>把开放与腔内产品打包的供应商，可以用整体折扣换取我在小品类上也用它的产品。</li>
+    </ul>
+</div>
+<div class="highlight">
+    <p><strong>双向测试的结论：</strong>选择的理由主要是<strong>习惯、供货可靠和"小需求也有人管"</strong>，而不是不可替代的技术；离去的理由中最有杀伤力的不是竞争对手，而是<strong>手术方式的迁移</strong>。这说明公司的护城河真实但并不深：它建立在销售网络的密度和品牌惯性上，需要持续的提价与并购来抵消开放手术量长期下滑的压力。过去十年收入年均增长 12% 证明公司目前跑得比行业变化快，但这一前提需要每年检查。</p>
+</div>
+</div>
+<h2 id="chapter4">四、历史财务指标</h2>
+<div class="info-box">
+<table>
+    <tr>
+        <th>年度</th><th class="num">收入<br>(百万美元)</th><th class="num">收入<br>增速</th><th class="num">毛利率</th><th class="num">营业利润<br>(百万美元)</th><th class="num">营业<br>利润率</th><th class="num">净利润<br>(百万美元)</th><th class="num">摊薄<br>EPS</th><th class="num">ROE<br>(平均净资产)</th><th class="num">资产负债率<br>(总负债/总资产)</th><th class="num">权益乘数<br>(总资产/净资产)</th><th class="num">年末<br>PE</th>
+    </tr>
+    <tr><td>2016</td><td class="num">89.2</td><td class="num">—</td><td class="num">70.5%</td><td class="num">16.3</td><td class="num">18.3%</td><td class="num">10.6</td><td class="num">0.55</td><td class="num">12.8%</td><td class="num">14.1%</td><td class="num">1.16</td><td class="num">46.1x</td></tr>
+    <tr><td>2017</td><td class="num">100.9</td><td class="num">+13.1%</td><td class="num">70.1%</td><td class="num">21.1</td><td class="num">20.9%</td><td class="num">17.2</td><td class="num">0.86</td><td class="num">17.4%</td><td class="num">13.1%</td><td class="num">1.15</td><td class="num">37.0x</td></tr>
+    <tr><td>2018</td><td class="num">105.6</td><td class="num">+4.7%</td><td class="num">70.0%</td><td class="num">28.2</td><td class="num">26.7%</td><td class="num">22.9</td><td class="num">1.13</td><td class="num">19.1%</td><td class="num">14.9%</td><td class="num">1.18</td><td class="num">20.9x</td></tr>
+    <tr><td>2019</td><td class="num">117.2</td><td class="num">+11.0%</td><td class="num">68.1%</td><td class="num">21.2</td><td class="num">18.1%</td><td class="num">17.9</td><td class="num">0.88</td><td class="num">12.9%</td><td class="num">21.3%</td><td class="num">1.27</td><td class="num">40.9x</td></tr>
+    <tr><td>2020</td><td class="num">129.4</td><td class="num">+10.4%</td><td class="num">65.4%</td><td class="num">28.8</td><td class="num">22.2%</td><td class="num">21.2</td><td class="num">1.04</td><td class="num">13.2%</td><td class="num">31.7%</td><td class="num">1.46</td><td class="num">38.9x</td></tr>
+    <tr><td>2021</td><td class="num">154.4</td><td class="num">+19.4%</td><td class="num">65.7%</td><td class="num">36.4</td><td class="num">23.6%</td><td class="num">26.9</td><td class="num">1.25</td><td class="num">12.6%</td><td class="num">13.2%</td><td class="num">1.15</td><td class="num">40.2x</td></tr>
+    <tr><td>2022</td><td class="num">161.7</td><td class="num">+4.7%</td><td class="num">64.9%</td><td class="num">26.8</td><td class="num">16.6%</td><td class="num">20.6</td><td class="num">0.93</td><td class="num">7.9%</td><td class="num">13.6%</td><td class="num">1.16</td><td class="num">49.5x</td></tr>
+    <tr><td>2023</td><td class="num">193.5</td><td class="num">+19.7%</td><td class="num">65.7%</td><td class="num">36.7</td><td class="num">19.0%</td><td class="num">30.1</td><td class="num">1.34</td><td class="num">10.6%</td><td class="num">14.1%</td><td class="num">1.16</td><td class="num">42.4x</td></tr>
+    <tr><td>2024</td><td class="num">219.9</td><td class="num">+13.6%</td><td class="num">68.6%</td><td class="num">52.3</td><td class="num">23.8%</td><td class="num">44.0</td><td class="num">1.93</td><td class="num">13.9%</td><td class="num">38.9%</td><td class="num">1.64</td><td class="num">47.7x</td></tr>
+    <tr><td>2025</td><td class="num">249.6</td><td class="num">+13.5%</td><td class="num"><span style="color:#27ae60;">71.5%</span></td><td class="num">67.9</td><td class="num"><span style="color:#27ae60;">27.2%</span></td><td class="num">57.7</td><td class="num">2.52</td><td class="num">15.8%</td><td class="num">36.1%</td><td class="num">1.56</td><td class="num">32.2x</td></tr>
+    <tr><td>2026 前三季</td><td class="num">204.9</td><td class="num">+10.7%</td><td class="num">72.1%</td><td class="num">55.9</td><td class="num">27.3%</td><td class="num">47.8</td><td class="num">2.07</td><td class="num">—</td><td class="num">34.1%</td><td class="num">1.52</td><td class="num">27.3x<br>(2026E)</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">来源：SEC XBRL 数据与各年度 10-K、2026 年三季报。ROE = 净利润 / 期初期末平均净资产；年末 PE = 年末收盘价 / 当年摊薄 EPS（股价为东方财富行情数据，除权口径；2026 年为 12 月 24 日收盘价 / 公司指引 EPS 中值）。</p>
+
+<h3>4.1 用巴菲特的眼光看这张表</h3>
+<ul>
+    <li><strong>增长质量不错，但并非一帆风顺。</strong>收入十年从 $0.89 亿增至 $2.50 亿，年均增长约 12%；摊薄 EPS 从 $0.55 增至 $2.52，年均增长约 18.5%。但中间有两次明显的起伏：2019 年（并购与销售扩张使营业利润下降）和 2022 年（成本上升导致 EPS 下滑 26%），说明这门生意也会受通胀与费用投放的冲击。</li>
+    <li><strong>毛利率是关键的观察指标。</strong>毛利率从 2022 年低点的回升有一部分是一次性的：公司当年收到美国员工留存税收抵免（ERC）$338 万，对毛利率的贡献为 109 个基点，对营业利润的贡献约 $338 万。剔除后 2025 年毛利率约 70.4%，仍高于 2022 年。</li>
+    <li><strong>ROE 被巨额现金"稀释"了。</strong>2025 年 ROE 15.8%，看起来并不惊人，但公司净资产 $3.94 亿中有 $3.59 亿是现金和有价证券（其中 $1.68 亿来自 2024 年底发行的可转债），这部分资产只产生利息。如果按经营性口径计算——营业利润扣除税负后，除以"净资产 + 债务 − 现金"，即包含商誉与无形资产的实际经营投入——2025 年约为 25%（6,790 万 × (1 − 23.2%) ÷ 约 2.07 亿）。<strong>这是真实的经营回报，不是财务杠杆做出来的。</strong></li>
+    <li><strong>负债率跳升是发债并购造成的，而非经营恶化。</strong>资产负债率 2023 年 14.1% → 2024 年 38.9%，对应的是 2024 年 12 月发行的 $1.725 亿可转债，募集资金基本原样躺在账上。扣除现金后公司实际上没有净负债。</li>
+    <li><strong>需要注意股本稀释。</strong>摊薄股本从 2016 年的 1,924 万股增至 2025 年的 2,293 万股，年均增加约 2%，原因是期权与限制性股票的持续发放（2025 年股权激励费用 $783 万，占营业利润 11.5%）。EPS 的增长速度因此略低于利润总额的增长速度。</li>
+    <li><strong>利润里有一块来自利息收入。</strong>2025 年投资收益 $1,309 万，扣除利息支出 $518 万后净额 $791 万，占税前利润 10.5%。利率下行会减少这部分收益。</li>
+</ul>
+<div class="highlight">
+    <p><strong>"高毛利 + 高 ROE + 无杠杆"的准确描述：</strong>高毛利属实（71% 左右，十年稳定在 65%–71%）；"无杠杆"应修正为"净现金但持有 2 倍 EBITDA 的可转债"；ROE 按账面看只有 13%–19%，扣掉闲置现金后的经营性回报在 25% 左右。<strong>复利特征真实存在，但来自提价、并购与国际化带来的收入增长，而不是财务杠杆。</strong></p>
+</div>
+</div>
+
+<h2 id="chapter5">五、债务分析</h2>
+<div class="info-box">
+<h3>5.1 有息负债占比：先把两类负债分开</h3>
+<table>
+    <tr><th>项目（百万美元）</th><th class="num">2024-12-31</th><th class="num">2025-12-31</th><th class="num">2026-09-30</th><th>性质</th></tr>
+    <tr><td>可转换优先票据（本金）</td><td class="num">172.5</td><td class="num">172.5</td><td class="num">172.5</td><td><strong>有息负债</strong>，票息 2.50%，2030-02-01 到期</td></tr>
+    <tr><td>经营租赁负债（流动 + 非流动）</td><td class="num">17.9</td><td class="num">16.9</td><td class="num">19.5</td><td>办公、厂房、车辆租赁，利率影响小</td></tr>
+    <tr><td>应付账款</td><td class="num">1.8</td><td class="num">3.6</td><td class="num">4.2</td><td>无息经营性负债</td></tr>
+    <tr><td>应计费用等</td><td class="num">27.1</td><td class="num">32.9</td><td class="num">30.9</td><td>无息经营性负债（应计工资、税费、专业服务费等）</td></tr>
+    <tr><td>总负债</td><td class="num">214.5</td><td class="num">222.2</td><td class="num">223.9</td><td>—</td></tr>
+    <tr><td>总资产</td><td class="num">551.8</td><td class="num">615.7</td><td class="num">656.0</td><td>—</td></tr>
+    <tr><td>现金 + 短期有价证券</td><td class="num">299.7</td><td class="num">359.1</td><td class="num">389.7</td><td>—</td></tr>
+    <tr><td><strong>净现金</strong></td><td class="num"><strong>+127.2</strong></td><td class="num"><strong>+186.6</strong></td><td class="num"><strong>+217.2</strong></td><td><span class="tag tag-green">净现金</span></td></tr>
+</table>
+<p>公司没有银行贷款、循环额度或债券，唯一的借款是 2024 年 12 月 19 日以私募方式发行的 $1.725 亿可转换优先票据：扣除 $480 万发行费用后实收 $1.677 亿；转股价初始为 $119.73（较发行前 2024 年 12 月 16 日收盘价溢价 30%），因派息调整后约为 $119.51。公司未披露任何信用评级（私募发行，无评级机构覆盖记录）。</p>
+<p>2026 年 10 月，公司以其中 $1,920 万收购了 B. Braun 的部分血管资产，交易完成后的净现金约 $1.98 亿。</p>
+
+<h3>5.2 现金流对债务的保障</h3>
+<table>
+    <tr><th>指标</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">TTM（至 2026-09-30）</th></tr>
+    <tr><td>经营现金流</td><td class="num">3,675 万</td><td class="num">4,412 万</td><td class="num">8,125 万</td><td class="num">7,621 万</td></tr>
+    <tr><td>资本开支</td><td class="num">727 万</td><td class="num">696 万</td><td class="num">678 万</td><td class="num">921 万</td></tr>
+    <tr><td>自由现金流</td><td class="num">2,949 万</td><td class="num">3,716 万</td><td class="num">7,447 万</td><td class="num">6,700 万</td></tr>
+    <tr><td>EBITDA（营业利润 + 折旧摊销）</td><td class="num">4,623 万</td><td class="num">6,186 万</td><td class="num">7,833 万</td><td class="num">约 8,550 万</td></tr>
+    <tr><td>总债务 / EBITDA</td><td class="num">0</td><td class="num">2.8x</td><td class="num">2.2x</td><td class="num">2.0x</td></tr>
+    <tr><td>净债务 / EBITDA</td><td class="num">净现金</td><td class="num">净现金</td><td class="num">净现金</td><td class="num">净现金</td></tr>
+    <tr><td>营业利润 / 利息支出</td><td class="num">不适用</td><td class="num">255x</td><td class="num">13.1x</td><td class="num">14.3x</td></tr>
+</table>
+<ul>
+    <li><strong>利息保障：</strong>年现金利息约 $431 万，2025 年利息支出 $518 万中含发行费用摊销。同期投资收益 $1,309 万，公司实际上是净收利息的一方，净额约 $791 万。</li>
+    <li><strong>偿付安排：</strong>票据为 2030 年 2 月 1 日一次性到期的"子弹型"结构，近两三年没有任何偿付墙。按 2025 年自由现金流计算，约 2.3 年即可全额偿清本金，完全不依赖再融资。</li>
+    <li><strong>稀释风险有限：</strong>只有当股价超过转股价 $119.51 时，持有人才有动机转股；当前股价 $76.41，较转股价低 36%。即使全部转股，新增约 144 万股，仅占现有股本的 6.3%。</li>
+    <li><strong>压力测试：</strong>票据现金利息占 2025 年 EBITDA 的 5.5%；加上 2026 年约 $2,290 万的股息，两项合计约占 EBITDA 的 35%。也就是说，EBITDA 需要下滑约 65%（尚未考虑税负、资本开支和营运资金），才会无法同时覆盖利息与股息。2022 年是最近的一次压力年份，当年营业利润下滑 26%，自由现金流仍有约 $2,215 万，可以覆盖利息与股息的合计数。</li>
+</ul>
+
+<h3>5.3 管理层对杠杆的态度</h3>
+<div class="highlight">
+    <p><strong>原话（10-K FY2025，Item 7）：</strong>"We believe that our cash and cash equivalents, short-term marketable securities, and the interest we earn on these balances will enable us to fund our operating expenses, capital expenditures requirements, and Convertible Note interest payments for at least twelve months … and, together with our anticipated future cash …, to meet our known long-term cash requirements."（我们相信现金、短期有价证券及其利息收入足以支撑至少十二个月的运营开支、资本开支和可转债利息，并与未来的现金一道满足已知的长期资金需求。）</p>
+    <p><strong>原话（董事长兼 CEO George LeMaitre，2026-11-04 三季报新闻稿）：</strong>"We expect 2026 to be another year of healthy sales (+11%) and EPS growth (+18%). … The acquired B. Braun products will strengthen our core vascular portfolio while leveraging our expanding 31-country sales force."</p>
+</div>
+<p><strong>言行对照：</strong>公司在 2024 年之前的十年里基本没有有息负债，并在 2021 年通过发行普通股融资约 $6,324 万（10-K 现金流量表；当年年末 PE 约 40 倍），即扩张资金来自股权而非债务。2024 年底改为发行低息可转债（2.50%，转股溢价 30%）为并购储备资金，对股东而言条件优厚。但从 2024 年 12 月到 2026 年 10 月，近两年的时间里实际动用的并购资金只有约 $2,200 万，其余约 $2 亿现金以有价证券形式持有。公司持续提高股息（2025 年 +25%，2026 年 +25%），同时授权回购却从未执行。</p>
+<p><strong>趋势判断：维持低杠杆。</strong>管理层把债务视为并购的"弹药"而非日常经营的工具，战略一致性良好。对投资者的真正问题不是"还得起吗"，而是"这笔钱什么时候、以什么价格投出去"——见第八章与第九章。</p>
+<p><strong>财务安全度：<span class="tag tag-green">绿色</span></strong>（净现金 $2.17 亿，自由现金流可在两年多内还清全部本金，无再融资依赖）。</p>
+<div class="risk-item">
+    <p><strong>需要单独提醒的经营性风险（不属于债务问题，但影响同样大）：</strong>2025 年 8 月，美国 FDA 就 2025 年 4 月对 North Brunswick 工厂（Artegraft 唯一生产基地）的检查发出警告信，检查中共有八项缺陷。公司表示已完成整改，但截至 10-K 发布仍在等待复检确认。若复检未通过，FDA 可能采取进一步执法行动（10-K Item 1）。</p>
+</div>
+</div>
+<h2 id="chapter6">六、管理层与公司文化</h2>
+<div class="info-box">
+<h3>6.1 核心人物档案</h3>
+<p>来源：2026 年委托书（DEF 14A，2026-04-14 提交，年龄截至 2026-04-01）。2025 年末高管团队平均任职年限约 23 年。</p>
+<table>
+    <tr><th>姓名</th><th>年龄</th><th>职务</th><th>履历与任职时间</th><th>持股（2026-03-16）</th><th>2025 年薪酬要点</th></tr>
+    <tr><td><strong>George W. LeMaitre</strong></td><td>61</td><td>董事长兼 CEO</td><td>创始人 George D. LeMaitre 医学博士之子（公司官网）。斯坦福大学历史学士、斯坦福商学院 MBA；曾任雷曼兄弟投行分析师、杠杆收购公司 McCown De Leeuw 项目经理、银行信贷分析师。1992 年起任 CEO 并进入董事会，2004 年起兼任董事长</td><td>1,493,858 股<br><strong>6.5%</strong></td><td>薪酬总额 $378.1 万；基本工资 $80.6 万；目标奖金 $47.4 万，实发 $68.0 万；年度股权授予价值 $210 万</td></tr>
+    <tr><td><strong>David B. Roberts</strong></td><td>61</td><td>总裁、董事</td><td>布朗大学学士、斯坦福商学院 MBA。1997 年加入负责业务发展，2000–2007 年任 CFO，2001 年进入董事会，2007 年起任总裁。董事会称其负责"战略交易"。目前每周工作四天，按 80% 领薪。同时担任 Anteris Technologies 审计委员会主席</td><td>39,127 股</td><td>基本工资 $45.3 万；目标奖金 $17.6 万，实发 $20.3 万；股权授予 $56.7 万</td></tr>
+    <tr><td><strong>Trent G. Kamke</strong></td><td>55</td><td>高级运营副总裁</td><td>科尔比学院物理学学士、达特茅斯学院工程学士。1997 年加入任质量保证经理，1999–2005 年任运营副总裁，2005 年起任现职，负责全部生产迁入伯灵顿的工作</td><td>19,548 股</td><td>基本工资 $38.4 万；目标奖金 $14.9 万，实发 $15.9 万；股权授予 $39.4 万</td></tr>
+    <tr><td><strong>Dorian LeBlanc</strong></td><td>51</td><td>CFO</td><td>鲍登学院经济学士、美国注册会计师。曾任 LumiraDx（后被罗氏收购）CFO、COO，Alere 多个财务职位。2025 年 3 月 10 日起任现职，属外部空降</td><td>201 股</td><td>年化基本工资 $56.5 万；按入职时间折算的目标奖金 $18.1 万，实发 $22.0 万；股权授予 $39.4 万</td></tr>
+    <tr><td>Joseph P. Pellegrino, Jr.</td><td>61</td><td>董事（已卸任 CFO）</td><td>哈佛学院经济学士、哈佛商学院 MBA，曾任雷曼兄弟并购组分析师。2005 年加入，2007 年 7 月至 2025 年 3 月 7 日任 CFO，2016 年起任董事</td><td>35,496 股</td><td>2025 年未分配目标奖金</td></tr>
+</table>
+<p><strong>激励结构（DEF 14A）：</strong>2025 年奖金的财务指标为销售额 $2.435 亿、营业利润 $6,000 万、净利润 $4,980 万（CEO 目标奖金的 75% 与这三项挂钩），三项均超额完成，奖金按滑动比例超目标发放。年度股权授予中 50% 为期权、25% 为限制性股票、25% 为绩效限制性股票；绩效部分与"2026 年预算营业利润"挂钩，完成率低于 80% 归零，达到 100% 得 100%，最高 120%。期权与限制性股票分四年均匀归属。CEO 固定薪酬占现金薪酬 63%，其余高管 72%。公司设有合规的薪酬追回政策，并禁止内部人进行对冲交易。</p>
+<p><strong>薪酬对比：</strong>2025 年 CEO 薪酬总额 $378.1 万，员工薪酬中位数 $8.88 万，倍数为 43:1。2025 年年度股东大会上高管薪酬方案获得超过 95% 的赞成票。</p>
+
+<h3>6.2 关键经历与事迹</h3>
+<table>
+    <tr><th>事件</th><th>时间</th><th>可核查的结果</th></tr>
+    <tr><td>建立"收购 + 迁厂 + 直销"模式</td><td>1998–2025 年</td><td>完成 25 次收购，其中 22 次已把生产迁至伯灵顿或关停原产线；产品扩展到六大类 24 种（10-K Item 1）</td></tr>
+    <tr><td>收购 Artegraft（牛颈动脉血管）</td><td>2020 年 6 月</td><td>购买价 $7,291 万，其中商誉 $2,712 万、无形资产 $3,906 万（FY2021 10-K）。约定的最高 $1,750 万 earn-out 因销量目标未达成而分文未付（FY2025 10-K）。2026 年三季度 Artegraft 销售 +18%，并借助其打开欧洲市场</td></tr>
+    <tr><td>收购 CardioCel / VascuCel 生物补片</td><td>2019 年 10 月</td><td>从 Anteris（原 Admedus）收购，2023 年基本完成迁厂，2025 年 1 月取得欧盟 MDR 认证。2026 年三季度补片所属的生物类产品占收入过半</td></tr>
+    <tr><td>收购后关停产品</td><td>2021–2025 年</td><td>2021 年关停 TRIVEX 静脉切除系统、远程内膜切除器械与外科胶（2021 年收入约 $220 万）；2022 年关停 ProCol、AlboSure、LeverEdge、Latis（约 $70 万）；2024 年关停 PeriVu 血管镜（约 $90 万）；2025 年关停 CardioCel 3D、DuraSure 及 AnastoClip AC 北美业务。说明早期收购中有相当一部分并未成功</td></tr>
+    <tr><td>2019 年利润下滑</td><td>2019 年</td><td>当年并购支出 $2,124 万、销售与营销费用增加，营业利润率由 26.7% 降至 18.1%</td></tr>
+    <tr><td>2022 年成本冲击</td><td>2022 年</td><td>毛利率降至 64.9%（十年最低），净利润同比下滑 25%，摊薄 EPS 从 $1.25 降至 $0.93</td></tr>
+    <tr><td>发行可转债储备并购资金</td><td>2024 年 12 月</td><td>$1.725 亿、2.50% 票息、转股溢价 30%；至 2026 年 10 月仅动用约 $2,200 万</td></tr>
+    <tr><td>盈利能力修复</td><td>2023–2026 年</td><td>营业利润率由 19.0%（2023）升至 27.2%（2025）、27.3%（2026 前三季）；毛利率回到 71%–72%</td></tr>
+</table>
+
+<h3>6.3 诚信与合规记录</h3>
+<table>
+    <tr><th>事项</th><th>状态</th><th>说明与来源</th></tr>
+    <tr><td>FDA 警告信（North Brunswick 工厂，Artegraft 生产地）</td><td><span class="tag tag-orange">已证实</span></td><td>2025 年 4 月检查发现八项缺陷，2025 年 8 月发出警告信；公司称已整改，截至 2026 年 2 月仍待复检确认（10-K FY2025 Item 1）</td></tr>
+    <tr><td>两家董事迟报持股变动表（Form 4）</td><td><span class="tag tag-orange">已证实</span></td><td>涉及 2025 年 8 月 8 日的申报义务，涉及 Bridget Ross 与 John Roush（DEF 14A 2026）</td></tr>
+    <tr><td>重大诉讼</td><td><span class="tag tag-green">已证实（未发现重大事项）</span></td><td>截至 2025 年 12 月 31 日，公司称没有预计会产生重大不利影响的法律程序（10-K Item 3）</td></tr>
+    <tr><td>关联交易</td><td><span class="tag tag-green">已证实（未发现）</span></td><td>2025 年 1 月 1 日以来无须披露的关联人交易（DEF 14A 2026）</td></tr>
+    <tr><td>财务重述</td><td><span class="tag tag-green">已证实（未发现）</span></td><td>本次查阅的 10-K 与委托书中未见财务重述披露</td></tr>
+    <tr><td>做空报告或媒体重大质疑</td><td><span class="tag tag-orange">未发现</span></td><td>本次检索未发现做空报告。未发现不等于不存在</td></tr>
+    <tr><td>员工留存税收抵免（ERC）</td><td><span class="tag tag-green">已证实</span></td><td>2025 年第三季度确认 $338 万，使当期毛利率与利润被抬高，公司已在 2026 年披露中调整为可比口径。属合法税收优惠，非违规事项</td></tr>
+</table>
+
+<h3>6.4 性格特征与管理风格：言行一致性检验</h3>
+<p>管理层在公开文件中一贯强调三点：聚焦血管外科这一单一客户群、在低竞争利基市场经营、通过直销扩张与并购增长（10-K Item 1 与 Item 7）。以下逐项对照其表述与实际行为：</p>
+<table>
+    <tr><th>公开表述</th><th>实际行为</th><th>判断</th></tr>
+    <tr><td>"收购是渗透外周血管器械市场的主要手段，预计未来将继续"（10-K）</td><td>25 次收购，2025–2026 年又完成 AndraValvulotome 与 B. Braun 资产两笔交易</td><td><span class="tag tag-green">一致</span></td></tr>
+    <tr><td>通过直销建立更紧密的客户关系并获得更高售价</td><td>直销占销售额 95%；销售代表 2026 年 9 月同比增加 13% 至 171 人；泰国、葡萄牙、捷克相继由分销转为直销</td><td><span class="tag tag-green">一致</span></td></tr>
+    <tr><td>以"提高平均售价"作为增长手段</td><td>2026 年三季度有机增长中价格贡献 7%</td><td><span class="tag tag-green">一致</span></td></tr>
+    <tr><td>董事会多次授权回购（2025 年 $7,500 万、2026 年 $1 亿）</td><td>至今未回购任何股份，同期股价从 2025 年末 $81 跌至 2026 年 12 月的 $76，估值处于十年低位区间</td><td><span class="tag tag-orange">部分一致</span>：授权形同虚设，现金优先留给并购</td></tr>
+    <tr><td>发债目的是为并购与增长储备资金</td><td>可转债发行近两年仅动用约 $2,200 万，约 $2 亿现金以证券形式持有并收取利息</td><td><span class="tag tag-orange">部分一致</span>：方向一致，但执行速度偏慢</td></tr>
+    <tr><td>重视股东回报，股息逐年提高</td><td>每股股息 2024 年 $0.64 → 2025 年 $0.80 → 2026 年 $1.00，派息率约为每股收益的 36%</td><td><span class="tag tag-green">一致</span></td></tr>
+    <tr><td>通过股权激励与股东利益绑定</td><td>股权激励费用从 2021 年 $348 万升至 2025 年 $783 万；摊薄股本年均增加约 2%</td><td><span class="tag tag-orange">部分一致</span>：规模适中但逐年上升，股东需承担稀释</td></tr>
+    <tr><td>2025 年第三季度曾"收紧开支"</td><td>2026 年第三季度营业开支在调整口径下同比增加 18%，重新恢复扩张</td><td><span class="tag tag-green">一致</span>：开支随收入节奏调整</td></tr>
+</table>
+<p><strong>风格小结：</strong>这是一家由创始人家族掌控、高管任职以十年计、决策高度集中的公司。优点是战略极其稳定、从不偏离主业；缺点是董事会由 CEO 兼任主席且不设首席独立董事，外部制衡有限，并且公司同时聘用总裁担任 Anteris（曾经的交易对手方）的董事，存在潜在利益关联需要留意。从可查记录看，管理层的行为方式偏向谨慎和长期，没有追逐热点的迹象。</p>
+
+<h3>6.5 能力圈与资本配置纪律</h3>
+<ul>
+    <li><strong>能力圈：</strong>清晰。三十多年只做外周血管外科器械，没有跨界。</li>
+    <li><strong>经营回报：</strong>按经营性口径计算的投入资本回报率约 25%（含商誉与无形资产），处于优秀水平，2022 年低谷时营业利润率也保持在 16.6%。</li>
+    <li><strong>并购记录：</strong>成功与失败并存。成功案例有 Artegraft（已长成生物类产品的核心）、XenoSure、Pruitt 系列、CardioCel；失败案例是 2021–2025 年陆续关停的十余条产品线。公司在文件中并不回避这一点，明确写道"不定期会停产或剥离不再互补或不再具备商业可行性的产品"。</li>
+    <li><strong>付价：</strong>公司未在文件中披露统一的收购估值上限。可核实的两笔：B. Braun 资产 $1,920 万对应 $940 万销售额，约 2 倍市销率；Artegraft $7,291 万，另设 $1,750 万 earn-out，最终因销量目标未达成而未支付。以小幅、分期的对价结构把一部分风险留给卖方，是审慎的做法。</li>
+    <li><strong>融资节奏：</strong>2021 年以股权融资 $6,324 万（当年年末 PE 约 40 倍）；2024 年以 2.50% 票息、30% 溢价的条款发行可转债。融资成本对股东友好。</li>
+    <li><strong>回购与分红时机：</strong>回购授权从未使用，无法评价其时机；股息连续提高，派息率约 36%，留有余地。</li>
+</ul>
+
+<h3>6.6 对公司业务与战略的观点</h3>
+<p>管理层认为外周血管疾病患者数量会随老龄化、肥胖和糖尿病增加而持续增长，公司的品牌、直销队伍和产品组合使其能够抢占更多份额（10-K Item 1）。同时公司也承认治疗方式正从开放手术转向腔内手术，而自己的产品主要用于开放手术。应对方式有二：一是向心脏外科等相邻科室延伸，二是通过收购补充产品线。CEO 在 2026 年三季报中表示，B. Braun 资产"将强化我们的核心血管产品组合，同时借助我们不断扩张的、覆盖 31 国的销售队伍"；据 Motley Fool 的电话会纪要，他说这笔交易"完全出自我们的打法手册"，销售转移大约需要两年。这些表述与实际动作一致。</p>
+
+<h3>6.7 公司文化</h3>
+<ul>
+    <li><strong>人员稳定性高：</strong>2025 年高管团队平均任职年限约 23 年；全员自愿离职率 8.8%，2025 年员工总数减少 9 人（10-K Item 1）。</li>
+    <li><strong>员工待遇：</strong>2025 年公司将 401(k) 雇主匹配比例从 3% 提高到 4%，归属期从六年缩短为三年。</li>
+    <li><strong>质量文化存在需要改进之处：</strong>伯灵顿工厂 2023 年 5 月检查有一项缺陷，已整改；North Brunswick 工厂 2025 年 4 月检查出现八项缺陷并收到警告信，说明快速迁厂与扩张过程中质量管理存在薄弱环节。</li>
+    <li><strong>合规制度：</strong>设有商业行为与道德准则、薪酬追回政策、内幕交易规程（禁止对冲），董事会三个委员会全部由独立董事组成。</li>
+</ul>
+
+<h3>6.8 治理结构与继任</h3>
+<ul>
+    <li><strong>股权：</strong>单一类别普通股，没有 AB 股结构。CEO 持股 6.5%；全部董事和高管共 10 人合计持股 7.4%。机构股东为 BlackRock（13.6%）与 Conestoga Capital Advisors（6.7%）（DEF 14A 2026）。</li>
+    <li><strong>董事会：</strong>目前 8 名董事，分三类轮换改选，任期三年。董事会明确表示 CEO 兼任董事长有利于统一目标，<strong>不设首席独立董事</strong>。8 人中 5 人为独立董事（Jasinski、O'Connor、Ross、Roush、Shadan）。Bridget Ross 已通知不寻求连任，董事会将缩减为 7 人。</li>
+    <li><strong>高管更替：</strong>任职近 18 年的 CFO Pellegrino 于 2025 年 3 月 7 日退休，由外部的 Dorian LeBlanc 接任，交接已完成。</li>
+    <li><strong>继任：</strong>委托书中没有披露 CEO 继任计划或接班人选。CEO 现年 61 岁，总裁 Roberts 61 岁且每周工作四天。</li>
+</ul>
+
+<h3>6.9 压力测试（四档情境）</h3>
+<table>
+    <tr><th>情境</th><th>冲击</th><th>理由</th><th>缓冲因素</th></tr>
+    <tr><td>CEO George LeMaitre 一人离开</td><td><span class="tag tag-orange">中</span></td><td>他是公司战略、并购人脉与资本配置的实际决策者，且是创始人之子；未披露接班人</td><td>总裁 Roberts 任职 29 年、运营负责人 Kamke 任职 28 年；战略简单清晰，日常运营不依赖个人</td></tr>
+    <tr><td>CEO 与总裁 Roberts 同时离开</td><td><span class="tag tag-red">大</span></td><td>两人合计负责全部战略交易与对外关系，同时离开会使并购与直销扩张两大增长引擎短期停摆</td><td>分销网络与医生使用习惯仍在；净现金 $2 亿以上；新任 CFO 已就位</td></tr>
+    <tr><td>创始人退出或公开反对</td><td><span class="tag tag-green">小</span></td><td>创始人 George D. LeMaitre 医学博士目前不在董事会，也不担任高管；CEO 本人持股 6.5%，控制权稳定</td><td>无双重股权结构，股权分散，机构持股为主</td></tr>
+    <tr><td>战略方向摇摆（如为消化 $2 亿现金而高溢价并购、或贸然转入腔内领域）</td><td><span class="tag tag-orange">中至大</span></td><td>历史上并购规模小、分散，单笔失误影响有限；但可转债资金规模远超以往任何一笔交易，若集中投出而整合失败，损失会明显放大</td><td>审慎的 earn-out 结构与迁厂纪律；低派息率；新任 CFO 与审计委员会</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">特别提示：本页所有"未发现"标注项不代表相关事项一定不存在，涉及监管与诉讼的表述以公司公开披露文件为准。</p>
+</div>
+<h2 id="chapter7">七、竞争分析</h2>
+<div class="info-box">
+<h3>7.1 竞争格局</h3>
+<p>公司在 10-K 中列出的大型竞争对手包括：Abbott、Baxter、Artivion、Becton Dickinson、Edwards Lifesciences、Getinge、LifeNet Health、Terumo、W. L. Gore。公司对格局的描述很直白：<strong>"没有一家公司与我们所有产品线竞争，我们是在与一批公司分别竞争。"</strong>并且这些对手"财务、技术、研发、监管、营销、销售与人员资源都远超我们"。</p>
+<table>
+    <tr><th>业务组</th><th>主要对手</th><th>LeMaitre 的相对地位</th></tr>
+    <tr><td>瓣膜切割器、颈动脉转流管、阻断导管、吻合夹</td><td>品类内可选品牌有限，大公司投入少</td><td>领先供应商；公司称在该类市场中提价不会明显损失份额</td></tr>
+    <tr><td>牛心包补片</td><td>Artivion、Baxter 等</td><td>主要供应商之一，XenoSure 品牌认知度高</td></tr>
+    <tr><td>生物移植血管（Artegraft、Omniflow II）</td><td>品类小，竞品少</td><td>Artegraft 为 III 类产品，2025 年起进入欧洲</td></tr>
+    <tr><td>同种异体组织</td><td>LifeNet Health 等；公司承认部分对手"在组织来源上占优"</td><td>规模较小，正在拓展欧洲市场</td></tr>
+    <tr><td>涤纶与 ePTFE 合成血管</td><td>Getinge（Máquet）、Terumo、Gore、BD 等</td><td>规模小、成本高的跟随者；2026 年收购 B. Braun 资产后份额有所提升</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">说明：公司未披露各品类的市场份额数据，上表"相对地位"依据 10-K 的定性表述。</p>
+
+<h3>7.2 护城河来源逐项评估</h3>
+<table>
+    <tr><th>护城河来源</th><th>评估</th><th>依据</th></tr>
+    <tr><td>品牌</td><td><span class="tag tag-orange">中等</span></td><td>LeMaitre、XenoSure、Pruitt、Artegraft 在血管外科医生中认知度高，但仅限于这一专科</td></tr>
+    <tr><td>成本优势</td><td><span class="tag tag-orange">中等</span></td><td>迁厂集中带来效率，2023–2026 年毛利率回升；但在合成血管上成本高于大公司</td></tr>
+    <tr><td>网络效应</td><td><span class="tag tag-red">无</span></td><td>不存在</td></tr>
+    <tr><td>专利与知识产权</td><td><span class="tag tag-red">弱</span></td><td>公司自述"多数产品没有专利保护"，美国专利将在 2031 年前陆续到期；主要依靠商业秘密与商标</td></tr>
+    <tr><td>转换成本</td><td><span class="tag tag-orange">中等</span></td><td>医生使用习惯与供货可靠性，而非合同或技术锁定</td></tr>
+    <tr><td>规模优势</td><td><span class="tag tag-green">在利基市场内较强</span></td><td>单一产品的市场足够小，而公司用同一支销售队伍卖出 24 种产品，大公司复制这张网不划算</td></tr>
+    <tr><td>监管准入</td><td><span class="tag tag-orange">中等</span></td><td>欧盟 MDR 认证与 FDA 许可构成一定门槛，2026 年 1 月公司已基本完成全部认证</td></tr>
+</table>
+
+<h3>7.3 竞争优势能否持续</h3>
+<div class="moat-item">
+    <p><strong>支持持续的理由：</strong>利基市场"大公司不屑做"的结构长期存在；直销队伍每新增一名代表可以同时带动 24 种产品；迁厂后的成本优势与供货可靠性对医生有实际价值；生物类产品占比持续提高，这部分产品定价能力更强。</p>
+</div>
+<div class="risk-item">
+    <p><strong>侵蚀护城河的因素：</strong>（1）开放手术被腔内手术替代，这是公司 95% 收入所依赖的手术方式，属于结构性逆风；（2）没有专利保护，一旦某个品类变大，大公司可以随时进入；（3）欧洲扩张会拉低平均售价与毛利率（公司自己的提示）；（4）依赖少数单一来源供应商，公司承认对部分关键部件和产品"几乎没有或完全没有经过验证的替代来源"；（5）采购集团集中采购削弱医生的品牌偏好。</p>
+</div>
+<p><strong>同行估值对比：</strong>本次未能取得同业公司估值的可靠一手数据，因此不做数字对比。可以确定的是：公司的增长速度（收入十年年均约 12%）、毛利率（71%）与净现金状况，在中小型医疗器械公司中处于较好水平；其估值是否合理，应以自身历史区间和自由现金流回报来衡量（见第九章）。</p>
+</div>
+
+<h2 id="chapter8">八、利润分配分析</h2>
+<div class="info-box">
+<p>按"回购计入留存"的原则：留存额 = 净利润 − 现金股息。公司上市以来没有进行过公开市场回购（现金流量表中每年 $50 万–$250 万的"回购"仅用于代扣股权激励的税款，不属于股东回报），因此留存部分全部由再投资构成。</p>
+<table>
+    <tr>
+        <th>年度</th><th class="num">净利润</th><th class="num">现金股息</th><th class="num">留存额</th><th class="num">留存率</th><th class="num">并购支出</th><th class="num">资本开支</th><th class="num">回购</th><th class="num">还债</th>
+    </tr>
+    <tr><td>2016</td><td class="num">10.6</td><td class="num">3.3</td><td class="num">7.3</td><td class="num">68.6%</td><td class="num">14.4</td><td class="num">2.8</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2017</td><td class="num">17.2</td><td class="num">4.2</td><td class="num">13.0</td><td class="num">75.7%</td><td class="num">0</td><td class="num">6.4</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2018</td><td class="num">22.9</td><td class="num">5.4</td><td class="num">17.5</td><td class="num">76.3%</td><td class="num">12.3</td><td class="num">3.1</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2019</td><td class="num">17.9</td><td class="num">6.7</td><td class="num">11.2</td><td class="num">62.4%</td><td class="num">21.2</td><td class="num">3.8</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2020</td><td class="num">21.2</td><td class="num">7.7</td><td class="num">13.5</td><td class="num">63.7%</td><td class="num">72.6</td><td class="num">3.0</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2021</td><td class="num">26.9</td><td class="num">9.3</td><td class="num">17.6</td><td class="num">65.2%</td><td class="num">0</td><td class="num">4.9</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2022</td><td class="num">20.6</td><td class="num">11.0</td><td class="num">9.6</td><td class="num">46.7%</td><td class="num">0</td><td class="num">3.2</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2023</td><td class="num">30.1</td><td class="num">12.4</td><td class="num">17.7</td><td class="num">58.6%</td><td class="num">0.9</td><td class="num">7.3</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2024</td><td class="num">44.0</td><td class="num">14.4</td><td class="num">29.7</td><td class="num">67.3%</td><td class="num">0</td><td class="num">7.0</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td>2025</td><td class="num">57.7</td><td class="num">18.1</td><td class="num">39.6</td><td class="num">68.6%</td><td class="num">1.9</td><td class="num">6.8</td><td class="num">0</td><td class="num">—</td></tr>
+    <tr><td><strong>十年合计</strong></td><td class="num"><strong>269.4</strong></td><td class="num"><strong>92.7</strong></td><td class="num"><strong>176.7</strong></td><td class="num"><strong>65.6%</strong></td><td class="num"><strong>123.3</strong></td><td class="num"><strong>48.2</strong></td><td class="num"><strong>0</strong></td><td class="num">—</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">单位：百万美元。来源：SEC XBRL 与各年度 10-K 现金流量表。2026 年前三季度：股息 $1,714 万，资本开支 $743 万，并购款 $10 万（B. Braun 的 $1,920 万于 10 月支付，未计入）。</p>
+
+<h3>8.1 留存利润的使用效率</h3>
+<ul>
+    <li><strong>留存去向：</strong>十年留存 $1.767 亿，加上经营现金流中折旧摊销等非现金项目，主要投向三处：并购 $1.232 亿（其中 2020 年 Artegraft 一笔占 $7,263 万）、资本开支 $4,820 万，其余形成了账上现金。</li>
+    <li><strong>增量回报：</strong>净利润从 2016 年的 $1,059 万增至 2024 年的 $4,404 万，增加 $3,345 万；同期累计留存约 $1.37 亿。粗略计算，每留存 1 美元带来约 0.24 美元的年增量利润，相当于约 24% 的增量回报率（未剔除提价、汇率等因素）。以 2025 年净利润计算结果更高，但其中含有一次性税收抵免与利息收入。</li>
+    <li><strong>现金堆积：</strong>到 2025 年末，账上现金与证券 $3.59 亿，远超日常经营所需。留存效率的问题已从"投得准不准"变成"还没投出去"。</li>
+</ul>
+
+<h3>8.2 资本配置质量评价</h3>
+<div class="moat-item">
+    <p><strong>做得好的地方：</strong>股息连续提高且派息率只有约 36%；并购规模小、分散，并用 earn-out 把部分风险留给卖方；在估值较高时以股权或低息可转债融资，没有在股价低迷时增发；从未进行高价回购。</p>
+</div>
+<div class="risk-item">
+    <p><strong>不足之处：</strong>（1）2021–2025 年陆续关停了十余条收购来的产品线，说明早期并购的成功率并不高，只是单笔金额小、没有造成重大损失；（2）可转债募资近两年未有效使用，约 $2 亿现金收益率仅为利息水平，拉低了股东回报；（3）两次回购授权均未使用，当股价处于十年估值低位时仍不回购，授权的意义有限；（4）股权激励费用十年间增至 4.7 倍，股本每年被稀释约 2%。</p>
+</div>
+
+<h3>8.3 可持续增长率</h3>
+<p>可持续增长率 = ROE × 留存率 = 15.8% × 68.6% ≈ <strong>10.8%</strong>（2025 年）。公司指引 2026 年收入增长约 11%、EPS 增长约 11%（调整后 18%），与理论值基本一致。由于账面 ROE 被闲置现金压低，若现金最终被投入回报率 25% 左右的经营资产，可持续增长率还有提升空间；反之，若长期趴在账上，则会拖累每股收益的增长。</p>
+</div>
+<h2 id="chapter9">九、投资总结</h2>
+<div class="info-box">
+<h3>9.1 估值：与历史倍数区间对照</h3>
+<table>
+    <tr><th>口径</th><th>区间</th><th>说明</th></tr>
+    <tr><td>年末 PE（2016–2025 年）</td><td>20.9x – 49.5x，<strong>中位数约 40.5x</strong></td><td>十年间只有 2018 年年末低于 32x</td></tr>
+    <tr><td>年内最低 PE（按当年最低价 / 当年 EPS）</td><td>18.0x – 41.2x</td><td>2018 年 19.3x、2020 年 18.0x、2024 年 27.4x 为低点</td></tr>
+    <tr><td>年内最高 PE</td><td>36.5x – 60.6x</td><td>2022 年因利润下滑而高达 60.6x</td></tr>
+    <tr><td><strong>当前 PE</strong></td><td><strong>27.8x（TTM）/ 27.3x（2026E）</strong> <span class="tag tag-green">十年低位</span></td><td>股价 $76.41（2026-12-24）；2026 年内高点 $118.01 对应约 42x</td></tr>
+    <tr><td>EV/EBITDA（TTM）</td><td>约 18x</td><td>已扣除约 $2.17 亿净现金</td></tr>
+    <tr><td>P/FCF（TTM）</td><td>约 26x</td><td>自由现金流收益率约 3.8%</td></tr>
+    <tr><td>市销率（TTM）</td><td>约 6.5x</td><td>TTM 收入 $2.69 亿</td></tr>
+</table>
+<p>当前 PE 处于十年区间的最底部：低于过去十年中任何一年年末的水平（2018 年除外），也低于 2024–2025 年的年内低点。股价从 2026 年内高点 $118.01 回撤约 35%，这次回撤的具体原因在本次查阅的公司文件中没有说明；从数据看，2026 年三季度按会计准则计算的 EPS 同比下降 14%（剔除上年同期一次性税收抵免后为增长 5%），营业开支同比增长 18%，利润增速低于收入增速，可能是原因之一。</p>
+
+<h3>9.2 当前价格是否透支未来</h3>
+<div class="highlight">
+    <p><strong>反推市场预期：</strong>假设要求年回报 10%、未来十年 EPS 增长 g、之后按 25 倍 PE 退出、股息率约 1.3%。要让这组现金流的现值等于当前股价 $76.41，g 需要约为 <strong>9.5%–10%</strong>。对照：公司指引 2026 年 EPS 增长 11%（调整后 18%）；2016–2025 年 EPS 年均增长 18.5%；分析师对未来三年 EPS 增长的平均预测约 10.6%（stockanalysis.com 汇总，8 位分析师）。</p>
+    <p><strong>结论：当前价格没有透支，但也没有留出余地。</strong>它大致相当于"公司未来十年按 10% 左右的速度稳定增长"这一预期，属于合理定价。只有当您确信增长能够持续高于 10%，当前价格才有安全边际；若增长回落到 6%–7%，当前价格就偏贵。十年低位的价格提供的是"不再为增长支付溢价"，而不是"便宜"。</p>
+</div>
+
+<h3>9.3 五年情景估值（2031 年，仅供推演）</h3>
+<table>
+    <tr><th>情景</th><th class="num">EPS 年增速</th><th class="num">2031 年 EPS</th><th class="num">假设 PE</th><th class="num">目标价（含五年股息）</th><th class="num">年化回报</th><th class="num">概率</th></tr>
+    <tr><td>悲观：提价不可持续，开放手术量下滑加快，海外扩张拉低毛利率</td><td class="num">6%</td><td class="num">$3.75</td><td class="num">22x</td><td class="num">约 $88</td><td class="num"><span style="color:#e74c3c;">约 2.9%</span></td><td class="num">30%</td></tr>
+    <tr><td>中性：延续公司指引，收入约 10%、EPS 约 10% 增长</td><td class="num">10%</td><td class="num">$4.51</td><td class="num">27x</td><td class="num">约 $128</td><td class="num">约 10.8%</td><td class="num">45%</td></tr>
+    <tr><td>乐观：B. Braun 资产整合顺利，生物类产品占比继续提高，$2 亿现金完成高质量并购</td><td class="num">13%</td><td class="num">$5.17</td><td class="num">32x</td><td class="num">约 $172</td><td class="num"><span style="color:#27ae60;">约 17.6%</span></td><td class="num">25%</td></tr>
+    <tr><td><strong>概率加权</strong></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num"><strong>约 10.1%/年</strong></td><td class="num">100%</td></tr>
+</table>
+<p>按中性情景、要求年回报 10% 折现回今天，合理价值约为 <strong>$79</strong>，与现价接近。要求 15% 的安全边际，对应买入价约 <strong>$67</strong>；要求 25%，对应约 <strong>$59</strong>。</p>
+<table>
+    <tr><th>操作区间</th><th>价格</th><th>对应 PE（2026E）</th><th>含义</th></tr>
+    <tr><td>有安全边际的买入区</td><td><strong>$60 以下</strong></td><td>约 21x</td><td>接近 2018 年、2020 年的历史低点，悲观情景下也不会亏损</td></tr>
+    <tr><td>可开始分批建仓区</td><td>$60 – $68</td><td>约 21–24x</td><td>低于历史估值区间的下限</td></tr>
+    <tr><td>合理持有区</td><td>$68 – $95</td><td>约 24–34x</td><td>现价 $76.41 位于此区间</td></tr>
+    <tr><td>估值偏高区</td><td>$95 以上</td><td>约 34x 以上</td><td>接近历史中位数，需要更强的增长来支撑</td></tr>
+</table>
+
+<h3>9.4 分项评分</h3>
+<table>
+    <tr><th>维度</th><th>评分</th><th>理由</th></tr>
+    <tr><td>业务易懂度</td><td><span class="tag tag-green">5 / 5</span></td><td>单一专科、单品占比不超过 20%、收入来源清晰，十年保持稳定增长</td></tr>
+    <tr><td>护城河</td><td><span class="tag tag-orange">3 / 5</span></td><td>真实但偏窄：依靠利基市场规模优势与医生使用习惯；没有专利，收入依赖正在被替代的开放手术</td></tr>
+    <tr><td>资本配置</td><td><span class="tag tag-green">4 / 5</span></td><td>并购审慎、融资成本对股东友好、股息稳步提高；不足是 $2 亿现金闲置、回购授权未使用</td></tr>
+    <tr><td>财务安全</td><td><span class="tag tag-green">5 / 5</span></td><td>净现金 $2.17 亿，自由现金流可覆盖利息与股息，无到期偿付压力</td></tr>
+    <tr><td>成长前景</td><td><span class="tag tag-orange">3.5 / 5</span></td><td>提价、国际直销扩张与并购带来约 10% 的增长；但价格贡献的可持续性与开放手术量长期趋势存疑</td></tr>
+    <tr><td>估值吸引力</td><td><span class="tag tag-orange">3 / 5</span></td><td>PE 处于十年低位，但自由现金流收益率仅约 3.8%，价格已反映约 10% 的长期增长</td></tr>
+</table>
+
+<h3>9.5 总体结论</h3>
+<p><strong>综合评级：质地优秀、定价合理、暂无安全边际——观望为主，等待更好的价格。</strong></p>
+<p>针对委托分析中提出的几个问题，逐条回答：</p>
+<ol>
+    <li><strong>几十个小品类第一的护城河是否真实？</strong>部分真实。公司没有披露各品类份额，可核实的是它在一批低竞争的小品类中处于领先或主要供应商地位，并且这种"小池塘 + 专用销售网"的结构使大公司不愿进入。但护城河不深：没有专利保护，产品以开放手术为主，而这一术式正在被替代。十年收入年均增长 12% 说明公司目前跑得比逆风快。</li>
+    <li><strong>收购整合的历史记录？</strong>纪律良好，成功率中等。25 次收购、22 次完成迁厂，单笔金额小并常用 earn-out 分担风险（Artegraft 的 $1,750 万 earn-out 因未达标而未支付）。代价是 2021–2025 年陆续关停了十余条收购来的产品线。公司未披露统一的付价倍数上限；可核实的数据是 B. Braun 资产约 2 倍市销率。</li>
+    <li><strong>定价权与提价幅度？</strong>利基产品定价权较强，公司称提价不明显损失份额；合成血管定价权弱。2026 年三季度有机增长中价格贡献 7%，属近年高位，未必可持续。</li>
+    <li><strong>直销模式与销售费用率？</strong>直销占销售额 95%，销售与营销费用率 2025 年为 22%（2024 年 21%），2026 年前三季约 21%。销售队伍是护城河的主要载体，也是主要的成本。</li>
+    <li><strong>国际扩张进度？</strong>海外占收入约 38%（2026 年前三季 EMEA 31% + APAC 7%），欧洲增速快于美洲；认证基本完成，泰国、葡萄牙、捷克已转为直销，中国仅有心脏适应症获批。公司自己提示海外售价较低，可能拉低毛利率。</li>
+    <li><strong>"高毛利 + 高 ROE + 无杠杆"能否延续？</strong>高毛利有望延续（71%–72%，受益于生物类产品占比提高与迁厂效率）；"无杠杆"应理解为净现金；账面 ROE 仅 13%–19%，扣除闲置现金后的经营回报约 25%。复利特征真实，但每股复利速度会受每年约 2% 的股本稀释和利息收入下降的影响，合理预期是 EPS 年增长 8%–11%，而非过去的 18%。</li>
+</ol>
+
+<h3>9.6 关键风险与催化剂</h3>
+<div class="risk-item">
+    <p><strong>关键风险：</strong>（1）开放手术持续被腔内手术替代；（2）FDA 对 North Brunswick 工厂复检未通过，影响 Artegraft 供应；（3）提价遇到采购集团抵制；（4）约 $2 亿现金的并购投出不顺或付价过高；（5）欧洲扩张拉低毛利率；（6）单一来源供应商中断；（7）汇率波动（海外收入约占 38%）；（8）CEO 无公开接班计划。</p>
+</div>
+<div class="moat-item">
+    <p><strong>催化剂：</strong>（1）B. Braun 资产在 18–24 个月内完成销售转移；（2）同种异体组织进入德国、爱尔兰市场；（3）XenoSure 血管适应症在中国获批（公司预计约两年审评期）；（4）用闲置现金完成质量较高的并购；（5）FDA 复检通过；（6）在估值低位启动回购。</p>
+</div>
+
+<h3>9.7 跟踪清单</h3>
+<ul>
+    <li>每季度新闻稿中的"价格 / 销量"拆分：价格贡献是否持续高于 3%–4%。</li>
+    <li>EMEA 与美洲增速差，以及毛利率变化。</li>
+    <li>现金余额与并购公告：$2 亿何时投出、按什么倍数。</li>
+    <li>FDA 对 North Brunswick 工厂的复检结果。</li>
+    <li>股权激励费用与摊薄股本增速。</li>
+</ul>
+<p style="color:#7f8c8d;font-size:0.9em;">主要来源：LeMaitre Vascular 10-K（FY2025，2026-02-26 提交）、10-Q（2026 年三季报，2026-11-05 提交）、DEF 14A（2026-04-14 提交）、FY2021 与 FY2024 10-K、SEC XBRL 数据、2026-11-04 三季报新闻稿、公司官网、东方财富与 stockanalysis.com 行情数据。本页为基本面分析，不构成投资建议。</p>
+</div>
+<script src="scores_client.js"></script>
+<script src="stock_topbar.js"></script>
+</body>
+</html>
