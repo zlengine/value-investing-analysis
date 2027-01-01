@@ -155,6 +155,26 @@
 
     <!-- 更新日志条目 - 按时间倒序排列，最新在最上面 -->
 
+    <div class="log-entry update">
+        <div class="log-header">
+            <span class="log-date">2027-01-01</span>
+            <span class="log-type update">更新</span>
+        </div>
+        <div class="log-desc">
+            <ul>
+                <li><strong>主页股票列表新增“PE (TTM)”列</strong>（位于“价格”评分列之后），展示每家公司的滚动市盈率 PE(TTM) = 总市值 / 最近四个季度归母净利润。无数据显示“—”，不伪造数值：AI（专题页，非个股）、TTI（伯克希尔旗下私人公司，无公开交易）为“—”；ACI、GIS、COIN 最近四季亏损，显示“亏损”。</li>
+                <li><strong>新建 PE 数据维护通道 pe_data.js</strong>（与 stocks_data.js 同结构、按股票代码索引）。主页通过 <code>&lt;script src="pe_data.js"&gt;</code> 加载并自动渲染，index.html 中不写死任何 PE 数字。<strong>文件位置：</strong>美股站根目录 <code>pe_data.js</code>（A股港股站为 <code>cn/pe_data.js</code>）。<strong>字段格式：</strong><code>pe</code> 对象为 <code>代码: 数值</code> 或 <code>代码: null</code>；<code>notes</code> 对象为代码到说明文字（可选，悬停显示）；<code>meta</code> 对象含 dataDate（取数日期）、source（数据来源）、updatedAt。<strong>更新步骤：</strong>①取数；②只修改 pe_data.js 中的 pe / notes / meta.dataDate；③<code>node -c pe_data.js</code> 语法检查（字符串内单引号须转义为 \'）；④<code>python backup.py verify</code> 链接验证通过（146 个链接无缺失）；⑤记录 changelog；⑥提交推送。以后“更新网页 PE 数据”只需执行以上步骤，主页自动生效。</li>
+                <li><strong>本次数据：</strong>取数日期 2026-12-31（美股收盘）。来源为腾讯行情美股滚动市盈率字段（qt.gtimg.cn），并用新浪行情逐只交叉核对，两者基本一致（个别代码新浪口径偏旧，采用腾讯）。共 144 个代码（stocks_data.js 的 143 个 + 主页表格中独有的 MAIN），其中 139 个为正市盈率，3 个为负值（亏损）。数据文件中负数代表最近四季亏损，主页显示为红色的“亏损”；null 代表无数据，显示“—”。</li>
+                <li><strong>验证：</strong>备份 20270101_121014；pe_data.js 与 cn/pe_data.js 均通过 node -c 语法检查。</li>
+            </ul>
+        </div>
+        <div class="log-files">
+            <span class="added">+ pe_data.js</span><br>
+            <span class="modified">~ index.html（表头新增 PE (TTM) 列、脚本加载 pe_data.js 并渲染、表格下方数据来源说明）</span><br>
+            <span class="modified">~ changelog.html</span>
+        </div>
+    </div>
+
     <div class="log-entry create">
         <div class="log-header">
             <span class="log-date">2027-01-01</span>

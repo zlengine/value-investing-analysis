@@ -97,6 +97,26 @@
 
     <!-- 更新日志条目 - 按时间倒序排列，最新在最上面 -->
 
+    <div class="log-entry update">
+        <div class="log-header">
+            <span class="log-date">2027-01-01</span>
+            <span class="log-type update">更新</span>
+        </div>
+        <div class="log-desc">
+            <ul>
+                <li><strong>主页股票列表新增“PE (TTM)”列</strong>（位于“价格”评分列之后），展示每家公司的滚动市盈率 PE(TTM) = 总市值 / 最近四个季度归母净利润。无数据显示“—”，不伪造数值。本次 9 家公司均有数值。</li>
+                <li><strong>新建 PE 数据维护通道 cn/pe_data.js</strong>（与 cn/stocks_data.js 同结构、按股票代码索引，A股为6位代码、港股为纯数字代码）。cn/index.html 通过相对路径 <code>&lt;script src="pe_data.js"&gt;</code> 加载并自动渲染，页面中不写死任何 PE 数字。实现与美股站根目录 <code>pe_data.js</code> 完全对称。<strong>文件位置：</strong><code>cn/pe_data.js</code>。<strong>字段格式：</strong><code>pe</code> 对象为 <code>代码: 数值</code> 或 <code>代码: null</code>；<code>notes</code> 对象为代码到口径说明（可选，悬停显示）；<code>meta</code> 对象含 dataDate（取数日期）、source（数据来源）、updatedAt。<strong>更新步骤：</strong>①取数（A股：<code>hithink-finance valuation snapshot --thscodes 代码.交易所后缀 --format json</code> 取 pe_ttm；港股：最近年报 + 最近中报 − 上年同期中报的归母净利润，除最新收盘总市值）；②只修改 cn/pe_data.js 中的 pe / notes / meta.dataDate；③<code>node -c pe_data.js</code> 语法检查（字符串内单引号须转义为 \'）；④<code>python backup.py verify</code>；⑤记录 cn/changelog.html；⑥提交推送。以后“更新网页 PE 数据”只需执行以上步骤，主页自动生效。</li>
+                <li><strong>本次数据：</strong>取数日期 2026-12-31（收盘）。A股 7 家取自同花顺金融数据（hithink-finance）pe_ttm：中材科技 23.03、杭叉集团 17.26、宇通客车 14.19、吉比特 11.25、同力股份 8.84、嘉友国际 12.32、宏发股份 24.71。港股 2 家按归母净利润滚动十二个月计算（净利润取自东方财富港股F10主要经营指标，总市值取自腾讯行情收盘）：泡泡玛特 14.29、老铺黄金 6.23，计算明细见 cn/pe_data.js 的 notes。</li>
+                <li><strong>验证：</strong>备份 20270101_121014；cn/pe_data.js 通过 node -c 语法检查。</li>
+            </ul>
+        </div>
+        <div class="log-files">
+            <span class="added">+ cn/pe_data.js</span><br>
+            <span class="modified">~ cn/index.html（表头新增 PE (TTM) 列、脚本加载 pe_data.js 并渲染、表格下方数据来源说明）</span><br>
+            <span class="modified">~ cn/changelog.html</span>
+        </div>
+    </div>
+
     <div class="log-entry create">
         <div class="log-header">
             <span class="log-date">2026-12-20</span>
