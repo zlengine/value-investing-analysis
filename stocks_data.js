@@ -151,7 +151,8 @@
         {code:'WMS',name:'Advanced Drainage Systems（ADS）- 北美HDPE波纹排水管与雨洪管理龙头/塑料回收垂直整合',href:'wms.html'},
         {code:'HAFN',name:'Hafnia（哈夫尼亚）- 全球最大成品油轮船东之一/LR1+MR+IMO II化学品船/高分红周期资产',href:'hafn.html'},
         {code:'HNST',name:'The Honest Company（诚实公司）- Jessica Alba联合创立的"洁净标签"母婴个护品牌/天然婴儿湿巾第一+婴儿个护份额>10%/纸尿裤失血中/净现金零负债',href:'hnst.html'},
-        {code:'LMAT',name:'LeMaitre Vascular（勒梅特血管）- 外周血管外科利基器械整合者/瓣膜切割器+牛心包补片等24类小品类/31国直销/净现金',href:'lmat.html'}
+        {code:'LMAT',name:'LeMaitre Vascular（勒梅特血管）- 外周血管外科利基器械整合者/瓣膜切割器+牛心包补片等24类小品类/31国直销/净现金',href:'lmat.html'},
+        {code:'TRP',name:'TC Energy（加拿大能源）- 北美最大天然气管网运营商之一/输气量占北美用量30%+/NGTL与Columbia Gas等受监管管道+Bruce核电48.3%权益/分拆South Bow后纯天然气与发电',href:'trp.html'}
     ];
 
     // 暴露为全局变量

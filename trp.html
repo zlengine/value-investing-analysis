@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TC Energy (TRP) 巴菲特芒格式价值投资分析</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #f0f2f5;
+        color: #333;
+    }
+    h1 {
+        text-align: center;
+        color: #1a5276;
+        font-size: 2.2em;
+        margin-bottom: 5px;
+    }
+    h2 {
+        color: #1a5276;
+        border-bottom: 2px solid #2e86c1;
+        padding-bottom: 8px;
+        margin-top: 30px;
+    }
+    h3 {
+        color: #2c3e50;
+        margin-top: 20px;
+    }
+    h4 {
+        color: #2c3e50;
+        margin-top: 15px;
+    }
+    .subtitle {
+        text-align: center;
+        color: #7f8c8d;
+        font-size: 1.1em;
+        margin-bottom: 30px;
+    }
+    .info-box {
+        background: white;
+        border-radius: 10px;
+        padding: 25px;
+        margin: 20px 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+        background-color: white;
+    }
+    th, td {
+        padding: 10px 14px;
+        text-align: left;
+        border-bottom: 1px solid #e0e0e0;
+    }
+    th {
+        background-color: #1a5276;
+        color: white;
+        font-weight: bold;
+    }
+    tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+    tr:hover {
+        background-color: #eaf2f8;
+    }
+    .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+    }
+    .highlight {
+        background: #fef9e7;
+        border-left: 4px solid #2e86c1;
+        padding: 15px 20px;
+        margin: 15px 0;
+        border-radius: 0 8px 8px 0;
+    }
+    .moat-item {
+        background: #eafaf1;
+        border-left: 4px solid #27ae60;
+        padding: 12px 18px;
+        margin: 10px 0;
+        border-radius: 0 6px 6px 0;
+    }
+    .risk-item {
+        background: #fdedec;
+        border-left: 4px solid #e74c3c;
+        padding: 12px 18px;
+        margin: 10px 0;
+        border-radius: 0 6px 6px 0;
+    }
+    .tag {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 12px;
+        font-size: 0.85em;
+        font-weight: bold;
+        color: white;
+    }
+    .rating-stars { color: #f39c12; font-size: 1.2em; }
+    .tag-green { background-color: #27ae60; }
+    .tag-orange { background-color: #e67e22; }
+    .tag-red { background-color: #e74c3c; }
+    .section-nav {
+        background: white;
+        border-radius: 10px;
+        padding: 15px 25px;
+        margin: 20px 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        text-align: center;
+    }
+    .section-nav a {
+        display: inline-block;
+        margin: 5px 10px;
+        padding: 6px 14px;
+        background: #eaf2f8;
+        color: #1a5276;
+        text-decoration: none;
+        border-radius: 15px;
+        font-size: 0.9em;
+    }
+    .section-nav a:hover {
+        background: #2e86c1;
+        color: white;
+    }
+    ul { line-height: 1.8; }
+    li { margin: 4px 0; }
+    p { line-height: 1.8; }
+    .top-nav-bar { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #2c3e50; display: flex; align-items: center; justify-content: flex-end; padding: 0 20px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.15); gap: 8px; }
+    .top-nav-link { color: white; padding: 6px 16px; border-radius: 16px; text-decoration: none; font-size: 13px; transition: background 0.2s; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="top-nav-bar"></div>
+<script src="nav_bar.js?v=20260624"></script>
+<span id="topbarCode" style="display:none;">TRP</span>
+
+<h1>TC Energy Corporation (NYSE: TRP / TSX: TRP)</h1>
+<p class="subtitle">巴菲特/芒格式价值投资基本面分析 | 更新日期：2027年1月1日 | 数据截至 2026 年三季报（2026-11-05 发布）；除特别注明外，金额单位为加元（C$）</p>
+
+<div class="section-nav">
+    <a href="#chapter1">公司基本信息</a>
+    <a href="#chapter2">业务分析</a>
+    <a href="#chapter3">产品竞争力分析</a>
+    <a href="#chapter4">历史财务指标</a>
+    <a href="#chapter5">债务分析</a>
+    <a href="#chapter6">管理层与公司文化</a>
+    <a href="#chapter7">竞争分析</a>
+    <a href="#chapter8">利润分配分析</a>
+    <a href="#chapter9">投资总结</a>
+</div>
+
+<h2 id="chapter1">一、公司基本信息</h2>
+<div class="info-box">
+<table>
+    <tr><td style="width:30%;font-weight:bold;">公司全称</td><td>TC Energy Corporation（加拿大能源公司，前身为 TransCanada PipeLines；2026 年公司庆祝成立 75 周年）</td></tr>
+    <tr><td style="font-weight:bold;">股票代码</td><td>TRP（NYSE 纽约证券交易所；TSX 多伦多证券交易所）</td></tr>
+    <tr><td style="font-weight:bold;">总部</td><td>加拿大阿尔伯塔省卡尔加里</td></tr>
+    <tr><td style="font-weight:bold;">主营业务</td><td>北美天然气管道（加拿大、美国、墨西哥）+ 发电与储能。运营超过 9.4 万公里管道，输送北美用量 30% 以上的天然气；权益发电容量超过 4,600 MW，核心资产是持有 48.3% 权益的布鲁斯核电站（Bruce Power）</td></tr>
+    <tr><td style="font-weight:bold;">最新收盘价</td><td>US$68.58（2026 年 12 月 30 日纽交所收盘）</td></tr>
+    <tr><td style="font-weight:bold;">总股本</td><td>约 10.42 亿股（2026 年 9 月 30 日）</td></tr>
+    <tr><td style="font-weight:bold;">市值</td><td>约 US$715 亿，折合约 C$1,030 亿（按加拿大央行 2026-12-30 汇率 1.4426）</td></tr>
+    <tr><td style="font-weight:bold;">企业价值（EV）</td><td>约 US$1,240 亿（市值 + 总债务 C$633 亿 + 优先股 C$23 亿 + 少数股东权益 C$98 亿 − 现金；债务为 2026-09-30 口径）</td></tr>
+    <tr><td style="font-weight:bold;">收入（TTM）</td><td>C$160.2 亿</td></tr>
+    <tr><td style="font-weight:bold;">可比 EBITDA</td><td>2025 年 C$109.5 亿（持续经营口径，2024 年为 C$100.5 亿）；2026 年指引 C$118–120 亿；2027 年展望 C$123–125 亿</td></tr>
+    <tr><td style="font-weight:bold;">净利润（TTM）</td><td>C$38.9 亿，每股 C$3.73；按美元计约 US$2.62</td></tr>
+    <tr><td style="font-weight:bold;">PE（TTM）</td><td>约 26x（US$68.58 ÷ US$2.62）</td></tr>
+    <tr><td style="font-weight:bold;">股息</td><td>2026 年每股 C$3.51（季度 C$0.8775），折合约 US$2.43，股息率约 3.5%；连续第 26 年提高股息</td></tr>
+    <tr><td style="font-weight:bold;">杠杆</td><td>公司口径：调整后债务 / 调整后 EBITDA 2025 年末 4.8x（长期目标不超过 4.75x）；2026 年末预计 4.55–4.6x</td></tr>
+    <tr><td style="font-weight:bold;">信用评级</td><td>主要发债主体 TCPL 高级无担保债务：Moody's Baa2 / S&amp;P BBB+ / Fitch BBB+ / DBRS BBB（高），展望均为稳定</td></tr>
+    <tr><td style="font-weight:bold;">员工人数</td><td>6,574 人（2025 年末）</td></tr>
+</table>
+<div class="highlight">
+    <p><strong>一句话看懂这门生意：</strong>TC Energy 是一家"收过路费 + 收电费"的公司。它拥有北美最庞大的天然气管网，天然气从产地到城市、电厂和液化出口终端，要经过它的管道，使用者按合同付"运费"；它还持有加拿大最大核电站近一半的权益，电力按长期合同卖给安大略省电网。<strong>公司自述约 98% 的可比 EBITDA 来自受监管的费率或长期照付不议合同</strong>，天然气价格涨跌基本不直接影响它的收入。这门生意的关键不在于增长有多快，而在于两件事：巨额资本开支能否按预算完成，以及高企的债务能否稳步下降。</p>
+</div>
+<div class="risk-item">
+    <p><strong>阅读本页前必须了解的口径问题：</strong>2024 年 10 月 1 日，公司把原油管道业务（Keystone 等）分拆为独立上市公司 South Bow。因此，<strong>2024 年及以前的公司整体数据包含原油管道业务，2025 年起的数据只反映留存业务（"持续经营"）</strong>。本页所有增长率、杠杆和分红对比，均已先按持续经营口径对齐再计算；与分拆前口径直接比较得出的结论（例如"2025 年净利润下降"或"股息下调"）均不成立。</p>
+</div>
+</div>
+
+<h2 id="chapter2">二、业务分析</h2>
+<div class="info-box">
+<h3>2.1 分拆前后口径对齐（先做这一步，再看任何增长率）</h3>
+<table>
+    <tr><th>指标（C$ 百万，每股数据除外）</th><th class="num">2023<br>含原油管道</th><th class="num">2024<br>含 9 个月原油管道</th><th class="num">2025<br>仅持续经营</th></tr>
+    <tr><td>可比 EBITDA —— 持续经营业务</td><td class="num">9,472</td><td class="num">10,049</td><td class="num">10,952</td></tr>
+    <tr><td>可比 EBITDA —— 已终止的原油管道业务</td><td class="num">1,516</td><td class="num">1,145</td><td class="num">—</td></tr>
+    <tr><td>持续经营业务可比 EBITDA 增速</td><td class="num">—</td><td class="num">+6.1%</td><td class="num"><span style="color:#27ae60;">+9.0%</span></td></tr>
+    <tr><td>持续经营业务净利润（归属普通股股东）</td><td class="num">2,217</td><td class="num">4,199</td><td class="num">3,612</td></tr>
+    <tr><td>已终止业务净利润（亏损），税后</td><td class="num">612</td><td class="num">395</td><td class="num">(212)</td></tr>
+    <tr><td>账面总债务（年末）</td><td class="num">63,201</td><td class="num">59,366</td><td class="num">60,086</td></tr>
+    <tr><td>每股已宣派股息</td><td class="num">3.72</td><td class="num">3.7025</td><td class="num">3.40</td></tr>
+</table>
+<ul>
+    <li><strong>2025 年净利润同比下降不是经营恶化。</strong>2025 年 C$34.0 亿的净利润 = 持续经营 C$36.1 亿 − 已终止业务税后亏损 C$2.1 亿；这笔亏损主要来自 2025 年 9 月与 South Bow 就分拆时的补偿责任达成的和解（税后 C$1.83 亿），属一次性事项。</li>
+    <li><strong>每股股息"下降"同样只是分拆的算术结果。</strong>分拆时股东按比例获得了 South Bow 股票，TC Energy 的每股股息相应重新分配：2025 年四个季度均为 C$0.85（全年 C$3.40），2026 年起提高至每季度 C$0.8775。以调整后口径（见第五章）看，公司 2025 年末杠杆为 4.8x，与 2024 年持平。</li>
+</ul>
+
+<h3>2.2 四大业务板块</h3>
+<table>
+    <tr><th>板块</th><th>主要资产</th><th class="num">2025 年收入<br>(C$ 亿)</th><th class="num">2025 年可比 EBITDA<br>(C$ 亿 / 占比)</th><th>赚钱方式</th></tr>
+    <tr><td><strong>加拿大天然气管道</strong></td><td>NGTL 系统（阿尔伯塔省内集输干线，平均投资基数 C$193 亿）、加拿大主线（Canadian Mainline，连接西部产地与东部市场）、Coastal GasLink（供气给 LNG Canada，持股 35%）</td><td class="num">57.9</td><td class="num">36.9 / 33.7%</td><td>加拿大能源监管局（CER）按"成本 + 合理回报"核定费率，与客户签订多年期和解协议</td></tr>
+    <tr><td><strong>美国天然气管道</strong></td><td>Columbia Gas（阿巴拉契亚地区最大管网之一）、Columbia Gulf、ANR、Great Lakes、GTN、Northern Border、North Baja 等</td><td class="num">71.5</td><td class="num">49.1 / 44.8%</td><td>美国联邦能源监管委员会（FERC）监管的费率，加上长期照付不议运输合同</td></tr>
+    <tr><td><strong>墨西哥天然气管道</strong></td><td>Southeast Gateway、Sur de Texas（持股 60%）、Tuxpan、Tamazunchale、Villa de Reyes 等</td><td class="num">14.5</td><td class="num">13.7 / 12.5%</td><td>与墨西哥国家电力公司（CFE）签有以美元计价的长期合同</td></tr>
+    <tr><td><strong>发电与能源解决方案</strong></td><td>Bruce Power 核电 48.3% 权益（8 台机组约 6,580 MW）、加拿大燃气热电联产、风光、阿尔伯塔天然气储存</td><td class="num">8.5</td><td class="num">10.1 / 9.2%</td><td>按长期购电合同售电；储存业务赚取季节性价差</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">来源：2025 年第四季度新闻稿与 2025 年 MD&amp;A（可比 EBITDA），分板块收入为 S&P Global 数据（经 stockanalysis.com 汇总）。2026 年前三季度可比 EBITDA：加拿大 28.3 亿、美国 39.6 亿、墨西哥 12.9 亿、发电与能源解决方案 9.6 亿，合计 90.4 亿（同比 +13%）。</p>
+
+<h3>2.3 各板块的费率机制与回报率如何确定</h3>
+<table>
+    <tr><th>资产</th><th>监管 / 合同框架</th><th>回报如何确定</th></tr>
+    <tr><td><strong>NGTL 系统</strong></td><td>CER 于 2024 年 9 月 26 日批准的 2025–2029 年五年协商和解</td><td>核定股本回报率（ROE）<strong>10.1%</strong>，按 40% 的"视同普通股权益"计算（即其余 60% 按债务成本补偿）。和解协议提高了折旧率，并设有激励：若费率低于约定水平或开展增长项目，可进一步提高折旧率</td></tr>
+    <tr><td><strong>加拿大主线</strong></td><td>2021–2026 年和解协议（管理层在 2026 年三季度电话会上表示相关协议安排延续至 2029 年）</td><td>同样为 ROE 10.1%、40% 视同权益；另设"降本增收"激励机制，节省或增收部分与客户分享</td></tr>
+    <tr><td><strong>Coastal GasLink</strong></td><td>BC 省能源监管机构管辖；与 LNG Canada 五家股东各签 25 年运输协议（含续约条款）</td><td>不按监管费率，而是按长期合同收回成本并取得约定回报</td></tr>
+    <tr><td><strong>美国管道（Columbia Gas 等）</strong></td><td>FERC 监管费率 + 商业合同</td><td>通过"费率案"或与客户和解调整费率。Columbia Gas 的和解自 2025 年 4 月生效（FERC 于 2025 年 10 月批准），冻结费率至 2028 年 3 月 31 日，并允许 2026、2027 年两次上调以反映现代化投入；Great Lakes 和解于 2026 年 9 月 15 日获 FERC 批准，GTN 和解于 2026 年 10 月 15 日提交待批</td></tr>
+    <tr><td><strong>墨西哥管道</strong></td><td>与 CFE 的长期合同，主要为美元计价</td><td>合同锁定收费，公司称该板块 EBITDA"长期稳定，除非有新资产投产"</td></tr>
+    <tr><td><strong>Bruce Power</strong></td><td>与安大略省独立电力系统运营商（IESO）的长期合同</td><td>合同电价随获批的资本项目（如机组大修更换）及通胀调整；每台机组的重大资本投入须经 IESO 核准成本与工期</td></tr>
+</table>
+<div class="highlight">
+    <p><strong>ROE 是怎么"设定"的：</strong>以 NGTL 为例，监管机构认可两件事——投入了多少资本（平均投资基数 2025 年为 C$192.8 亿），以及这笔资本中多少算作股本（40%）。公司的利润大致等于"投资基数 × 40% × 10.1%"，再加上或减去激励调整。这意味着三件事：（1）<strong>想多赚，就要多投</strong>——所以 NGTL 有一个最多 C$33 亿的多年扩张计划；（2）天然气输送量高低只影响费率是否需要次年多退少补，<strong>不改变核定的 ROE</strong>；（3）ROE 10.1% 是协商或裁定的结果，并非天然权利，下调将直接压缩利润。</p>
+</div>
+
+<h3>2.4 商业模式与资本开支：增长从哪里来</h3>
+<ol>
+    <li><strong>收入端：</strong>约 98% 的可比 EBITDA 来自受监管资产或长期照付不议合同。照付不议的意思是：客户预订了运输容量，无论是否实际使用，都要按合同付费。</li>
+    <li><strong>增长端：</strong>主要靠在现有管网走廊内扩建（加压站、并行管线、短支线）。公司要求新项目的"建造倍数"（项目投资 ÷ 投产后新增年 EBITDA）在 5–7 倍之间，并称新项目内含收益率约 12%（2020 年约为 8%）。</li>
+    <li><strong>支出端：</strong>2026 年资本开支指引为 C$60–65 亿（扣除少数股东份额后净额 C$55–60 亿）；2027 年为 C$67–72 亿（净额 C$60–65 亿）；公司预计 2029–2031 年可提高到每年 C$80–90 亿。</li>
+    <li><strong>项目储备（截至 2026 年三季度）：</strong>已批准及待批准项目约 C$300 亿（至 2031 年），另有超过 C$400 亿的早期机会（天然气管道约 C$250 亿、发电约 C$150 亿）。</li>
+</ol>
+<h3>2.5 资本开支与在建项目：执行记录与超支历史</h3>
+<table>
+    <tr><th>项目</th><th>结果</th><th>结论</th></tr>
+    <tr><td><strong>Coastal GasLink</strong>（供气给 LNG Canada，670 公里）</td><td>最终成本约 <strong>C$145 亿</strong>；受疫情、劳工、承包商和天气影响，公司于 2022 年 12 月至 2023 年 9 月累计计提<strong>税前减值 C$51.48 亿</strong>；公司累计投入权益出资 C$53 亿；2024 年 10 月投入商业运行</td><td><span class="tag tag-red">重大超支</span> 这是公司近年来最大的一次资本配置失误</td></tr>
+    <tr><td><strong>Southeast Gateway</strong>（墨西哥海上管道，715 公里）</td><td>2022 年 8 月做出最终投资决定，2025 年 5 月投运；最终成本约 US$39 亿，比原估算 US$45 亿<strong>低约 13%</strong></td><td><span class="tag tag-green">按预算以内完成</span></td></tr>
+    <tr><td><strong>2025 年投产的一批项目</strong></td><td>全年投产约 C$83 亿，按期完成，合计低于预算 15% 以上</td><td><span class="tag tag-green">表现良好</span></td></tr>
+    <tr><td><strong>2026 年（截至三季度）</strong></td><td>已投产约 C$25 亿，全年预计约 C$34 亿；2025 年至 2026 年三季度投产项目合计低于预算 10% 以上；在建项目 95% 按期或提前</td><td><span class="tag tag-green">表现良好</span></td></tr>
+    <tr><td><strong>Bruce Power 机组大修更换</strong></td><td>3 号机组较原计划提前约 7 个月恢复运行；4 号机组预计提前约 4 个月、低于预算；5 号机组于 2026 年 11 月开工</td><td><span class="tag tag-green">表现良好</span></td></tr>
+    <tr><td><strong>2026 年新批准项目</strong></td><td>Crossroads 扩建（约 US$18 亿）与 American Midwest（总成本约 US$4 亿，公司权益出资约 US$1 亿），均有 20 年照付不议合同，计划 2030 年投运；Coastal GasLink 二期（总成本 C$49 亿），由 LNG Canada 牵头建设，公司承诺的权益出资上限约 C$2.5 亿</td><td><span class="tag tag-orange">待验证</span> 需持续观察后续执行</td></tr>
+</table>
+<div class="risk-item">
+    <p><strong>如何看待"近期执行良好"：</strong>过去两年公司确实做到了按预算投产，但 Coastal GasLink 说明，当项目规模大、工期长、穿越偏远地区且由公司自行承担成本风险时，超支可能非常严重。一个值得肯定的变化是风险分担结构：Coastal GasLink 二期由客户牵头建设，公司对成本和工期风险的敞口有明确上限。不过，2026 年新批准的项目距离 2029–2030 年投运还有数年，"建造倍数 5–7 倍"目前只是公司的目标，并非已实现的结果。</p>
+</div>
+</div>
+<h2 id="chapter3">三、产品竞争力分析</h2>
+<div class="info-box">
+<p>公司卖的不是天然气，而是"运输天然气的容量"和"发电的能力"。按收费方式的不同，分四组评估：①受监管的加拿大管网（NGTL、加拿大主线）；②以合同为主的美国管网（Columbia Gas、ANR 等）；③墨西哥管道；④Bruce Power 及发电与储能业务。</p>
+
+<h3>3.1 受监管的加拿大管网（NGTL 系统、加拿大主线）</h3>
+<p><strong>1. 可替代性：<span class="tag tag-green">极低</span></strong> NGTL 是阿尔伯塔省内几乎全部天然气产区的集输主干，公司称其客户超过 300 家。要把阿尔伯塔的天然气送到省外市场，基本只能经由 NGTL 和加拿大主线。替代方案（铁路、卡车运压缩天然气）的运量与成本完全不在一个量级。替代趋势：稳定。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-green">极高</span></strong> 托运方若想绕开，需要另建一条跨越数省、投资数十亿加元、审批和建设周期以十年计的管道；并且还需取得沿线土地、原住民社区与两级政府的同意。财务上等于重建一张网，时间上无法接受。</p>
+<p><strong>3. 定价权：<span class="tag tag-orange">中</span></strong> 公司不能自行提价：费率由 CER 核定或经协商和解确定，ROE 已锁定为 10.1%。过去十年 NGTL 的费率总体稳定，客户的成本压力主要来自利率上调推高债务成本部分。定价权来源是垄断地位 + 监管保护，而不是品牌或技术。趋势：稳定，但取决于和解协议能否续签。巴菲特测试（提价 10%）：公司做不到——单方面提价在监管框架下不可能实现；实际路径只能通过增加投资基数来增加绝对利润。</p>
+<p><strong>综合竞争力评级：<span class="rating-stars">★★★★½</span> 4.5 / 5 —— 现金流极其稳定，但回报率的上限同样被监管锁定。</p>
+
+<h3>3.2 以合同为主的美国管网（Columbia Gas、Columbia Gulf、ANR 等）</h3>
+<p><strong>1. 可替代性：<span class="tag tag-green">低</span></strong> 在阿巴拉契亚盆地，仅 Columbia Gas 一家就运送约 20% 的产量，通达 10 个以上州；另有 Enbridge（Spectra）、Kinder Morgan、Energy Transfer、Williams、DT Midstream、EQT Midstream 等多条管线，在部分市场存在平行竞争。但在特定走廊（如美国中西部与中大西洋的既有网络），在位管网加 532 Bcf 的储气能力难以复制。替代趋势：稳定。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-green">高</span></strong> 托运方签的是多年期容量合同，中途退出需承担剩余合同期费用；改用其他管道还取决于是否具备物理连接。转换成本高，但低于加拿大管网，因为市场上确有其他管道可选。</p>
+<p><strong>3. 定价权：<span class="tag tag-orange">中</span></strong> 新扩建项目按市场价签约（2026 年批准的项目均有 20 年照付不议合同）；存量资产按 FERC 费率，定期通过费率案或和解调整。约束在于合同到期时的续约：若费率明显高于邻近的竞争管道，客户可能不续约。Fitch 指出，Columbia 管道子公司的加权平均合同期约为 5–6 年，因此约每 5–6 年就要重新面对一次客户选择。巴菲特测试：对已签约容量可以（照付不议），对到期容量不行。</p>
+<p><strong>综合竞争力评级：<span class="rating-stars">★★★★</span> 4 / 5</p>
+
+<h3>3.3 墨西哥管道</h3>
+<p><strong>1. 可替代性：<span class="tag tag-orange">低至中</span></strong> 公司管道运送的天然气约相当于墨西哥全国用量的 20%，在东南部地区基本没有替代管道；但全国性替代来源（美国其他边境管道、LNG 接收站）存在。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-green">高</span></strong> 合同长期、以美元计价，CFE 自身还持有主要子公司 TGNH 约 13% 的股权（2055 年合同到期时将升至约 35%），利益已绑定。</p>
+<p><strong>3. 定价权：<span class="tag tag-orange">中</span></strong> 合同本身保证了收费，但客户只有一个——墨西哥国有电力公司。政策变动、汇率（比索）及监管换届都会影响实际回收。公司正在主动降低这块敞口，目标约占总 EBITDA 的 10%（2025 年为 12.5%），并于 2026 年宣布出售成熟的 Guadalajara 管道。巴菲特测试：合同期内可以，但单一客户意味着"客户"同时是监管方与政治主体。</p>
+<p><strong>综合竞争力评级：<span class="rating-stars">★★★½</span> 3.5 / 5</p>
+
+<h3>3.4 Bruce Power 与发电、储能</h3>
+<p><strong>1. 可替代性：<span class="tag tag-orange">低至中</span></strong> Bruce Power 八台机组约 6,580 MW，是加拿大最大核电设施（公司口径"世界最大核设施之一"）；替代方案是新建核电或大型燃气机组，周期都在十年以上。替代趋势：稳定。</p>
+<p><strong>2. 客户转换成本：<span class="tag tag-green">高</span></strong> 购电方是安大略省的电力系统运营商（IESO），合同长期；Bruce Power 的核设施租自安大略电力公司（OPG），租约到期后须归还并由 OPG 负责退役，Bruce Power 不承担乏燃料处置风险。</p>
+<p><strong>3. 定价权：<span class="tag tag-orange">中</span></strong> 电价按合同约定，随获批的大修资本投入和通胀调整；每台机组的大修项目须由 IESO 核准成本，回报可预期但不能自行提高。</p>
+<p><strong>综合竞争力评级：<span class="rating-stars">★★★½</span> 3.5 / 5 —— 资产稀缺，但回报依赖单一购电方，且大修期间发电量下降会直接减少当期收入（2025 年该板块 EBITDA 下降 17% 即因 4 号机组停运）。</p>
+
+<h3>3.5 消费者视角的双向测试：托运方（公用事业公司、电厂、LNG 出口商、天然气生产商）</h3>
+<div class="moat-item">
+    <p><strong>我为什么选它：</strong>"我是美国中西部一家燃气电厂的燃料采购负责人。我需要的是冬天最冷那天也有气可烧——芝加哥现货价过去六个冬天里有五个超过 US$10/MMBtu，一旦断气，损失远超运费。TC Energy 的管网把四个主要产气区直接连到中西部，还带有规模很大的储气库群；2025 年它的系统创下 15 项输量纪录，2026 年 1 月冬季高峰时美国管网日输量接近 40 Bcf。我签 20 年照付不议合同，买的是确定性：即使别人愿意便宜 5%，也没有第二条管道能在我电厂门口交气。对哥伦比亚燃气系统的公用事业客户来说，情况类似——它是向俄亥俄州送气最多的管道，并有 285 Bcf 的储气调峰能力。"</p>
+</div>
+<div class="risk-item">
+    <p><strong>我为什么离它而去：</strong>"（1）<strong>合同到期时比价</strong>：美国部分的平均合同期只有 5–6 年。如果续约时它的费率比隔壁 Enbridge 或 Energy Transfer 高一成，而我物理上能接上，我会把到期容量转走。（2）<strong>气源搬家</strong>：管道是固定的。如果我的供应商转向它没有连接的盆地，或者 LNG 出口设施从墨西哥湾沿岸转到别的海岸，它的管道对我就是'错位的资产'——Coastal GasLink 曾因 LNG Canada 的进度而长期无法满负荷。（3）<strong>向监管机构投诉</strong>：作为受监管管道的客户，我不必接受涨价，可以去 CER 或 FERC 申请复议。公司自己的披露就显示，Keystone 管道曾因费率投诉被 FERC 判定退款（2023 年、2024 年分别计提 C$6,700 万与 C$1,200 万）。（4）<strong>要求更快的替代方案</strong>：数据中心和电厂等不起五到十年的新管道，如果竞争对手能更早交付容量，我就会选对手——这也是公司把'缩短工期'作为卖点的原因。（5）<strong>环保与土地争议</strong>：如果社区反对导致扩建延期，我只能转向其他管道的开放季节。"</p>
+</div>
+<p><strong>双向测试的结论：</strong>对已签合同的客户，转换成本极高，护城河真实；但护城河有一个明确的"到期日"——<strong>每次合同到期或监管和解续签，客户都重新获得一次选择权</strong>。因此观察指标不是输量纪录，而是续约率、和解协议的条件，以及新建项目的合同期限（公司 2026 年新项目签的是 20 年）。</p>
+</div>
+<h2 id="chapter4">四、历史财务指标</h2>
+<div class="info-box">
+<table>
+    <tr>
+        <th>年度</th><th class="num">收入<br>(C$ 百万)</th><th class="num">收入<br>增速</th><th class="num">净利润<br>(C$ 百万)</th><th class="num">每股收益<br>(C$)</th><th class="num">ROE<br>(平均普通股权益)</th><th class="num">资产负债率<br>(总负债/总资产)</th><th class="num">权益乘数<br>(总资产/普通股权益)</th><th class="num">年末<br>PE</th>
+    </tr>
+    <tr><td>2021</td><td class="num">13,387</td><td class="num">+3.0%</td><td class="num">1,815</td><td class="num">1.86</td><td class="num">6.1%*</td><td class="num">68.0%</td><td class="num">3.50</td><td class="num">31.7x</td></tr>
+    <tr><td>2022</td><td class="num">12,309</td><td class="num">-8.1%</td><td class="num">641</td><td class="num">0.64</td><td class="num">2.1%</td><td class="num">70.2%</td><td class="num">3.63</td><td class="num">85.2x</td></tr>
+    <tr><td>2023</td><td class="num">13,267</td><td class="num">+7.8%</td><td class="num">2,829</td><td class="num">2.74</td><td class="num">9.7%</td><td class="num">68.8%</td><td class="num">4.62</td><td class="num">19.0x</td></tr>
+    <tr><td>2024（含 9 个月原油管道）</td><td class="num">13,771</td><td class="num">+3.8%</td><td class="num">4,594</td><td class="num">4.43</td><td class="num">17.6%</td><td class="num">67.6%</td><td class="num">4.71</td><td class="num">15.1x</td></tr>
+    <tr><td>2025（仅持续经营 + 一次性分拆和解）</td><td class="num">15,239</td><td class="num"><span style="color:#27ae60;">+10.7%</span></td><td class="num">3,400</td><td class="num">3.27</td><td class="num">13.6%</td><td class="num">68.9%</td><td class="num">4.74</td><td class="num">23.1x</td></tr>
+    <tr><td>2026 年前三季 / TTM</td><td class="num">11,848</td><td class="num">+7.0%</td><td class="num">3,892<br>(TTM)</td><td class="num">3.73<br>(TTM)</td><td class="num">15.4%<br>(TTM)</td><td class="num">69.6%</td><td class="num">4.83</td><td class="num">约 26x<br>(2026-12-30)</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">来源：S&P Global 财务数据（经 stockanalysis.com 汇总，按美国公认会计原则编制）、公司 2025 年第四季度新闻稿与 2026 年三季报。*2021 年 ROE 因缺少 2020 年末数据，按年末普通股权益计算。资产负债率 = 总负债 ÷ 总资产；权益乘数 = 总资产 ÷ 普通股权益（不含少数股东权益，公司 2025 年末少数股东权益为 C$96 亿）。年末 PE 取自 stockanalysis.com（多伦多股价 ÷ 当年每股收益）。</p>
+
+<h3>4.1 用巴菲特的眼光看这张表</h3>
+<ul>
+    <li><strong>利润表被两件事扭曲：减值与会计口径。</strong>2022 年净利润骤降至 C$6.4 亿，其中包含对 Coastal GasLink 的减值（累计税前 C$51.5 亿的减值始于 2022 年 12 月，2023 年再计提 C$21 亿）；2025 年则包含与 South Bow 和解带来的一次性税后亏损 C$1.83 亿。按公司剔除这些项目后的口径，持续经营业务"可比盈利"为：2024 年 C$38.7 亿（每股 C$3.73）、2025 年 C$36.5 亿（每股 C$3.51）、2026 年前三季 C$30.0 亿（每股 C$2.88，同比 +14%）。<strong>2025 年可比 EBITDA 增长 9%，可比盈利却略降，原因在 EBITDA 之下</strong>：折旧增加 C$2.3 亿、利息支出增加 C$2.3 亿（2025 年 C$34.1 亿，2024 年 C$31.8 亿）、所得税增加 C$3.4 亿、项目投产后可资本化的建设期利息减少 C$3.3 亿，仅部分被汇兑变动抵消。</li>
+    <li><strong>账面 ROE 不是经营回报，而是"监管回报 × 杠杆"的结果。</strong>以 NGTL 为例：2025 年净利润 C$8.04 亿，平均投资基数 C$192.8 亿的 40% 为视同权益 C$77.1 亿，回报率约 10.4%——与核定的 10.1% 加上少量激励相符。也就是说，<strong>管道业务自身的股本回报只有 10% 左右</strong>；合并报表 13%–18% 的 ROE 靠三样东西放大：约 4.7 倍的权益乘数、加拿大主线的激励收入，以及 Bruce Power 权益收益。</li>
+    <li><strong>投入资本回报率偏低。</strong>按 S&P Global 计算，公司近年 ROIC 约 5.9%，低于其估计约 7.4% 的加权平均资本成本。含义很直接：<strong>虽然每年投入数十亿加元，但扣除全部资本成本后，新创造的价值很有限</strong>；Coastal GasLink 这样的超支项目则会直接毁灭价值。</li>
+    <li><strong>杠杆是这家公司最大的财务特征。</strong>总资产是普通股权益的 3.5–4.8 倍，且有约 24% 的"债务"是优先股和次级债券这类混合工具（见第五章）。</li>
+    <li><strong>2026 年经营明显向好。</strong>前三季度收入 +7.0%，持续经营净利润 C$29.1 亿（同比 +10%，按可比口径每股收益 +14%），可比 EBITDA +13%，四个板块全部增长。管理层把全年 EBITDA 指引从 C$116–118 亿上调至 C$118–120 亿。</li>
+</ul>
+<div class="highlight">
+    <p><strong>一句话总结这张表：</strong>这是一家现金流极其稳定的公司，但会计利润受减值、分拆和利息资本化影响而起伏很大；真正稳定的指标是"可比 EBITDA"（2023–2025 年：C$94.7 亿 → C$100.5 亿 → C$109.5 亿，年均增长约 7.5%）。低 ROIC 加高杠杆，决定了它只能算"合格的公用事业型生意"，而不是高回报的生意。</p>
+</div>
+</div>
+
+<h2 id="chapter5">五、债务分析</h2>
+<div class="info-box">
+<h3>5.1 有息负债占比：先把两类负债分开</h3>
+<table>
+    <tr><th>项目（C$ 百万）</th><th class="num">2023-12-31</th><th class="num">2024-12-31</th><th class="num">2025-12-31</th><th class="num">2026-09-30</th><th>性质</th></tr>
+    <tr><td>长期债务（含一年内到期部分，不含次级债券）</td><td class="num">52,914</td><td class="num">47,931</td><td class="num">46,792</td><td class="num">47,919</td><td><strong>有息负债</strong>，长期债务与次级债券合计的加权平均期限约 19 年</td></tr>
+    <tr><td>次级债券（Junior subordinated notes）</td><td class="num">10,287</td><td class="num">11,048</td><td class="num">12,094</td><td class="num">12,639</td><td><strong>有息负债</strong>，期限很长，评级机构给予部分"权益成分"待遇</td></tr>
+    <tr><td>短期票据（商业票据等）</td><td class="num">—</td><td class="num">387</td><td class="num">1,200</td><td class="num">2,780</td><td><strong>有息负债</strong>，用于临时周转</td></tr>
+    <tr><td><strong>账面总债务合计</strong></td><td class="num"><strong>63,201</strong></td><td class="num"><strong>59,366</strong></td><td class="num"><strong>60,086</strong></td><td class="num"><strong>63,338</strong></td><td>—</td></tr>
+    <tr><td>优先股</td><td class="num">2,499</td><td class="num">2,499</td><td class="num">2,255</td><td class="num">—</td><td>混合工具：股息为固定负担，公司将其 50% 计入调整后债务</td></tr>
+    <tr><td>现金及等价物</td><td class="num">3,678</td><td class="num">801</td><td class="num">168</td><td class="num">1,249</td><td>—</td></tr>
+    <tr><td><strong>净债务（总债务 − 现金）</strong></td><td class="num"><strong>59,523</strong></td><td class="num"><strong>58,565</strong></td><td class="num"><strong>59,918</strong></td><td class="num"><strong>62,089</strong></td><td>—</td></tr>
+    <tr><td>总资产</td><td class="num">125,034</td><td class="num">118,243</td><td class="num">118,751</td><td class="num">123,673</td><td>—</td></tr>
+    <tr><td>总负债</td><td class="num">86,026</td><td class="num">79,883</td><td class="num">81,852</td><td class="num">86,056</td><td>—</td></tr>
+    <tr><td>有息负债 ÷ 总资产</td><td class="num">50.6%</td><td class="num">50.2%</td><td class="num">50.6%</td><td class="num">51.2%</td><td>—</td></tr>
+    <tr><td>有息负债 ÷ 总负债</td><td class="num">73.5%</td><td class="num">74.3%</td><td class="num">73.4%</td><td class="num">73.6%</td><td>其余约 26% 为无息经营性负债</td></tr>
+</table>
+<ul>
+    <li><strong>与"负债率高=靠占款"的公司不同，TC Energy 的负债大部分是真借钱。</strong>无息经营性负债（2025 年末约 C$218 亿）主要是应付账款 C$32.6 亿、递延所得税 C$76.8 亿、应计费用 C$11.1 亿及其他应付款项。所以资产负债率约 69% 基本如实反映了杠杆水平。</li>
+    <li><strong>债务结构里有大量混合工具。</strong>2025 年末次级债券 C$121 亿 + 优先股 C$23 亿，合计占总债务的约 24%。这类工具付息期长、清偿顺序靠后，评级机构会给一定的"权益成分"，但现金上仍须付息分红。</li>
+    <li><strong>到期结构：没有集中的偿债墙。</strong>长期债务与次级债券的加权平均期限约 19 年（不含赎回权）。2026 年 9 月末一年内到期的债务约 C$60 亿（短期票据 C$27.8 亿 + 一年内到期长期债务 C$32.3 亿），约占总债务的 9.5%。截至 2026 年 3 月末，公司流动性约 C$79 亿，其中包括约 C$68 亿未使用的承诺授信（Fitch）。</li>
+</ul>
+<p><strong>杠杆的三种算法（结论一致：偏高）：</strong></p>
+<table>
+    <tr><th>口径</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th>说明</th></tr>
+    <tr><td>公司口径：调整后债务 / 调整后 EBITDA</td><td class="num">5.1x</td><td class="num">4.8x</td><td class="num">4.8x</td><td>调整后债务 C$554.3 亿 = 总债务 600.9 + 优先股的 50%（11.3）− 次级债券的 50%（60.5）− 现金 1.7 + 租赁负债 4.3；调整后 EBITDA C$115.2 亿（2024 年含 9 个月原油管道 EBITDA）</td></tr>
+    <tr><td>简单口径：净债务 / 持续经营可比 EBITDA</td><td class="num">6.3x</td><td class="num">5.8x</td><td class="num">5.5x</td><td>本页计算：净债务 ÷ 持续经营业务可比 EBITDA</td></tr>
+    <tr><td>评级机构口径（Fitch）</td><td class="num">—</td><td class="num">—</td><td class="num">5.3x</td><td>Fitch 比公司口径高约 0.5 倍；其下调评级的触发线为"持续高于 5.4x"</td></tr>
+</table>
+
+<h3>5.2 现金流对债务的保障</h3>
+<table>
+    <tr><th>指标（C$ 百万）</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026 前三季</th></tr>
+    <tr><td>持续经营可比 EBITDA</td><td class="num">9,472</td><td class="num">10,049</td><td class="num">10,952</td><td class="num">9,040</td></tr>
+    <tr><td>利息支出（计入可比盈利的部分）</td><td class="num">—</td><td class="num">3,176</td><td class="num">3,409</td><td class="num">2,581</td></tr>
+    <tr><td>EBITDA ÷ 利息支出</td><td class="num">—</td><td class="num">3.2x</td><td class="num">3.2x</td><td class="num">3.5x</td></tr>
+    <tr><td>（EBITDA − 折旧摊销）÷ 利息支出</td><td class="num">—</td><td class="num">2.4x</td><td class="num">2.4x</td><td class="num">2.7x</td></tr>
+    <tr><td>经营活动现金流</td><td class="num">7,268</td><td class="num">7,696</td><td class="num">7,346</td><td class="num">6,602</td></tr>
+    <tr><td>可比经营资金（公司口径，剔除营运资金波动）</td><td class="num">—</td><td class="num">7,890</td><td class="num">7,996</td><td class="num">6,568</td></tr>
+    <tr><td>资本支出（含对合营企业的出资）</td><td class="num">—</td><td class="num">7,904</td><td class="num">6,337</td><td class="num">3,842</td></tr>
+    <tr><td>已宣派普通股股息（每股股息 × 股数，约数）</td><td class="num">3,858</td><td class="num">3,849</td><td class="num">3,539</td><td class="num">2,744</td></tr>
+    <tr><td>资产出售及权益处置所得</td><td class="num">5,328</td><td class="num">1,210</td><td class="num">—</td><td class="num">—</td></tr>
+</table>
+<ul>
+    <li><strong>利息保障倍数只有 3 倍多，对一家"公用事业型"公司而言偏薄。</strong>EBITDA 需要下滑约 68%，才会不足以支付利息——单看偿付能力是安全的。但真正的约束不是"付不付得起利息"，而是评级：Fitch 对公司的口径是 5.3x，持续高于 5.4x 就可能下调评级。按 2025 年的杠杆水平，<strong>EBITDA 只要下降约 2%，或者债务再增加约 2%，就会触及这条线</strong>。公司之所以没有触及，靠的是 EBITDA 持续增长。</li>
+    <li><strong>经营现金流覆盖不了"资本开支 + 股息"。</strong>2025 年可比经营资金 C$80.0 亿，减去资本支出 C$63.4 亿和股息 C$35.4 亿，缺口约 C$19 亿，靠举债填补。2023–2024 年的去杠杆，主要依靠出售资产（2023 年向 GIP 出售 Columbia 管道 40% 权益所得 C$53 亿；2024 年出售 Portland 管道等所得约 C$12 亿），而不是靠经营现金流还债。</li>
+    <li><strong>债务余额并没有下降。</strong>账面总债务：2023 年末 C$632 亿 → 2024 年末 C$594 亿 → 2025 年末 C$601 亿 → 2026 年 9 月末 C$633 亿。杠杆率下降，几乎全部来自 EBITDA 的增长。</li>
+    <li><strong>压力测试：</strong>若 EBITDA 下降 10%（约 C$11 亿，相当于墨西哥板块全年 EBITDA），公司口径杠杆将从约 4.6x 升至约 5.2x，突破 4.75x 的目标；若下降 20%，约为 5.8x，评级承压。历史上最接近这一情景的是 2022–2023 年——当时杠杆为 5.1x，并叠加 Coastal GasLink 减值，但公司通过出售资产份额保住了评级。</li>
+</ul>
+
+<h3>5.3 管理层对杠杆的态度</h3>
+<div class="highlight">
+    <p><strong>原话（2026 年三季度新闻稿，2026-11-05）：</strong>"While maintaining debt-to-EBITDA below our 4.75 times long-term target."（同时将债务/EBITDA 维持在 4.75 倍的长期目标以下。）</p>
+    <p><strong>原话（CEO Poirier，2026-11-05 三季度电话会）：</strong>"...we now expect our debt-to-EBITDA to exit 2026 at 4.55x-4.6x, providing ample headroom to our long-term target of 4.75x. ... every 10 basis points of headroom to our 4.75 leverage ratio gives us around $1 billion of incremental investment capacity to fund growth as we look out to 2031."（我们目前预计 2026 年末债务/EBITDA 为 4.55–4.6 倍，相对 4.75 倍的长期目标有充足余地。……相对于 4.75 倍的每 10 个基点余地，到 2031 年大约对应 10 亿加元的增量投资能力。）</p>
+    <p><strong>原话（CFO O'Donnell，同一电话会）：</strong>"This is an internally funded plan. No equity, no M&A, no capital rotation needed to achieve this plan if we can deliver as expected."（这是一个靠内部资金支撑的计划。如果能按预期交付，实现该计划不需要发股、不需要并购，也不需要出售资产。）</p>
+</div>
+<p><strong>言行对照：</strong>管理层多次重申 4.75x 的杠杆上限，并且确实做到了（2023 年 5.1x → 2025 年 4.8x），这一点言行一致。但需要注意两点：（1）<strong>债务绝对额并未减少</strong>，杠杆下降靠的是 EBITDA 增长和 2023–2024 年的资产出售；（2）管理层明确表示，低于目标腾出的余地将用于"增量投资"，而不是继续降杠杆——也就是说，公司的实际计划是把杠杆维持在目标线附近，并把新增现金流投向更多项目。CFO 称该计划"完全靠内部资金"，但 2025 年"经营资金 − 资本开支 − 股息"仍为负数约 C$19 亿，缺口实际上由新增借款弥补；Fitch 也预期公司会继续依赖混合工具发行来保护资产负债表。</p>
+<p><strong>趋势判断：维持高位、缓慢下降。</strong>这与大型管道公司的行业惯例一致（Fitch 认为 Enbridge 的杠杆与 TC Energy 相当，Williams 低约 1 倍）。管理层没有在现金紧张时牺牲分红来还债——股息每年照常增长——这体现了"股息优先、靠增长化解杠杆"的一贯取向。</p>
+<p><strong>财务安全度：<span class="tag tag-red">红色</span></strong>（净债务/EBITDA 约 5.5x，远高于 3.5x 的一般警戒线；利息保障约 3.2x）。按管道与公用事业行业的标准，这一水平"偏高但可管理"，评级为稳定的投资级（Baa2 / BBB+）；<strong>但它意味着：公司没有犯大错的余量——一次大型项目超支，或 EBITDA 小幅下滑，就可能触发评级下调。</strong></p>
+</div>
+<h2 id="chapter6">六、管理层与公司文化</h2>
+<div class="info-box">
+<h3>6.1 核心人物档案</h3>
+<p>来源：2025 年度信息表（AIF，2026-02-12）、2026 年管理层通函（2026-03-05）、公司官网。金额为加元。</p>
+<table>
+    <tr><th>姓名</th><th>职务</th><th>履历与任职时间</th><th>2025 年薪酬要点</th></tr>
+    <tr><td><strong>François L. Poirier</strong></td><td>总裁兼首席执行官（2021 年 1 月起），董事</td><td>2014 年加入公司，首任职务为 Energy East 管道项目总裁；2019 年起任企业发展与战略执行副总裁，2020 年任首席运营官。加入公司前有 25 年投资银行、咨询及公司董事经历。舒立克商学院 MBA、渥太华大学运筹学学士。2024 年起兼任加拿大帝国商业银行董事</td><td>薪酬总额 <strong>C$1,619.0 万</strong>：基本工资 123.5 万、股权激励 1,164.4 万、年度奖金 259.4 万、养老金价值 59.4 万；额外福利 12.3 万，其中公务机私人使用 7.9 万</td></tr>
+    <tr><td><strong>Sean P. O'Donnell</strong></td><td>企业发展与战略执行副总裁兼首席财务官（2024 年 5 月起任 CFO）</td><td>加入公司前为私募机构 Quantum Energy Partners 运营合伙人，并曾担任 Mexico Pacific 首席财务官</td><td>薪酬总额 C$610.0 万</td></tr>
+    <tr><td><strong>Tina V. Faraca</strong></td><td>执行副总裁兼天然气管道首席运营官（2025 年 2 月起）</td><td>曾任公司美国天然气管道业务总裁；加入公司前为 Enable Midstream 首席商务官</td><td>薪酬总额 C$660.4 万（含留任奖励 34.9 万）</td></tr>
+    <tr><td><strong>Gregory D. Grant</strong></td><td>执行副总裁兼发电与能源解决方案总裁（2025 年 2 月起）</td><td>曾任公司加拿大天然气管道业务总裁</td><td>—</td></tr>
+    <tr><td><strong>Anita Dusevic Oliva</strong></td><td>执行副总裁兼总法律顾问（2025 年 4 月起）</td><td>加入公司前为 Brookfield Infrastructure 运营合伙人</td><td>—</td></tr>
+    <tr><td><strong>John E. Lowe</strong></td><td>董事会董事长（2024 年 1 月起），2015 年起任董事</td><td>独立董事；曾任 Apache 公司执行董事长、Phillips 66 董事</td><td>—</td></tr>
+    <tr><td>Stanley Chapman III</td><td>原执行副总裁兼天然气管道首席运营官</td><td>2025 年 2 月转任执行顾问，2025 年 6 月 30 日退休；交接计划由董事会审批</td><td>—</td></tr>
+</table>
+<p><strong>激励结构（2026 年管理层通函）：</strong>公司自 2024 年起不再授予股票期权，长期激励以绩效限制性股票单元（PSU）和限制性股票单元为主。PSU 的考核指标为：相对股东总回报（权重 50%）、债务/EBITDA、每股可分配现金流、甲烷排放强度下降。2025 年度奖金的公司整体系数为 1.5；2023 年授予的 PSU 因考核达标，连同股价上涨，最终给付价值达到原始授予价值的 344%。公司设有薪酬追回与递延政策。2026 年是公司连续第 17 年就高管薪酬进行股东咨询表决。</p>
+<p><strong>持股情况：</strong>截至 2026 年 2 月 12 日，全体董事和高管合计持有 426,525 股，<strong>仅占公司总股本的 0.04%</strong>（AIF）。公司为单一类别普通股，没有控制性股东；机构持股约 71%。</p>
+
+<h3>6.2 关键经历与事迹</h3>
+<table>
+    <tr><th>事件</th><th>时间</th><th>可核查的结果</th></tr>
+    <tr><td>宣布并完成原油管道业务分拆（South Bow）</td><td>2023 年 7 月宣布；2024 年 10 月 1 日完成</td><td>公司转为纯天然气与发电企业；股东按比例获得 South Bow 股票。2025 年 9 月双方就分拆补偿责任达成和解，公司确认税后 C$1.83 亿的一次性亏损，相关付款在 2025 年四季度开始、2026 年完成</td></tr>
+    <tr><td>Coastal GasLink 建设与超支</td><td>2022–2024 年</td><td>最终成本约 C$145 亿；2022 年 12 月至 2023 年 9 月累计计提税前减值 C$51.48 亿；公司累计出资 C$53 亿；2024 年 10 月投运</td></tr>
+    <tr><td>出售资产降低杠杆</td><td>2023 年 10 月；2024 年 8 月</td><td>向 GIP 出售 Columbia 两家管道公司 40% 权益，所得 C$53 亿（US$39 亿）；出售 Portland 管道公司，总价约 C$16 亿（US$11 亿）</td></tr>
+    <tr><td>Southeast Gateway 建设</td><td>2022 年 8 月投资决定；2025 年 5 月投运</td><td>成本约 US$39 亿，低于原估算约 13%，投运后开始向 CFE 收费</td></tr>
+    <tr><td>Bruce Power 机组大修更换</td><td>2023 年至今</td><td>3 号机组提前约 7 个月恢复运行；4 号机组进度和预算均优于计划；5 号机组于 2026 年 11 月开工</td></tr>
+    <tr><td>近两年项目交付</td><td>2025 年至 2026 年三季度</td><td>2025 年投产约 C$83 亿，合计低于预算 15% 以上；2026 年前 9 个月已投产约 C$25 亿，合计低于预算 10% 以上</td></tr>
+    <tr><td>Energy East 管道项目终止</td><td>2017 年</td><td>CEO 加入公司时负责的第一个大型项目，未能建成（该结局为公开记录，本次未在公司文件中核验）</td></tr>
+</table>
+
+<h3>6.3 诚信与合规记录</h3>
+<table>
+    <tr><th>事项</th><th>状态</th><th>说明与来源</th></tr>
+    <tr><td>Coastal GasLink 施工期环境违规，被多次处以行政罚款</td><td><span class="tag tag-orange">已证实</span></td><td>不列颠哥伦比亚省环境评估办公室因"侵蚀与沉积物控制措施不到位"先后五次罚款：C$72,500（2022 年 2 月）、C$170,100（2022 年 5 月）、C$213,600（2023 年 1 月）、C$340,000（2023 年 9 月）、C$590,000（2024 年 9 月 11 日，10 项罚款），合计约 C$138.6 万（BC 省政府新闻稿 2024-09）</td></tr>
+    <tr><td>Coastal GasLink 成本严重超支并计提减值</td><td><span class="tag tag-orange">已证实</span></td><td>累计税前减值 C$51.48 亿（AIF 2025）。属资本配置失误，非违规事项</td></tr>
+    <tr><td>Keystone 管道费率争议</td><td><span class="tag tag-orange">已证实</span></td><td>FERC 行政法官就费率投诉作出裁决，要求退回此前确认的收费，公司于 2023 年、2024 年分别计提税前 C$6,700 万与 C$1,200 万（2025 年 MD&amp;A 已终止业务部分）</td></tr>
+    <tr><td>与 South Bow 就分拆补偿责任达成和解</td><td><span class="tag tag-green">已证实</span></td><td>2025 年 9 月达成，公司解除相关补偿责任，确认税后亏损 C$1.83 亿（2025 年 MD&amp;A）</td></tr>
+    <tr><td>财务报告内部控制</td><td><span class="tag tag-green">已证实（有效）</span></td><td>管理层认定 2025 年 12 月 31 日财务报告内部控制有效，经 KPMG 审计鉴证；报告期内内部控制无重大变化（2025 年 MD&amp;A）</td></tr>
+    <tr><td>董事及高管的监管处罚、破产记录</td><td><span class="tag tag-green">已证实（未发现）</span></td><td>AIF 载明：无董事或高管在过去 10 年受到证券法院或监管机构的处罚或制裁。另披露董事 William Johnson 曾在 PG&amp;E 破产重组期间（2019–2020 年）出任该公司 CEO 直至其走出破产</td></tr>
+    <tr><td>财务重述、重大未决诉讼</td><td><span class="tag tag-green">未发现</span></td><td>本次查阅的文件中未见财务重述；公司称法律程序均为正常经营中产生的事项。未发现不等于不存在</td></tr>
+    <tr><td>做空报告</td><td><span class="tag tag-green">未发现</span></td><td>本次检索未发现做空报告</td></tr>
+    <tr><td>分拆前 Keystone 原油管道的泄漏事故</td><td><span class="tag tag-red">未证实</span></td><td>媒体曾广泛报道 2019 年北达科他州与 2022 年堪萨斯州的泄漏事故，但本次未在公司文件中核验；该资产已划归 South Bow，不属于本页分析范围</td></tr>
+</table>
+
+<h3>6.4 性格特征与管理风格：言行一致性检验</h3>
+<p>管理层在 2026 年三季度电话会与新闻稿中把公司定位概括为"稳固增长、低风险、可重复的业绩"（solid growth, low risk, repeatable performance），CEO 称公司资产组合"独一无二"（"Our portfolio is one of one."）。以下逐项对照其表述与实际行为：</p>
+<table>
+    <tr><th>公开表述</th><th>实际行为</th><th>判断</th></tr>
+    <tr><td>债务/EBITDA 保持在 4.75 倍的长期目标以下（2026 年三季度新闻稿）</td><td>2023 年 5.1x，2024 年与 2025 年均为 4.8x，直到 2026 年才预计降至 4.55–4.6x；债务绝对额同期基本持平</td><td><span class="tag tag-orange">部分一致</span>：方向一致，但进度偏慢，且依赖 EBITDA 增长</td></tr>
+    <tr><td>项目"按期、低于预算"交付</td><td>2025 年投产项目低于预算 15% 以上，2026 年至今低于预算 10% 以上</td><td><span class="tag tag-green">一致</span>（但 Coastal GasLink 的历史表明这一能力并非始终具备）</td></tr>
+    <tr><td>约 98% 的可比 EBITDA 来自受监管资产或长期合同</td><td>Fitch 独立核实了这一比例，并据此把公司的现金流可见性评价为高于 Williams</td><td><span class="tag tag-green">一致</span></td></tr>
+    <tr><td>五年计划"完全靠内部资金，不发股、不并购、不出售资产"（CFO，2026-11-05）</td><td>确实没有增发普通股（近年股本每年增加约 0.1%–0.3%，来自股息再投资计划）；但 2025 年"经营资金 − 资本开支 − 股息"缺口约 C$19 亿，由新增借款填补</td><td><span class="tag tag-orange">部分一致</span>：不发股属实，"内部资金"实际包含经营现金流加新增债务</td></tr>
+    <tr><td>股息每年增长 3%–5%</td><td>2026 年度股息提高 3.2%，为连续第 26 年增长</td><td><span class="tag tag-green">一致</span></td></tr>
+    <tr><td>新项目建造倍数控制在 5–7 倍</td><td>2026 年已批准项目约 C$60 亿，加权平均建造倍数约 6.5 倍</td><td><span class="tag tag-green">一致</span>：但均为新批项目，实际结果有待投产后验证</td></tr>
+    <tr><td>逐步把墨西哥业务降至总 EBITDA 的约 10%</td><td>2025 年仍占 12.5%；2026 年宣布出售 Guadalajara 管道，交易尚待完成</td><td><span class="tag tag-orange">部分一致</span>：方向明确，进度未量化披露</td></tr>
+    <tr><td>高管薪酬与股东利益、资产负债表挂钩</td><td>PSU 考核含债务/EBITDA；但在杠杆持平于 4.8x 的年份，年度奖金系数为 1.5、PSU 给付达授予价值的 344%</td><td><span class="tag tag-orange">部分一致</span>：指标设计合理，但股东回报权重高，杠杆未改善时仍可获高额给付</td></tr>
+</table>
+<p><strong>风格小结：</strong>从可查记录看，这是一支强调"执行纪律"的职业经理人团队：分拆、出售资产、集中投资天然气与发电，战略表述前后一致，没有追逐热点式的跨界并购。需要留意三点：（1）<strong>内部人持股极低（全体董事和高管合计仅 0.04%）</strong>，管理层与股东的利益绑定主要靠股权激励而非自有资金；（2）CEO 来自投行与战略背景，擅长资本运作（分拆、引入 GIP、资产出售），而 Coastal GasLink 的教训说明项目执行风险曾是短板；（3）薪酬在杠杆尚未达标时仍然优厚。</p>
+
+<h3>6.5 能力圈与资本配置纪律</h3>
+<ul>
+    <li><strong>能力圈：</strong>清晰。分拆后专注北美天然气管道与发电，没有跨界。</li>
+    <li><strong>投入资本回报：</strong>约 5.9%（S&P Global），低于约 7.4%的估计资本成本。过去十年大量投资于受监管资产，回报稳定但不超额；Coastal GasLink 属于毁灭价值的项目。</li>
+    <li><strong>并购与出售：</strong>没有大型并购；资产运作以"卖份额、保控制权"为主（GIP 出售 C$53 亿、Portland 管道 C$16 亿），所得用于降低杠杆，时机在 2023–2024 年利率上升之前，属于合理选择。</li>
+    <li><strong>融资节奏：</strong>没有在股价低位增发普通股，这一点对股东友好；但 2026 年前三季度又发行了 C$18.5 亿次级债券，混合工具占总债务比例继续上升。</li>
+    <li><strong>回购与分红：</strong>不进行股票回购，并通过股息再投资计划向股东增发新股；股息连年增长，但派息额超过账面净利润（见第八章）。</li>
+</ul>
+
+<h3>6.6 对公司业务与战略的观点</h3>
+<p>管理层认为，到 2035 年北美天然气需求将比 2025 年增长约 51 Bcf/d，驱动力从液化出口扩展到燃气发电和数据中心用电（2026 年三季度新闻稿与电话会）。CEO 表示，在公司超过 C$400 亿的早期项目储备中，约三分之二与电力需求增长相关；公司资本机会中约一半在美国、一半在加拿大。应对方式是在现有管网走廊内做"组装线式"扩建，并把新增投资的风险控制在"合同期内收回本金和回报"的范围内。管理层同时表示，一旦杠杆低于 4.75x，腾出的余地将用于扩大投资，而非继续降杠杆。这些表述与 2026 年批准 C$60 亿项目、并计划把年度资本开支提高到 C$80–90 亿的实际动作一致。</p>
+
+<h3>6.7 公司文化</h3>
+<ul>
+    <li><strong>价值观：</strong>公司公布的四项价值观为"每一步都安全、个人担责、一个团队、持续学习"。公司称 2025 年实现了五年来最佳的安全表现，并创下 15 项输量纪录。</li>
+    <li><strong>合规文化存在薄弱环节：</strong>Coastal GasLink 在 2022–2024 年间五次因环境保护措施不到位被罚款，且罚款金额逐次上升，说明大型施工项目的环境管理存在系统性不足。项目结束后，公司于 2025 年 2 月对天然气业务进行组织整合，统一了加拿大、美国、墨西哥三个区域的管道技术、安全和项目团队。</li>
+    <li><strong>人员稳定性：</strong>CEO 任职将满六年；2025 年完成首席运营官的有序交接（Stanley Chapman 退休，Tina Faraca 接任），交接计划经董事会审批。新任总法律顾问为 2025 年从外部引进。</li>
+    <li><strong>原住民与社区关系：</strong>2026 年完成一项交易，让五家原住民社区取得 Coastal GasLink 相关权益的经济利益，第二项涉及更多原住民群体的交易预计于 2026 年四季度完成。</li>
+</ul>
+
+<h3>6.8 治理结构与继任</h3>
+<ul>
+    <li><strong>股权与投票权：</strong>单一类别普通股，没有双重股权结构，也没有控制性股东；机构持股约 71%。</li>
+    <li><strong>董事会：</strong>2026 年股东年会提名 13 名董事，其中 12 名为独立董事，唯一非独立董事为 CEO；董事长与 CEO 分设；CEO 不参加任何董事会专门委员会。</li>
+    <li><strong>潜在关联：</strong>董事 Mary Pat Salomone 同时担任 South Bow（由本公司分拆出去的公司）董事，属分拆后的遗留安排，需留意但金额上不构成重大关联交易。本次查阅的文件中未发现须披露的重大关联交易。</li>
+    <li><strong>继任：</strong>公司未公开披露 CEO 继任人选。可观察到的有利因素是：近两年首席运营官、总法律顾问等关键岗位的更替均有计划地完成；天然气管道和发电两大业务各有一位负责人，均在 2025 年上任。</li>
+</ul>
+
+<h3>6.9 压力测试（四档情境）</h3>
+<table>
+    <tr><th>情境</th><th>冲击</th><th>理由</th><th>缓冲因素</th></tr>
+    <tr><td>CEO Poirier 一人离开</td><td><span class="tag tag-orange">中</span></td><td>他是分拆后战略转型的主要推动者，并负责与客户、政府的大型商业谈判；未公开接班人</td><td>战略已写入五年计划并有已批准项目支撑；两大业务负责人均已在位；资产和合同不依赖个人</td></tr>
+    <tr><td>CEO 与 CFO 同时离开</td><td><span class="tag tag-red">大</span></td><td>公司正处在把年度投资提高到 C$80–90 亿的扩张期，杠杆距离评级触发线只有很小余量，资本市场对管理层的信任十分关键</td><td>约 98% 的 EBITDA 来自受监管资产或长期合同；债务期限约 19 年；董事会和各委员会正常运作</td></tr>
+    <tr><td>创始人退出或公开反对</td><td><span class="tag tag-green">小</span></td><td>公司成立 75 年，股权分散，没有创始人或控制性股东，不存在此类风险</td><td>单一类别普通股，机构持股为主</td></tr>
+    <tr><td>战略方向摇摆（为消化 C$400 亿项目储备而放松纪律、突破 4.75x 杠杆，或在发电领域进行大规模无合同投资）</td><td><span class="tag tag-red">大</span></td><td>Coastal GasLink 已证明大型项目超支的代价；Fitch 的下调触发线（杠杆持续高于 5.4x）距离当前水平很近；公司计划进入的加拿大发电业务属于相对新的领域</td><td>新项目要求 5–7 倍建造倍数和长期合同；Coastal GasLink 二期采用由客户牵头、公司风险有上限的结构；董事会逐项审批大额投资</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">特别提示：本页所有"未发现"与"未证实"标注项不代表相关事项一定不存在，涉及监管与诉讼的表述以公司公开披露文件为准。</p>
+</div>
+<h2 id="chapter7">七、竞争分析</h2>
+<div class="info-box">
+<h3>7.1 竞争格局</h3>
+<table>
+    <tr><th>市场</th><th>主要竞争对手</th><th>TC Energy 的相对地位</th></tr>
+    <tr><td>加拿大天然气运输</td><td>Enbridge（Alliance、Great Lakes 合资、Westcoast 等）、Pembina Pipeline</td><td>NGTL 是阿尔伯塔产区唯一的集输干线网；Coastal GasLink 是目前通往 Kitimat 液化出口设施的专用管道；加拿大主线连接西部与东部市场</td></tr>
+    <tr><td>美国天然气运输</td><td>Enbridge、Kinder Morgan、Energy Transfer、Williams、DT Midstream、ONEOK、National Fuel Gas 等</td><td>约 20% 的阿巴拉契亚产量由 Columbia Gas 运输；公司自称该地区第一大运营方；在中西部和墨西哥湾沿岸拥有 ANR、Columbia Gulf、Northern Border 等干线及 532 Bcf 储气能力</td></tr>
+    <tr><td>墨西哥天然气运输</td><td>墨西哥国家电力公司（既是客户也是合作方），以及其他国内外管道运营商（本次未逐一核验）</td><td>输送量约相当于墨西哥全国天然气需求的 20%，东南部地区处于主导地位</td></tr>
+    <tr><td>发电</td><td>安大略电力公司（OPG）、Capital Power、TransAlta、ATCO 等</td><td>Bruce Power 是加拿大最大核电设施，公司持有 48.3% 权益；其余发电与储能规模较小</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">说明：公司未披露按市场划分的收入份额，上表"相对地位"依据公司 2025 年 MD&amp;A、2026 年三季度电话会及 AIF 的表述。</p>
+
+<h3>7.2 护城河来源逐项评估</h3>
+<table>
+    <tr><th>护城河来源</th><th>评估</th><th>依据</th></tr>
+    <tr><td>规模与网络</td><td><span class="tag tag-green">强</span></td><td>超过 9.4 万公里管道，连接四大产气区与主要消费市场，并配有储气设施；"干线 + 支线 + 储气"的组合难以单独复制</td></tr>
+    <tr><td>准入与审批壁垒</td><td><span class="tag tag-green">强</span></td><td>新建跨州、跨省管道需多年审批并取得沿线土地和社区同意，在位管网因此享有事实上的区域垄断</td></tr>
+    <tr><td>转换成本</td><td><span class="tag tag-green">高</span></td><td>客户签订多年期容量合同，并且依赖物理连接；但合同到期时客户重新获得选择权</td></tr>
+    <tr><td>监管框架</td><td><span class="tag tag-orange">双刃剑</span></td><td>成本加成监管保证了回报的稳定性，也封住了回报的上限；费率需经和解或裁定</td></tr>
+    <tr><td>成本优势</td><td><span class="tag tag-orange">中</span></td><td>在现有走廊内扩建（加压站、并行管线）比新建管道便宜，但对客户没有价格优势可言</td></tr>
+    <tr><td>品牌</td><td><span class="tag tag-orange">中</span></td><td>公用事业客户看重的是可靠性和履约记录，品牌本身不带来溢价</td></tr>
+    <tr><td>专利与知识产权</td><td><span class="tag tag-red">无</span></td><td>不适用</td></tr>
+</table>
+
+<h3>7.3 竞争优势能否持续</h3>
+<div class="moat-item">
+    <p><strong>支持持续的理由：</strong>（1）北美天然气需求预计 2025–2035 年增长约 51 Bcf/d，增长集中在公司管网覆盖的液化出口和燃气发电市场；（2）数据中心和电厂需要"按期供气"的确定性，在位管网加储气能力正好满足这一需求；（3）2026 年新批准项目均签有 20 年照付不议合同，合同期限长于存量合同的 5–6 年平均水平；（4）与客户和监管机构的和解近年来进展顺利，管理层称 2024 年以来已连续达成八项和解。</p>
+</div>
+<div class="risk-item">
+    <p><strong>侵蚀护城河的因素：</strong>（1）<strong>能源转型的长期影响</strong>——如果天然气需求在 2035 年后见顶回落，期限长达数十年的管道资产可能面临利用率下降；（2）<strong>需求迁移风险</strong>——若液化出口设施或产气区转向公司管网未覆盖的区域，现有资产的价值将下降；（3）<strong>续约竞争</strong>——美国合同每 5–6 年面临一次续约，竞争对手的扩建可能压低续约费率；（4）<strong>监管风险</strong>——ROE 由监管机构决定，下调 1 个百分点将使 NGTL 年利润减少约 C$7,700 万；（5）<strong>墨西哥的政治与汇率风险</strong>；（6）竞争对手同样在扩建，例如 Enbridge、Williams 也在争夺数据中心和液化出口市场。</p>
+</div>
+<p><strong>同行对比：</strong>本次未取得同业公司估值倍数的一手数据，因此不做数字对比。可核实的对比来自 Fitch（2026-06-19）：TC Energy 与 Enbridge 的杠杆水平相当，评级同为 BBB+（稳定）；Williams 的杠杆低约 1 倍，评级为 BBB（正面），但其长期合同 / 受监管现金流占比约 50%，低于 TC Energy 的约 98%。<strong>换言之，TC Energy 用更高的杠杆换取了更稳定的现金流。</strong></p>
+</div>
+
+<h2 id="chapter8">八、利润分配分析</h2>
+<div class="info-box">
+<p>按"回购计入留存"的原则：留存额 = 净利润 − 现金股息。公司不进行股票回购，并通过股息再投资计划向股东增发新股，因此留存部分不含回购。</p>
+<table>
+    <tr>
+        <th>年度</th><th class="num">净利润</th><th class="num">现金股息<br>(约数)</th><th class="num">留存额</th><th class="num">留存率</th><th class="num">经营现金流</th><th class="num">资本开支</th><th class="num">资产出售所得</th><th class="num">年末总债务</th>
+    </tr>
+    <tr><td>2021</td><td class="num">1,815</td><td class="num">3,480</td><td class="num">(1,665)</td><td class="num">-92%</td><td class="num">6,890</td><td class="num">5,924</td><td class="num">—</td><td class="num">53,213</td></tr>
+    <tr><td>2022</td><td class="num">641</td><td class="num">3,665</td><td class="num">(3,024)</td><td class="num">-472%</td><td class="num">6,375</td><td class="num">6,727</td><td class="num">—</td><td class="num">58,809</td></tr>
+    <tr><td>2023</td><td class="num">2,829</td><td class="num">3,858</td><td class="num">(1,029)</td><td class="num">-36%</td><td class="num">7,268</td><td class="num">8,149</td><td class="num">5,328</td><td class="num">63,705</td></tr>
+    <tr><td>2024（含 9 个月原油管道）</td><td class="num">4,594</td><td class="num">3,849</td><td class="num">745</td><td class="num">16%</td><td class="num">7,696</td><td class="num">6,358</td><td class="num">1,210</td><td class="num">60,016</td></tr>
+    <tr><td>2025（含分拆和解一次性亏损）</td><td class="num">3,400</td><td class="num">3,539</td><td class="num">(139)</td><td class="num">-4%</td><td class="num">7,346</td><td class="num">5,286</td><td class="num">—</td><td class="num">61,021</td></tr>
+    <tr><td><strong>五年合计</strong></td><td class="num"><strong>13,279</strong></td><td class="num"><strong>18,391</strong></td><td class="num"><strong>(5,112)</strong></td><td class="num"><strong>-38%</strong></td><td class="num"><strong>35,575</strong></td><td class="num"><strong>32,444</strong></td><td class="num"><strong>6,538</strong></td><td class="num">—</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">单位：C$ 百万。来源：S&P Global 财务数据（经 stockanalysis.com 汇总）、公司新闻稿。现金股息为"每股已宣派股息 × 股数"的约数（2021 年按约 10 亿股估算）；资本开支为现金流量表口径，不含对合营企业（如 Bruce Power、Coastal GasLink）的出资；总债务含次级债券。</p>
+
+<h3>8.1 留存利润的使用效率</h3>
+<ul>
+    <li><strong>五年间，分派的股息比赚到的净利润多约 C$51 亿。</strong>五年净利润合计 C$133 亿，股息合计约 C$184 亿。只有 2024 年（含原油管道业务九个月的利润）股息低于净利润。按"回购计入留存"的原则，<strong>留存额为负</strong>。</li>
+    <li><strong>股息和投资实际由债务、资产出售和经营现金流共同支付。</strong>五年经营现金流合计 C$356 亿，资本开支合计 C$324 亿，几乎没有剩余；同期股息 C$184 亿、对合营企业的出资，主要依靠新增债务（总债务从 C$532 亿增至 C$610 亿以上）和 C$65 亿的资产出售所得。</li>
+    <li><strong>为什么股息可以超过净利润：</strong>管道公司每年的折旧远小于维持和扩张资产所需的资本开支，而监管费率保证了经营现金流稳定。所以看派息可持续性，应当用"经营现金流"而不是"净利润"来衡量——即使如此，经营现金流在扣除资本开支后也不足以支付全部股息。</li>
+    <li><strong>增量回报：</strong>2023–2025 年持续经营业务可比 EBITDA 从 C$94.7 亿增至 C$109.5 亿，增加约 C$14.8 亿；同期公司口径资本开支合计约 C$142 亿。粗略计算，两年投入的资本每年带来约 10% 的 EBITDA 增量（未扣除利息、折旧和所得税）。这与核定的 ROE 10.1% 大体吻合，<strong>说明新投资赚的是"监管回报"，而不是超额回报</strong>。</li>
+</ul>
+
+<h3>8.2 资本配置质量评价</h3>
+<div class="moat-item">
+    <p><strong>做得好的地方：</strong>（1）分拆原油管道业务，使公司更专注；（2）在利率上升前出售资产份额回收 C$65 亿，稳定了评级；（3）近两年项目按预算交付，墨西哥 Southeast Gateway 低于预算约 13%；（4）没有增发普通股，也没有高价回购；（5）新项目要求 5–7 倍建造倍数和长期合同，Coastal GasLink 二期把建设风险转移给客户。</p>
+</div>
+<div class="risk-item">
+    <p><strong>不足之处：</strong>（1）Coastal GasLink 超支导致 C$51.5 亿税前减值，是近十年最大的资本配置失误；（2）投入资本回报率约 5.9%，低于估计的资本成本，长期看新投资创造的价值有限；（3）股息超过净利润，且经营现金流不足以同时支付资本开支和股息，缺口靠举债弥补；（4）不进行股票回购，股本因股息再投资计划缓慢增加；（5）杠杆下降缓慢，管理层计划把低于目标的余量用于扩大投资，而非继续降低杠杆。</p>
+</div>
+
+<h3>8.3 可持续增长率与分红可持续性</h3>
+<p>可持续增长率 = ROE × 留存率。由于留存率为负，<strong>按账面计算，可持续增长率为零</strong>——也就是说，公司若只依靠留存利润，无法既维持现有股息，又进行任何新的投资。公司实际的增长来自新增债务和新的监管投资基数。管理层给出的股息增长指引为每年 3%–5%，其可持续性取决于三个条件：（1）EBITDA 按指引每年增长 5%–7%；（2）杠杆保持在 4.75x 以下；（3）资本市场继续以合理利率提供资金。只要这三点成立，股息是安全的——因为约 98% 的现金流是受监管或长期合同性的；但股息并没有"净利润"作为缓冲，<strong>它的安全边际来自现金流的稳定性，而不是留存收益</strong>。</p>
+<p><strong>股息支付率：</strong>2025 年每股股息 C$3.40 ÷ 持续经营业务可比每股收益 C$3.51 = <strong>96.8%</strong>；2026 年预计约为 91%（C$3.51 ÷ 约 C$3.84）。</p>
+</div>
+
+<h2 id="chapter9">九、投资总结</h2>
+<div class="info-box">
+<h3>9.1 估值：与历史区间对照</h3>
+<table>
+    <tr><th>口径</th><th>数值</th><th>说明</th></tr>
+    <tr><td>PE（TTM）</td><td>约 26x</td><td>股价 US$68.58（2026-12-30）÷ TTM 每股收益约 US$2.62</td></tr>
+    <tr><td>PE（按持续经营可比每股收益）</td><td>约 25.7x</td><td>多伦多股价约 C$98.9 ÷ 2026 年预计可比每股收益约 C$3.85（前三季度 C$2.88 × 4/3）</td></tr>
+    <tr><td>EV / EBITDA</td><td>约 15x</td><td>企业价值约 US$1,240 亿 ÷ 2026 年 EBITDA 指引中值 C$119 亿（折约 US$82.5 亿）</td></tr>
+    <tr><td>股息率</td><td>约 3.5%</td><td>年化股息 C$3.51（约 US$2.43）</td></tr>
+    <tr><td>年末 PE（2021–2025 年）</td><td>15.1x–31.7x（剔除受减值影响的 2022 年）</td><td>中位数约 21x；当前水平处于区间上半部</td></tr>
+    <tr><td>年末股息率（2021–2025 年）</td><td>4.5%–7.2%</td><td>当前 3.5% 为近六年最低，说明以股息率衡量，股价并不便宜</td></tr>
+    <tr><td>分析师一致预期</td><td>目标价 US$67.52，评级"买入"</td><td>24 位分析师；目标价与现价基本持平；未来三年每股收益增速预期约 6.4%（stockanalysis.com 汇总）</td></tr>
+</table>
+
+<h3>9.2 当前价格是否透支未来</h3>
+<div class="highlight">
+    <p><strong>反推市场预期：</strong>持有这家公司的回报主要来自两部分——股息（约 3.5%）和每股收益增长。按公司指引，未来五年 EBITDA 每年增长 5%–7%，股息每年增长 3%–5%。如果估值倍数不变，投资者的年回报约为 <strong>7%–10%</strong>。要让当前价格提供 12% 的年回报，需要估值倍数扩大，或者增长显著高于指引上限。</p>
+    <p><strong>结论：价格大致合理，但没有安全边际。</strong>股价在过去 52 周上涨约 25%，股息率已从 2023 年的 7% 以上降到约 3.5%。市场已经为"项目按期交付、EBITDA 超预期"付出了溢价。当前价格适合愿意长期持有、接受约 7%–9% 年回报（主要是股息）的收益型投资者；对要求更高回报或要求安全边际的价值投资者而言，需要等待更低的价格。</p>
+</div>
+
+<h3>9.3 五年情景推演（2031 年，仅为示意）</h3>
+<table>
+    <tr><th>情景</th><th class="num">可比每股收益<br>年增速</th><th class="num">2031 年<br>可比每股收益</th><th class="num">假设 PE</th><th class="num">五年股息<br>合计</th><th class="num">五年总回报<br>（含股息）</th><th class="num">年化回报</th><th class="num">概率</th></tr>
+    <tr><td>悲观：又一次大型项目超支，EBITDA 增长约 3%，评级承压，估值下移</td><td class="num">1%</td><td class="num">C$4.05</td><td class="num">18x</td><td class="num">C$18.7</td><td class="num">C$91.5</td><td class="num"><span style="color:#e74c3c;">约 -1.5%</span></td><td class="num">30%</td></tr>
+    <tr><td>中性：实现指引下限，EBITDA 每年增长约 5%</td><td class="num">5%</td><td class="num">C$4.91</td><td class="num">22x</td><td class="num">C$19.5</td><td class="num">C$127.5</td><td class="num">约 +5.2%</td><td class="num">50%</td></tr>
+    <tr><td>乐观：达到指引上限，发电项目贡献增量，杠杆稳步下降</td><td class="num">7%</td><td class="num">C$5.40</td><td class="num">25x</td><td class="num">C$20.3</td><td class="num">C$155.3</td><td class="num"><span style="color:#27ae60;">约 +9.4%</span></td><td class="num">20%</td></tr>
+    <tr><td><strong>概率加权</strong></td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num"><strong>约 +4.0%</strong></td><td class="num">100%</td></tr>
+</table>
+<p style="color:#7f8c8d;font-size:0.9em;">以 2026-12-30 多伦多股价约 C$98.9（US$68.58 × 1.4426）为基准，按加元计算，未考虑汇率变动；股息按每年增长 3%–5%估算。以上为简化推演，不构成预测。</p>
+<table>
+    <tr><th>操作区间（按股息率划分）</th><th>股价（US$）</th><th>含义</th></tr>
+    <tr><td>有安全边际的买入区（股息率 4.5% 以上）</td><td><strong>US$54 以下</strong>（约 C$78）</td><td>对应约 20 倍 2026 年预计可比每股收益；接近 2025 年末的股息率水平，即使悲观情景亏损也有限</td></tr>
+    <tr><td>可开始分批建仓区（股息率 4.0%–4.5%）</td><td>US$54 – 61</td><td>回报以股息为主，下行有股息率支撑</td></tr>
+    <tr><td>合理持有区（股息率 3.2%–4.0%）</td><td>US$61 – 76</td><td>现价 US$68.58 位于此区间</td></tr>
+    <tr><td>估值偏高区（股息率低于 3.2%）</td><td>US$76 以上</td><td>需要持续超预期执行才能维持</td></tr>
+</table>
+
+<h3>9.4 分项评分</h3>
+<table>
+    <tr><th>维度</th><th>评分</th><th>理由</th></tr>
+    <tr><td>业务易懂度</td><td><span class="tag tag-green">4.5 / 5</span></td><td>收"过路费"和"电费"的模式简单清晰；但需区分分拆前后口径、多种利润口径和大量混合工具</td></tr>
+    <tr><td>护城河</td><td><span class="tag tag-green">4 / 5</span></td><td>管网规模、审批壁垒和转换成本构成真实的区域垄断；但回报上限受监管约束，合同到期时客户重新选择</td></tr>
+    <tr><td>资本配置</td><td><span class="tag tag-orange">2.5 / 5</span></td><td>资产运作（分拆、出售份额）出色，近两年项目交付良好；但 Coastal GasLink 造成重大损失，ROIC 低于资本成本，股息超过净利润</td></tr>
+    <tr><td>财务安全</td><td><span class="tag tag-red">2 / 5</span></td><td>净债务/EBITDA 约 5.5x，利息保障约 3.2x，距离评级下调触发线余量很小；好在债务期限长约 19 年、现金流稳定</td></tr>
+    <tr><td>成长前景</td><td><span class="tag tag-green">4 / 5</span></td><td>液化出口、燃气发电和数据中心用电驱动需求；已批准项目支撑未来五年 EBITDA 每年增长 5%–7% 的下限</td></tr>
+    <tr><td>估值吸引力</td><td><span class="tag tag-orange">2.5 / 5</span></td><td>股息率处于近六年低位，市场已计入良好执行；缺少安全边际</td></tr>
+</table>
+
+<h3>9.5 总体结论</h3>
+<p><strong>综合评级：资产优质、现金流稳定、杠杆偏高、定价合理——以收取股息为主的持有品种，当前价位不适合新建仓位，宜等待更高股息率。</strong></p>
+<p>针对本次分析的重点问题，逐条回答：</p>
+<ol>
+    <li><strong>受监管管道的费率机制与 ROE 如何设定？</strong>加拿大 NGTL 系统和加拿大主线均按"成本 + 合理回报"核定费率：核定 ROE 为 10.1%，按 40% 的视同权益计算，其余 60% 按债务成本补偿。NGTL 适用 2025–2029 年和解协议，其中包含提高折旧率和多项激励安排。美国管道由 FERC 监管，通过费率案或和解调整，Columbia Gas 的费率已冻结至 2028 年 3 月。<strong>想多赚就要多投；输送量高低不改变 ROE；ROE 是协商或裁定的结果，存在被下调的风险。</strong></li>
+    <li><strong>长期照付不议合同的占比有多少？</strong>公司披露，约 98% 的可比 EBITDA 来自受监管资产或长期照付不议合同，但没有拆分两者的比例。照付不议合同主要存在于美国和墨西哥的管道业务；加拿大业务以受监管费率为主。Fitch 独立核实了约 98% 的比例。</li>
+    <li><strong>资本开支与在建项目的回报和超支历史如何？</strong>教训与成绩并存。教训是 Coastal GasLink：最终成本约 C$145 亿，累计税前减值 C$51.5 亿。成绩是 Southeast Gateway 低于预算约 13%，2025 年投产项目低于预算 15% 以上，2026 年至今低于预算 10% 以上。新项目要求 5–7 倍建造倍数，公司称内含收益率约 12%；这些是目标值，实际结果要等项目投产后才能验证。</li>
+    <li><strong>高杠杆下的利息覆盖和评级如何？</strong>公司口径杠杆 2025 年末为 4.8x（Fitch 口径 5.3x），EBITDA 对利息支出的覆盖约 3.2 倍。主要发债主体评级为 Baa2 / BBB+，展望稳定。评级下调的触发线（Fitch：杠杆持续高于 5.4x）距离当前水平很近，余量主要靠 EBITDA 增长来维持。</li>
+    <li><strong>分红是否可持续？增长指引如何？</strong>股息连续 26 年增长，2026 年每股 C$3.51（提高 3.2%），指引为每年增长 3%–5%。股息约占持续经营可比每股收益的 91%–97%，而经营现金流在扣除资本开支后不足以支付全部股息，缺口靠举债弥补。因此，股息安全的前提是 EBITDA 持续增长、杠杆不失控、融资渠道畅通；<strong>它的安全性来自现金流的稳定性，而不是留存收益的厚度。</strong></li>
+</ol>
+
+<h3>9.6 关键风险与催化剂</h3>
+<div class="risk-item">
+    <p><strong>关键风险：</strong>（1）大型项目再次超支（Coastal GasLink 二期、Crossroads 等）；（2）EBITDA 不及预期或债务继续增加，导致杠杆突破目标、评级被下调；（3）加拿大和解协议续签时 ROE 被下调，或美国合同续约时费率下降；（4）天然气需求因能源转型提前见顶；（5）墨西哥的政治、监管和汇率风险；（6）利率上升抬高再融资成本（债务期限虽长，但每年仍有到期和新增）；（7）把年度投资快速提高到 C$80–90 亿的过程中执行能力不足；（8）高管薪酬在杠杆未达标时仍然优厚，且内部人持股极低。</p>
+</div>
+<div class="moat-item">
+    <p><strong>催化剂：</strong>（1）2026 年末杠杆如预期降至 4.55–4.6x，并继续下降；（2）2026 年 EBITDA 达到或超过上调后的指引 C$118–120 亿；（3）发电与储能领域首批项目获批（管理层称 2026 年底前可能宣布 C$5–10 亿，另有 C$50–100 亿可较快推进的项目）；（4）Bruce Power 大修项目继续提前完工，并在 2030 年代初释放每年 C$20–30 亿的投资能力；（5）加拿大审批改革（法案 C-39）缩短项目周期；（6）NGTL 2029 年后的新一轮投资框架在 2027 年一季度达成和解；（7）墨西哥业务占比降至约 10%。</p>
+</div>
+
+<h3>9.7 跟踪清单</h3>
+<ul>
+    <li>公司每季度公布的"调整后债务 / 调整后 EBITDA"，以及 Fitch 口径是否稳定在 5.4x 以下。</li>
+    <li>在建项目的预算与进度：2025 年以来"低于预算 10% 以上"的记录能否保持。</li>
+    <li>美国管道合同的续约情况和费率和解条件；NGTL 2029 年后投资框架的谈判结果。</li>
+    <li>股息支付率（相对可比每股收益）是否维持在 100% 以下，以及新增债务的节奏。</li>
+    <li>墨西哥业务占比与 Guadalajara 管道出售的完成情况。</li>
+    <li>加拿大发电与储能项目的合同条款：期限、对手方、是否在合同期内收回全部本金。</li>
+</ul>
+<p style="color:#7f8c8d;font-size:0.9em;">主要来源：TC Energy 2025 年第四季度及全年业绩新闻稿（2026-02-13）、2025 年度 MD&amp;A 与年度信息表（2026-02-12，随 40-F 提交至 SEC）、2026 年第三季度报告与新闻稿（2026-11-05）、2026 年三季度业绩电话会记录（Motley Fool，2026-11-05）、2026 年管理层通函（2026-03-05）、Fitch 评级报告（2026-06-19）、加拿大银行每日汇率、S&P Global 财务与行情数据（经 stockanalysis.com 汇总，2026-12-30）。本页为基本面分析，不构成投资建议。</p>
+</div>
+<script src="scores_client.js"></script>
+<script src="stock_topbar.js"></script>
+</body>
+</html>
